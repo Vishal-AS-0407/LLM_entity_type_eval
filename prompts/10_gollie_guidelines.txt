@@ -1,0 +1,69 @@
+# GoLLIE-7B guidelines (matched and rich)
+# Used for: the GoLLIE-7B baseline on SciERC. Copied from run_gollie_baseline.py
+
+===== source =====
+SCIERC_TYPES = [
+    ("Task", "Applications, problems to solve, systems to construct.",
+     ['"named entity recognition"', '"machine translation"']),
+    ("Method", "Methods, models, systems to use, or tools, components of a system.",
+     ['"BiLSTM-CRF"', '"attention mechanism"']),
+    ("Metric", "Metrics, measures, or entities that can express the quality of a system.",
+     ['"F1"', '"BLEU"', '"accuracy"']),
+    ("Material", "Data, datasets, resources, corpora, knowledge bases.",
+     ['"CoNLL-2003"', '"Penn Treebank"']),
+    ("OtherScientificTerm",
+     "Phrases that are scientific terms but do not fall into any of the above classes.",
+     ['"embedding"', '"syntactic structure"']),
+    ("Generic", "General terms or pronouns that may refer to an entity but are not themselves informative.",
+     ['"model"', '"system"', '"approach"']),
+]
+
+CROSSNER_GUIDELINE = "Entities of type {t} as annotated in this domain."
+
+# Condition B. GoLLIE's published claim is that annotation guidelines improve
+# zero-shot extraction, so scoring it on the one-line descriptions above tests it
+# below its intended use. These guidelines paraphrase the SciERC annotation
+# scheme's own definitions, including the inclusion/exclusion rules that the
+# terse condition omits. This is the same courtesy the paper extends to every
+# other baseline by sweeping it to its best operating point.
+SCIERC_TYPES_RICH = [
+    ("Task",
+     "A problem to solve, an application, or an objective a system pursues. "
+     "Annotate the problem itself, not the method that solves it. Includes "
+     "downstream applications and evaluation objectives. Do not annotate a "
+     "system name here even when the system is named after its task.",
+     ['"named entity recognition"', '"machine translation"',
+      '"dependency parsing"', '"question answering"']),
+    ("Method",
+     "A model, algorithm, architecture, technique, tool, or component of a "
+     "system. Includes named systems, learning procedures, and architectural "
+     "parts. Annotate the shortest span naming the method, not the surrounding "
+     "description of what it does.",
+     ['"BiLSTM-CRF"', '"attention mechanism"', '"conditional random field"',
+      '"beam search"']),
+    ("Metric",
+     "A measure used to report or evaluate quality, error, or cost, including "
+     "the names of scores and the quantities they measure. Annotate the measure "
+     "itself, not the number it takes.",
+     ['"F1"', '"BLEU"', '"word error rate"', '"perplexity"']),
+    ("Material",
+     "Data used or produced: datasets, corpora, treebanks, lexicons, knowledge "
+     "bases, benchmarks, and language resources. Includes both named resources "
+     "and unnamed descriptions of data.",
+     ['"CoNLL-2003"', '"Penn Treebank"', '"WordNet"',
+      '"annotated training corpus"']),
+    ("OtherScientificTerm",
+     "A scientific or technical term that is none of the above: linguistic and "
+     "mathematical concepts, properties, representations, phenomena and "
+     "features. This is a broad residual category and it is common. Annotate "
+     "such terms even when they are ordinary noun phrases rather than named "
+     "entities.",
+     ['"embedding"', '"syntactic structure"', '"semantic similarity"',
+      '"part-of-speech tag"', '"latent variable"']),
+    ("Generic",
+     "An uninformative or anaphoric noun phrase standing in for an entity, "
+     "where the phrase itself carries no specific content. Annotate these even "
+     "though they are vague; they are annotated in this corpus.",
+     ['"model"', '"system"', '"approach"', '"method"', '"our framework"',
+      '"it"']),
+]

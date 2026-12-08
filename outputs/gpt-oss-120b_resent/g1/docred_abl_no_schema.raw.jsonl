@@ -1,0 +1,2 @@
+{"key": "docred_I, Frankenstein", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 4096, "usage": {"prompt_tokens": 355, "completion_tokens": 1366, "reasoning_tokens": 1082}, "meta": {"doc_id": "docred_I, Frankenstein", "source": "prompt_abl_generic_ner_docred.jsonl"}}
+{"key": "docred_Robert Moevs", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 4096, "usage": {"prompt_tokens": 368, "completion_tokens": 1415, "reasoning_tokens": 1139}, "meta": {"doc_id": "docred_Robert Moevs", "source": "prompt_abl_generic_ner_docred.jsonl"}}

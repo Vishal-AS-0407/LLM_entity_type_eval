@@ -1,0 +1,100 @@
+{"key": "0", "result": {"entities": [["Multi-lingual Evaluation Task", "task"]]}}
+{"key": "1", "result": {"entities": [["reconstruction", "task"], ["anisotropic meshing", "method"], ["non-quadratic approach", "method"], ["regularization", "method"], ["constrained optimization scheme", "method"]]}}
+{"key": "2", "result": {"entities": [["Bayesian inference", "method"]]}}
+{"key": "3", "result": {"entities": []}}
+{"key": "4", "result": {"entities": [["interpretation", "task"]]}}
+{"key": "5", "result": {"entities": [["method", "method"], ["histogram", "method"], ["interest point", "method"], ["point detectors", "method"], ["textured scenes", "task"], ["method", "method"], ["space-time interest point detection", "task"], ["action classification", "task"]]}}
+{"key": "6", "result": {"entities": []}}
+{"key": "7", "result": {"entities": [["smoothing", "method"], ["suffix analysis", "method"], ["bracket F-score", "metric"], ["smoothing", "method"], ["smoothing", "method"]]}}
+{"key": "8", "result": {"entities": [["unsupervised learning approach", "method"], ["spectral clustering based approach", "method"], ["clustering methods", "method"]]}}
+{"key": "9", "result": {"entities": [["mathematical formalism", "generic term"], ["grammar formalisms", "generic term"], ["rewriting systems", "generic term"], ["dependency grammars", "generic term"], ["TAG", "generic term"], ["HPSG", "generic term"], ["LFG", "generic term"]]}}
+{"key": "10", "result": {"entities": [["inner-product computation", "task"], ["image processing", "task"], ["binary-binary partial matrix-vector multiplication", "task"], ["analog-to-digital conversion", "task"], ["random modulation", "method"], ["m CMOS", "material"]]}}
+{"key": "11", "result": {"entities": []}}
+{"key": "12", "result": {"entities": [["corpus-based method", "method"], ["LRB", "method"], ["RRB", "method"], ["LRB", "method"], ["RRB", "method"]]}}
+{"key": "13", "result": {"entities": [["vision", "task"], ["model-based approach", "method"], ["simulations", "task"], ["algorithm", "method"], ["accuracy", "metric"]]}}
+{"key": "14", "result": {"entities": [["detection", "task"], ["classification", "task"], ["recognition scores", "metric"], ["detection task", "task"], ["viewpoint classification task", "task"], ["detection", "task"], ["viewpoint classification", "task"]]}}
+{"key": "15", "result": {"entities": [["sentence condensation", "task"], ["reduction", "task"], ["parser evaluation methods", "method"], ["sentence condensation", "task"]]}}
+{"key": "16", "result": {"entities": [["method", "method"], ["method", "method"], ["noisy image classification", "task"]]}}
+{"key": "17", "result": {"entities": [["discourse processing algorithms", "method"], ["natural language generation system", "method"]]}}
+{"key": "18", "result": {"entities": []}}
+{"key": "19", "result": {"entities": [["blind separation", "task"], ["method", "method"], ["blind separation", "task"], ["separation method", "method"], ["method", "method"], ["separation accuracy", "metric"], ["state-of-the-art methods", "method"]]}}
+{"key": "20", "result": {"entities": [["convolution kernel", "method"], ["relation extraction", "task"], ["relation extraction", "task"], ["tree", "method"], ["convolution kernel", "method"], ["feature-based methods", "method"], ["dependency tree kernels", "method"]]}}
+{"key": "21", "result": {"entities": []}}
+{"key": "22", "result": {"entities": [["sentence extraction", "method"], ["summarization", "task"], ["sentence extraction", "method"], ["question-answer pairs", "task"], ["email summarization", "task"], ["pairing", "task"]]}}
+{"key": "23", "result": {"entities": [["object detection", "task"], ["support vector machines", "method"], ["SVMs", "method"], ["kernel SVM", "method"]]}}
+{"key": "24", "result": {"entities": [["clustering", "task"], ["clustering", "task"], ["clustering", "task"], ["clustering", "task"], ["single-linkage", "method"], ["sum-of-pairs", "method"], ["k-means", "method"], ["k-median", "method"]]}}
+{"key": "25", "result": {"entities": [["summarization", "task"], ["approaches", "method"], ["PageRank algorithm", "method"]]}}
+{"key": "26", "result": {"entities": [["scanning method", "method"], ["state of the art methods", "method"], ["mi-cro phase shifting", "method"], ["modulated phase shifting", "method"]]}}
+{"key": "27", "result": {"entities": [["precision", "metric"], ["recall rate", "metric"], ["linguistic annotation", "task"]]}}
+{"key": "28", "result": {"entities": [["transliteration accuracy", "metric"]]}}
+{"key": "29", "result": {"entities": [["Computing power", "metric"], ["area", "metric"], ["power consumption", "metric"]]}}
+{"key": "30", "result": {"entities": []}}
+{"key": "31", "result": {"entities": [["direction-giving task", "task"]]}}
+{"key": "32", "result": {"entities": [["Sentence boundary detection", "task"], ["speech recognition", "task"], ["Markov model", "method"], ["conditional random field", "method"], ["recognition", "task"], ["error rate", "metric"], ["NIST sentence boundary detection task", "task"]]}}
+{"key": "33", "result": {"entities": [["Multiple Instance Learning", "method"]]}}
+{"key": "34", "result": {"entities": [["aggregate queries", "task"], ["Empirical Risk Minimization -LRB- ERM -RRB- algorithm", "method"], ["uniform", "method"], ["stratified sampling", "method"]]}}
+{"key": "35", "result": {"entities": [["Kullback-Leibler distance", "metric"], ["relative entropy", "metric"], ["Kullback-Leibler distance", "metric"], ["cross-entropy", "metric"], ["distributional approximation", "task"]]}}
+{"key": "36", "result": {"entities": [["face recognition", "task"], ["training", "task"], ["recognition", "task"], ["face", "generic term"], ["head poses", "generic term"], ["recognition", "task"], ["method", "method"], ["evaluation", "task"], ["video sequences", "generic term"], ["recognition rate", "metric"]]}}
+{"key": "37", "result": {"entities": [["Minimum Bayes-Risk", "method"], ["LRB", "method"], ["MBR", "method"], ["RRB", "method"], ["statistical machine translation", "task"], ["MBR", "method"], ["Chinese-to-English translation task", "task"], ["MBR", "method"]]}}
+{"key": "38", "result": {"entities": [["data retrieval", "task"], ["Wizard of Oz technique", "method"], ["database access", "task"]]}}
+{"key": "39", "result": {"entities": [["addressee identification", "task"], ["Bayesian Network", "method"], ["Naive Bayes classifiers", "method"], ["dialogue act", "task"]]}}
+{"key": "40", "result": {"entities": [["automatic candidate generation", "method"], ["manual judgement", "method"], ["paraphrase corpus", "task"], ["cost-efficiency", "metric"], ["exhaustiveness", "metric"], ["reliability", "metric"]]}}
+{"key": "41", "result": {"entities": [["automated evaluation techniques", "method"], ["experiment", "task"]]}}
+{"key": "42", "result": {"entities": [["machine learning", "method"], ["machine learning algorithms", "method"], ["SLIPPER", "method"], ["TiMBL", "method"], ["success rates", "metric"], ["predictive", "metric"]]}}
+{"key": "43", "result": {"entities": []}}
+{"key": "44", "result": {"entities": [["image processing techniques", "method"], ["motion estimation", "task"], ["object recognition", "task"], ["automated technique", "method"], ["priors", "method"], ["detection rate", "metric"]]}}
+{"key": "45", "result": {"entities": [["Branch and bound strategies", "method"], ["exhaustive search", "method"], ["high-pass filters", "method"], ["dynamic programming approach", "method"], ["affine projection", "method"]]}}
+{"key": "46", "result": {"entities": [["Topical blog post retrieval", "task"], ["topical blog post retrieval", "task"], ["retrieval approach", "task"], ["language models", "method"]]}}
+{"key": "47", "result": {"entities": [["game tree search", "task"], ["RRB", "method"], ["RRB", "method"], ["Bayesian learning algorithm", "method"], ["LRB", "method"], ["RRB", "method"]]}}
+{"key": "48", "result": {"entities": [["Word Sense Disambiguation", "task"], ["WSD", "task"], ["Text Summarisation", "task"], ["WSD task", "task"], ["second-order vector cooccurrence algorithm", "method"], ["WSD", "task"]]}}
+{"key": "49", "result": {"entities": [["Joint matrix triangularization", "method"], ["signal processing", "task"], ["machine learning", "task"], ["approximate joint matrix triangularization", "method"], ["joint", "method"], ["joint triangularizer", "method"]]}}
+{"key": "50", "result": {"entities": [["incremental probabilistic parser", "method"], ["models", "method"], ["models", "method"], ["reading time", "task"], ["human data", "material"], ["parsing accuracy", "metric"]]}}
+{"key": "51", "result": {"entities": [["Learned confidence measures", "metric"], ["outlier removal", "task"], ["quality improvement", "task"], ["training data", "task"], ["interaction", "task"], ["training data", "task"], ["stereo algorithm", "method"], ["training", "task"], ["learned confidence measures", "metric"]]}}
+{"key": "52", "result": {"entities": [["methods", "method"], ["GOLEM", "method"]]}}
+{"key": "53", "result": {"entities": [["Q", "task"], ["predictive questioning", "method"]]}}
+{"key": "54", "result": {"entities": [["annotation", "method"], ["scientific articles", "other scientific term"]]}}
+{"key": "55", "result": {"entities": [["method", "method"], ["constrained", "method"], ["image segmentation", "task"], ["Bayesian statistics", "method"], ["image understanding", "task"]]}}
+{"key": "56", "result": {"entities": []}}
+{"key": "57", "result": {"entities": [["Combination methods", "method"], ["voting", "method"], ["arbiter-based combination strategies", "method"], ["combination methods", "method"]]}}
+{"key": "58", "result": {"entities": [["information extraction techniques", "method"], ["field structured extraction tasks", "task"], ["classified advertisements", "task"], ["bibliographic citations", "task"], ["hidden Markov models", "method"], ["HMMs", "method"], ["unsupervised methods", "method"], ["accuracies", "metric"], ["supervised methods", "method"], ["semi-supervised methods", "method"]]}}
+{"key": "59", "result": {"entities": []}}
+{"key": "60", "result": {"entities": [["Human action recognition", "task"], ["Online action detection", "task"], ["online action detection", "task"], ["regression optimization", "task"]]}}
+{"key": "61", "result": {"entities": [["machine translation", "task"], ["LRB", "method"], ["MT", "method"], ["RRB", "method"], ["sentence-level semantic equivalence classification", "task"], ["MT evaluation methods", "method"], ["LRB- BLEU", "method"], ["NIST", "method"], ["WER", "method"], ["PER -RRB", "method"], ["PER", "method"], ["MT", "method"], ["paraphrase classification", "task"], ["paraphrase classification accuracy", "metric"], ["experiments", "task"]]}}
+{"key": "62", "result": {"entities": [["visual object tracking", "task"], ["Kalman filter", "method"], ["Adaptive Simulated Annealing -LRB- ASA -RRB-", "method"], ["Monte Carlo", "method"]]}}
+{"key": "63", "result": {"entities": []}}
+{"key": "64", "result": {"entities": [["teleconferencing", "task"]]}}
+{"key": "65", "result": {"entities": [["experiment", "task"], ["experiment", "task"]]}}
+{"key": "66", "result": {"entities": [["sentences", "task"], ["maximum entropy classifier", "method"], ["translations", "task"], ["statistical machine translation system", "method"], ["MT system", "method"], ["scarce resources", "material"]]}}
+{"key": "67", "result": {"entities": [["statistical machine translation", "method"], ["dynamic programming", "method"], ["Verbmobil task", "task"]]}}
+{"key": "68", "result": {"entities": []}}
+{"key": "69", "result": {"entities": []}}
+{"key": "70", "result": {"entities": []}}
+{"key": "71", "result": {"entities": []}}
+{"key": "72", "result": {"entities": [["pivot MT", "method"], ["interactive MT", "method"]]}}
+{"key": "73", "result": {"entities": []}}
+{"key": "74", "result": {"entities": [["Mahalanobis distance", "metric"], ["precision", "metric"], ["person re-identification", "task"], ["Weighted Approximate Rank Component Analysis", "method"], ["WARCA", "method"], ["stochastic gradient descent algorithm", "method"], ["kernel trick", "method"], ["Kernel", "method"], ["regularizer", "method"], ["person re-identification", "task"], ["state-of-the-art methods", "method"]]}}
+{"key": "75", "result": {"entities": [["language model adaptation methods", "method"], ["method", "method"], ["sentence-by-sentence error correction method", "method"], ["experiments", "task"], ["methods", "method"], ["speech recognition accuracies", "metric"], ["method", "method"]]}}
+{"key": "76", "result": {"entities": [["Bayesian inference techniques", "method"]]}}
+{"key": "77", "result": {"entities": []}}
+{"key": "78", "result": {"entities": []}}
+{"key": "79", "result": {"entities": [["semantic interpretation", "task"], ["automatic translation", "task"]]}}
+{"key": "80", "result": {"entities": [["model-based approach", "method"], ["on-line cursive handwriting analysis", "task"], ["word spotting", "task"], ["cursive handwriting recognition", "task"]]}}
+{"key": "81", "result": {"entities": [["Object Recognition", "task"], ["category", "task"], ["Deep learning methods", "method"], ["Convolutional Neural Networks", "method"], ["CNN", "method"], ["object recognition", "task"]]}}
+{"key": "82", "result": {"entities": [["MT research", "task"]]}}
+{"key": "83", "result": {"entities": [["stereo matching", "task"], ["Constrained Delaunay Triangulation", "method"], ["stereo matching", "task"]]}}
+{"key": "84", "result": {"entities": [["statistical machine translation method", "method"], ["statistical translation model", "method"], ["training method", "method"], ["accuracy", "task"], ["NIST evaluation metric", "metric"], ["beam-search decoder", "method"], ["Experimental results", "task"]]}}
+{"key": "85", "result": {"entities": []}}
+{"key": "86", "result": {"entities": [["error", "metric"]]}}
+{"key": "87", "result": {"entities": [["Person re-identification", "task"], ["geodesic distance", "metric"], ["deep embedding methods", "method"], ["Euclidean distance", "metric"], ["manifold learning methods", "method"], ["Euclidean distance", "metric"], ["geodesic distance", "metric"], ["positive sample mining method", "method"], ["person re-identification", "task"], ["metric", "metric"], ["deep metrics", "metric"], ["person re-identification", "task"], ["state-of-the-art methods", "method"], ["person re-identification", "task"], ["person re-identification", "task"]]}}
+{"key": "88", "result": {"entities": [["natural number recognition task", "task"], ["rejection rate", "metric"]]}}
+{"key": "89", "result": {"entities": [["automatic speech recognition", "method"], ["processing", "task"]]}}
+{"key": "90", "result": {"entities": [["approach", "method"], ["semantic label maps", "task"]]}}
+{"key": "91", "result": {"entities": [["methods", "method"], ["unsupervised object discovery", "task"], ["evaluation met-rics", "metric"], ["spectral clustering", "method"], ["image matting", "method"], ["boundary detection", "method"], ["unsupervised object discovery", "task"]]}}
+{"key": "92", "result": {"entities": [["MT", "method"], ["translations", "task"], ["automatic evaluations", "task"], ["validation", "task"], ["evaluation", "task"], ["automatic metrics", "metric"], ["MT", "method"]]}}
+{"key": "93", "result": {"entities": []}}
+{"key": "94", "result": {"entities": [["text-to-speech synthesis", "task"], ["statistical methods", "method"], ["decision tree-based context clustering", "method"]]}}
+{"key": "95", "result": {"entities": [["object detection cascades", "task"], ["divide-and-conquer procedure", "method"], ["exhaustive procedure", "method"], ["subwindow search", "method"], ["LRB- ESS -RRB", "method"], ["procedure", "method"], ["LSB- 11", "method"], ["RSB", "method"], ["branch-and-bound object detection", "task"]]}}
+{"key": "96", "result": {"entities": [["modeling", "task"], ["method", "method"], ["kernels", "method"], ["experiments", "task"], ["approach", "method"]]}}
+{"key": "97", "result": {"entities": [["information extraction annotations", "method"], ["NIST Automatic Content Extraction -LRB- ACE -RRB- task", "task"], ["information retrieval engine", "method"], ["precision", "metric"], ["recall rates", "metric"]]}}
+{"key": "98", "result": {"entities": [["modeling", "task"], ["recognition", "task"]]}}
+{"key": "99", "result": {"entities": [["nearest neighbor", "task"], ["LRB", "method"], ["RRB", "method"], ["random-projection based methods", "method"], ["locality-sensitive hashing", "method"], ["LRB", "method"], ["LSH", "method"], ["RRB", "method"], ["random projection trees", "method"], ["LSH", "method"]]}}

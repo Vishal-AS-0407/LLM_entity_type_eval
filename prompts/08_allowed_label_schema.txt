@@ -1,0 +1,40 @@
+# Allowed label list (JSON Schema of the structured output request)
+# Used for: the allowed label experiment. The prompts are the no schema and full schema prompts of file 05
+
+===== JSON Schema =====
+{
+  "type": "object",
+  "properties": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "task",
+              "method",
+              "metric",
+              "material",
+              "other scientific term",
+              "generic term"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "type"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "entities"
+  ],
+  "additionalProperties": false
+}

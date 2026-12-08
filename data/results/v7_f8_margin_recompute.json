@@ -1,0 +1,224 @@
+{
+  "crossner": {
+    "per_domain": {
+      "ai": {
+        "ours": 0.8464394195072561,
+        "gliner_large_best": 0.7593688362919132,
+        "gliner_large_best_th": "0.4",
+        "gliner_large_grid": "extended",
+        "gliner2_best": 0.750786658275645,
+        "gliner2_best_th": "0.7",
+        "strongest_baseline": "GLiNER-large",
+        "strongest_th": "0.4",
+        "strongest_f1": 0.7593688362919132,
+        "margin": 0.08707058321534289
+      },
+      "literature": {
+        "ours": 0.8565066798614547,
+        "gliner_large_best": 0.8052318668252081,
+        "gliner_large_best_th": "0.5",
+        "gliner_large_grid": "extended",
+        "gliner2_best": 0.7782365800340053,
+        "gliner2_best_th": "0.8",
+        "strongest_baseline": "GLiNER-large",
+        "strongest_th": "0.5",
+        "strongest_f1": 0.8052318668252081,
+        "margin": 0.05127481303624659
+      },
+      "music": {
+        "ours": 0.9178212184475233,
+        "gliner_large_best": 0.8681298067904708,
+        "gliner_large_best_th": "0.5",
+        "gliner_large_grid": "extended",
+        "gliner2_best": 0.8172579098753595,
+        "gliner2_best_th": "0.8",
+        "strongest_baseline": "GLiNER-large",
+        "strongest_th": "0.5",
+        "strongest_f1": 0.8681298067904708,
+        "margin": 0.04969141165705249
+      },
+      "politics": {
+        "ours": 0.8680994521702485,
+        "gliner_large_best": 0.785552365120145,
+        "gliner_large_best_th": "0.5",
+        "gliner_large_grid": "extended",
+        "gliner2_best": 0.8024089475193575,
+        "gliner2_best_th": "0.8",
+        "strongest_baseline": "GLiNER2",
+        "strongest_th": "0.8",
+        "strongest_f1": 0.8024089475193575,
+        "margin": 0.06569050465089099
+      },
+      "science": {
+        "ours": 0.8420400578154037,
+        "gliner_large_best": 0.7941479497218216,
+        "gliner_large_best_th": "0.65",
+        "gliner_large_grid": "extended",
+        "gliner2_best": 0.7535758071107479,
+        "gliner2_best_th": "0.8",
+        "strongest_baseline": "GLiNER-large",
+        "strongest_th": "0.65",
+        "strongest_f1": 0.7941479497218216,
+        "margin": 0.04789210809358213
+      }
+    },
+    "significance": {
+      "ai": {
+        "diff": 0.08707058321534289,
+        "ci_low": 0.06414035294022151,
+        "ci_high": 0.11062315518358792,
+        "significant": true
+      },
+      "literature": {
+        "diff": 0.05127481303624659,
+        "ci_low": 0.03494310180837387,
+        "ci_high": 0.06697533371376876,
+        "significant": true
+      },
+      "music": {
+        "diff": 0.04969141165705249,
+        "ci_low": 0.03745385583254942,
+        "ci_high": 0.06203902073016749,
+        "significant": true
+      },
+      "politics": {
+        "diff": 0.06569050465089099,
+        "ci_low": 0.055608824448377,
+        "ci_high": 0.0763236735922291,
+        "significant": true
+      },
+      "science": {
+        "diff": 0.04789210809358213,
+        "ci_low": 0.02827024903070493,
+        "ci_high": 0.06673232918245993,
+        "significant": true
+      }
+    },
+    "ours_avg": 0.8661813655603773,
+    "strongest_baseline_avg_perdomain_argmax": 0.8058574814297543,
+    "gliner_large_avg": 0.8024861649499118,
+    "margin_perdomain_argmax": 0.06032388413062295,
+    "margin_vs_gliner_large_only": 0.06369520061046552,
+    "gliner2_leads_domains": [
+      "politics"
+    ]
+  },
+  "docred_significance_regenerated": {
+    "GLiNER@best(0.3)_exact": {
+      "diff": 0.13435110183906462,
+      "ci_low": 0.12600440500950771,
+      "ci_high": 0.14286778441980236,
+      "significant": true
+    },
+    "GLiNER@best(0.3)_fuzzy": {
+      "diff": 0.14050972066872225,
+      "ci_low": 0.13206829416109364,
+      "ci_high": 0.14910683784316245,
+      "significant": true
+    },
+    "GLiNER@default(0.4)_exact": {
+      "diff": 0.13876733395659757,
+      "ci_low": 0.13048379889434703,
+      "ci_high": 0.14732547201018775,
+      "significant": true
+    },
+    "GLiNER@default(0.4)_fuzzy": {
+      "diff": 0.14621266554510726,
+      "ci_low": 0.13775136725892917,
+      "ci_high": 0.15494351980677848,
+      "significant": true
+    },
+    "spaCy lg_exact": {
+      "diff": 0.11332173238216581,
+      "ci_low": 0.10460254505955344,
+      "ci_high": 0.12198835414048072,
+      "significant": true
+    },
+    "spaCy lg_fuzzy": {
+      "diff": 0.04681382847269289,
+      "ci_low": 0.039620727587042937,
+      "ci_high": 0.0539786138688389,
+      "significant": true
+    }
+  },
+  "docred_significance_vs_shipped": {
+    "GLiNER@best(0.3)_exact": {
+      "regenerated": [
+        0.13435110183906462,
+        0.12600440500950771,
+        0.14286778441980236
+      ],
+      "shipped": [
+        0.13435110183906462,
+        0.12617122631955888,
+        0.1425544100531511
+      ],
+      "max_abs_diff": 0.00031337436665127005
+    },
+    "GLiNER@best(0.3)_fuzzy": {
+      "regenerated": [
+        0.14050972066872225,
+        0.13206829416109364,
+        0.14910683784316245
+      ],
+      "shipped": [
+        0.14050972066872225,
+        0.13223253038907076,
+        0.14906838490847218
+      ],
+      "max_abs_diff": 0.00016423622797712145
+    },
+    "GLiNER@default(0.4)_exact": {
+      "regenerated": [
+        0.13876733395659757,
+        0.13048379889434703,
+        0.14732547201018775
+      ],
+      "shipped": [
+        0.13876733395659757,
+        0.130372767688694,
+        0.14739114013849333
+      ],
+      "max_abs_diff": 0.00011103120565303382
+    },
+    "GLiNER@default(0.4)_fuzzy": {
+      "regenerated": [
+        0.14621266554510726,
+        0.13775136725892917,
+        0.15494351980677848
+      ],
+      "shipped": [
+        0.14621266554510726,
+        0.1377279131803455,
+        0.1547175712000528
+      ],
+      "max_abs_diff": 0.0002259486067256733
+    },
+    "spaCy lg_exact": {
+      "regenerated": [
+        0.11332173238216581,
+        0.10460254505955344,
+        0.12198835414048072
+      ],
+      "shipped": [
+        0.11332173238216581,
+        0.10478195813351858,
+        0.12213335812712753
+      ],
+      "max_abs_diff": 0.00017941307396514283
+    },
+    "spaCy lg_fuzzy": {
+      "regenerated": [
+        0.04681382847269289,
+        0.039620727587042937,
+        0.0539786138688389
+      ],
+      "shipped": [
+        0.04681382847269289,
+        0.039520131417814776,
+        0.05398774744063847
+      ],
+      "max_abs_diff": 0.00010059616922816067
+    }
+  }
+}

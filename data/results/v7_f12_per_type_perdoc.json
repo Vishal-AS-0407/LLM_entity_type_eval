@@ -1,0 +1,383 @@
+{
+  "n_docs": 100,
+  "systems": {
+    "SemantiGraph": {
+      "pooled": {
+        "metric": {
+          "precision": 0.7142857142857143,
+          "recall": 0.44776119402985076,
+          "f1": 0.5504587155963303,
+          "tp": 30,
+          "fp": 12,
+          "fn": 37,
+          "gt_count": 67,
+          "pred_count": 42
+        },
+        "otherscientificterm": {
+          "precision": 0.45366795366795365,
+          "recall": 0.5,
+          "f1": 0.4757085020242915,
+          "tp": 235,
+          "fp": 283,
+          "fn": 235,
+          "gt_count": 470,
+          "pred_count": 518
+        },
+        "material": {
+          "precision": 0.4965034965034965,
+          "recall": 0.48299319727891155,
+          "f1": 0.489655172413793,
+          "tp": 71,
+          "fp": 72,
+          "fn": 76,
+          "gt_count": 147,
+          "pred_count": 143
+        },
+        "generic": {
+          "precision": 0.32941176470588235,
+          "recall": 0.14432989690721648,
+          "f1": 0.2007168458781362,
+          "tp": 28,
+          "fp": 57,
+          "fn": 166,
+          "gt_count": 194,
+          "pred_count": 85
+        },
+        "task": {
+          "precision": 0.6158940397350994,
+          "recall": 0.3795918367346939,
+          "f1": 0.4696969696969697,
+          "tp": 93,
+          "fp": 58,
+          "fn": 152,
+          "gt_count": 245,
+          "pred_count": 151
+        },
+        "method": {
+          "precision": 0.6474358974358975,
+          "recall": 0.5233160621761658,
+          "f1": 0.5787965616045845,
+          "tp": 202,
+          "fp": 110,
+          "fn": 184,
+          "gt_count": 386,
+          "pred_count": 312
+        }
+      },
+      "per_document": {
+        "otherscientificterm": {
+          "precision": 0.4420849420849421,
+          "recall": 0.48723404255319147,
+          "f1": 0.4635627530364373,
+          "tp": 229,
+          "fp": 289,
+          "fn": 241,
+          "gt_count": 470,
+          "pred_count": 518
+        },
+        "material": {
+          "precision": 0.48951048951048953,
+          "recall": 0.47619047619047616,
+          "f1": 0.4827586206896552,
+          "tp": 70,
+          "fp": 73,
+          "fn": 77,
+          "gt_count": 147,
+          "pred_count": 143
+        },
+        "generic": {
+          "precision": 0.23529411764705882,
+          "recall": 0.10309278350515463,
+          "f1": 0.1433691756272401,
+          "tp": 20,
+          "fp": 65,
+          "fn": 174,
+          "gt_count": 194,
+          "pred_count": 85
+        },
+        "task": {
+          "precision": 0.5960264900662252,
+          "recall": 0.3673469387755102,
+          "f1": 0.45454545454545453,
+          "tp": 90,
+          "fp": 61,
+          "fn": 155,
+          "gt_count": 245,
+          "pred_count": 151
+        },
+        "method": {
+          "precision": 0.6410256410256411,
+          "recall": 0.5181347150259067,
+          "f1": 0.5730659025787965,
+          "tp": 200,
+          "fp": 112,
+          "fn": 186,
+          "gt_count": 386,
+          "pred_count": 312
+        },
+        "metric": {
+          "precision": 0.6904761904761905,
+          "recall": 0.43283582089552236,
+          "f1": 0.5321100917431193,
+          "tp": 29,
+          "fp": 13,
+          "fn": 38,
+          "gt_count": 67,
+          "pred_count": 42
+        }
+      }
+    },
+    "GLiNER-large@0.4": {
+      "pooled": {
+        "metric": {
+          "precision": 0.4166666666666667,
+          "recall": 0.44776119402985076,
+          "f1": 0.43165467625899284,
+          "tp": 30,
+          "fp": 42,
+          "fn": 37,
+          "gt_count": 67,
+          "pred_count": 72
+        },
+        "otherscientificterm": {
+          "precision": 0.5,
+          "recall": 0.01276595744680851,
+          "f1": 0.024896265560165973,
+          "tp": 6,
+          "fp": 6,
+          "fn": 464,
+          "gt_count": 470,
+          "pred_count": 12
+        },
+        "material": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 147,
+          "gt_count": 147,
+          "pred_count": 4
+        },
+        "generic": {
+          "precision": 0.3888888888888889,
+          "recall": 0.03608247422680412,
+          "f1": 0.0660377358490566,
+          "tp": 7,
+          "fp": 11,
+          "fn": 187,
+          "gt_count": 194,
+          "pred_count": 18
+        },
+        "task": {
+          "precision": 0.569620253164557,
+          "recall": 0.1836734693877551,
+          "f1": 0.2777777777777778,
+          "tp": 45,
+          "fp": 34,
+          "fn": 200,
+          "gt_count": 245,
+          "pred_count": 79
+        },
+        "method": {
+          "precision": 0.62,
+          "recall": 0.24093264248704663,
+          "f1": 0.3470149253731344,
+          "tp": 93,
+          "fp": 57,
+          "fn": 293,
+          "gt_count": 386,
+          "pred_count": 150
+        }
+      },
+      "per_document": {
+        "otherscientificterm": {
+          "precision": 0.5,
+          "recall": 0.01276595744680851,
+          "f1": 0.024896265560165973,
+          "tp": 6,
+          "fp": 6,
+          "fn": 464,
+          "gt_count": 470,
+          "pred_count": 12
+        },
+        "material": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 147,
+          "gt_count": 147,
+          "pred_count": 4
+        },
+        "generic": {
+          "precision": 0.16666666666666666,
+          "recall": 0.015463917525773196,
+          "f1": 0.02830188679245283,
+          "tp": 3,
+          "fp": 15,
+          "fn": 191,
+          "gt_count": 194,
+          "pred_count": 18
+        },
+        "task": {
+          "precision": 0.569620253164557,
+          "recall": 0.1836734693877551,
+          "f1": 0.2777777777777778,
+          "tp": 45,
+          "fp": 34,
+          "fn": 200,
+          "gt_count": 245,
+          "pred_count": 79
+        },
+        "method": {
+          "precision": 0.6133333333333333,
+          "recall": 0.23834196891191708,
+          "f1": 0.34328358208955223,
+          "tp": 92,
+          "fp": 58,
+          "fn": 294,
+          "gt_count": 386,
+          "pred_count": 150
+        },
+        "metric": {
+          "precision": 0.4166666666666667,
+          "recall": 0.44776119402985076,
+          "f1": 0.43165467625899284,
+          "tp": 30,
+          "fp": 42,
+          "fn": 37,
+          "gt_count": 67,
+          "pred_count": 72
+        }
+      }
+    },
+    "GLiNER-large@0.1": {
+      "pooled": {
+        "metric": {
+          "precision": 0.2773109243697479,
+          "recall": 0.4925373134328358,
+          "f1": 0.3548387096774193,
+          "tp": 33,
+          "fp": 86,
+          "fn": 34,
+          "gt_count": 67,
+          "pred_count": 119
+        },
+        "otherscientificterm": {
+          "precision": 0.2736842105263158,
+          "recall": 0.05531914893617021,
+          "f1": 0.09203539823008848,
+          "tp": 26,
+          "fp": 69,
+          "fn": 444,
+          "gt_count": 470,
+          "pred_count": 95
+        },
+        "material": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 6,
+          "fn": 147,
+          "gt_count": 147,
+          "pred_count": 6
+        },
+        "generic": {
+          "precision": 0.08860759493670886,
+          "recall": 0.10824742268041238,
+          "f1": 0.0974477958236659,
+          "tp": 21,
+          "fp": 216,
+          "fn": 173,
+          "gt_count": 194,
+          "pred_count": 237
+        },
+        "task": {
+          "precision": 0.38181818181818183,
+          "recall": 0.34285714285714286,
+          "f1": 0.3612903225806452,
+          "tp": 84,
+          "fp": 136,
+          "fn": 161,
+          "gt_count": 245,
+          "pred_count": 220
+        },
+        "method": {
+          "precision": 0.46394984326018807,
+          "recall": 0.38341968911917096,
+          "f1": 0.41985815602836873,
+          "tp": 148,
+          "fp": 171,
+          "fn": 238,
+          "gt_count": 386,
+          "pred_count": 319
+        }
+      },
+      "per_document": {
+        "otherscientificterm": {
+          "precision": 0.25263157894736843,
+          "recall": 0.05106382978723404,
+          "f1": 0.08495575221238937,
+          "tp": 24,
+          "fp": 71,
+          "fn": 446,
+          "gt_count": 470,
+          "pred_count": 95
+        },
+        "material": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 6,
+          "fn": 147,
+          "gt_count": 147,
+          "pred_count": 6
+        },
+        "generic": {
+          "precision": 0.046413502109704644,
+          "recall": 0.05670103092783505,
+          "f1": 0.05104408352668213,
+          "tp": 11,
+          "fp": 226,
+          "fn": 183,
+          "gt_count": 194,
+          "pred_count": 237
+        },
+        "task": {
+          "precision": 0.37727272727272726,
+          "recall": 0.33877551020408164,
+          "f1": 0.35698924731182796,
+          "tp": 83,
+          "fp": 137,
+          "fn": 162,
+          "gt_count": 245,
+          "pred_count": 220
+        },
+        "method": {
+          "precision": 0.445141065830721,
+          "recall": 0.36787564766839376,
+          "f1": 0.4028368794326241,
+          "tp": 142,
+          "fp": 177,
+          "fn": 244,
+          "gt_count": 386,
+          "pred_count": 319
+        },
+        "metric": {
+          "precision": 0.2689075630252101,
+          "recall": 0.47761194029850745,
+          "f1": 0.3440860215053763,
+          "tp": 32,
+          "fp": 87,
+          "fn": 35,
+          "gt_count": 67,
+          "pred_count": 119
+        }
+      }
+    }
+  }
+}

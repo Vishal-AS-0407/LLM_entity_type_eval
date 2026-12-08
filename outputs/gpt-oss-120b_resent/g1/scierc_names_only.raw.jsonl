@@ -1,0 +1,1 @@
+{"key": "minimal_schema:74", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 4096, "usage": {"prompt_tokens": 406, "completion_tokens": 742, "reasoning_tokens": 548}, "meta": {"doc_id": "ECCV_2016_204_abs", "idx": 74, "source": "prompt_abl_minimal_schema_gpt-oss-120b-medium.jsonl"}}

@@ -1,0 +1,43 @@
+{
+ "constrained_generic": {
+  "documents": 100,
+  "documents_with_output": 100,
+  "labels": 1312,
+  "inside_enum": 1294,
+  "inside_rate": 0.9862804878048781,
+  "outside_examples": [
+   [
+    "concept",
+    9
+   ],
+   [
+    "application",
+    3
+   ],
+   [
+    "problem",
+    2
+   ],
+   [
+    "system",
+    2
+   ],
+   [
+    "experiment",
+    1
+   ],
+   [
+    "environment",
+    1
+   ]
+  ]
+ },
+ "constrained_schema_aligned": {
+  "documents": 100,
+  "documents_with_output": 100,
+  "labels": 1303,
+  "inside_enum": 1303,
+  "inside_rate": 1.0,
+  "outside_examples": []
+ }
+}

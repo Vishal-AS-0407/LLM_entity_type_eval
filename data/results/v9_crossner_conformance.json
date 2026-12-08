@@ -1,0 +1,241 @@
+{
+ "note": "Type-aware F1 on all five CrossNER domains for our system and GLiNER-large, scored by identical code, following the authoritative path of recompute_f8_margins.py. Baseline types recovered from gliner_large_scored_<dom>.json at each domain's best threshold; recovery validated against the shipped preds_gliner_<dom>_th<th>* files.",
+ "thresholds": {
+  "ai": "0.4",
+  "literature": "0.5",
+  "music": "0.5",
+  "politics": "0.5",
+  "science": "0.65"
+ },
+ "domains": {
+  "ai": {
+   "n_sentences": 350,
+   "n_gold_mentions": 1540,
+   "threshold": "0.4",
+   "type_recovery_span_mismatch": 3,
+   "type_recovery_span_total": 1502,
+   "type_recovery_mismatch_rate": 0.002,
+   "type_recovery_ok": true,
+   "detection_control_pass": true,
+   "matchers_agree": true,
+   "ours_detection_fuzzy": 0.8464,
+   "gliner_large_detection_fuzzy": 0.7606,
+   "detection_expected": {
+    "ours": 0.8464,
+    "gliner_large": 0.7594
+   },
+   "ours_conformance_fuzzy": {
+    "precision": 0.690794096978215,
+    "recall": 0.6383116883116883,
+    "f1": 0.6635167060411745,
+    "tp": 983,
+    "fp": 440,
+    "fn": 557
+   },
+   "gliner_large_conformance_fuzzy": {
+    "precision": 0.5461794019933555,
+    "recall": 0.5337662337662338,
+    "f1": 0.5399014778325123,
+    "tp": 822,
+    "fp": 683,
+    "fn": 718
+   },
+   "conformance_margin": 0.1236,
+   "baseline_top_confusions": {
+    "researcher -> person": 57,
+    "conference -> organization": 31,
+    "task -> algorithm": 24,
+    "research field -> algorithm": 21,
+    "metric -> algorithm": 19,
+    "product -> organization": 17,
+    "task -> research field": 16,
+    "product -> algorithm": 12
+   }
+  },
+  "literature": {
+   "n_sentences": 400,
+   "n_gold_mentions": 2130,
+   "threshold": "0.5",
+   "type_recovery_span_mismatch": 4,
+   "type_recovery_span_total": 2075,
+   "type_recovery_mismatch_rate": 0.00193,
+   "type_recovery_ok": true,
+   "detection_control_pass": true,
+   "matchers_agree": true,
+   "ours_detection_fuzzy": 0.8565,
+   "gliner_large_detection_fuzzy": 0.8045,
+   "detection_expected": {
+    "ours": 0.8565,
+    "gliner_large": 0.8052
+   },
+   "ours_conformance_fuzzy": {
+    "precision": 0.6893305439330544,
+    "recall": 0.6187793427230047,
+    "f1": 0.6521523998020782,
+    "tp": 1318,
+    "fp": 594,
+    "fn": 812
+   },
+   "gliner_large_conformance_fuzzy": {
+    "precision": 0.5815295815295816,
+    "recall": 0.5676056338028169,
+    "f1": 0.5744832501781897,
+    "tp": 1209,
+    "fp": 870,
+    "fn": 921
+   },
+   "conformance_margin": 0.0777,
+   "baseline_top_confusions": {
+    "writer -> person": 244,
+    "country -> location": 30,
+    "poem -> book": 22,
+    "country -> organization": 22,
+    "miscellaneous -> book": 14,
+    "person -> writer": 13,
+    "miscellaneous -> country": 12,
+    "miscellaneous -> organization": 12
+   }
+  },
+  "music": {
+   "n_sentences": 380,
+   "n_gold_mentions": 2678,
+   "threshold": "0.5",
+   "type_recovery_span_mismatch": 9,
+   "type_recovery_span_total": 2653,
+   "type_recovery_mismatch_rate": 0.00339,
+   "type_recovery_ok": true,
+   "detection_control_pass": true,
+   "matchers_agree": true,
+   "ours_detection_fuzzy": 0.9178,
+   "gliner_large_detection_fuzzy": 0.8682,
+   "detection_expected": {
+    "ours": 0.9178,
+    "gliner_large": 0.8681
+   },
+   "ours_conformance_fuzzy": {
+    "precision": 0.8517946738710922,
+    "recall": 0.8241224794622853,
+    "f1": 0.8377301195672803,
+    "tp": 2207,
+    "fp": 384,
+    "fn": 471
+   },
+   "gliner_large_conformance_fuzzy": {
+    "precision": 0.7498121712997746,
+    "recall": 0.7453323375653472,
+    "f1": 0.747565543071161,
+    "tp": 1996,
+    "fp": 666,
+    "fn": 682
+   },
+   "conformance_margin": 0.0902,
+   "baseline_top_confusions": {
+    "music artist -> person": 76,
+    "album -> song": 47,
+    "band -> music artist": 39,
+    "location -> organization": 17,
+    "award -> event": 16,
+    "miscellaneous -> country": 12,
+    "person -> music artist": 11,
+    "miscellaneous -> organization": 11
+   }
+  },
+  "politics": {
+   "n_sentences": 541,
+   "n_gold_mentions": 3482,
+   "threshold": "0.5",
+   "type_recovery_span_mismatch": 4,
+   "type_recovery_span_total": 3135,
+   "type_recovery_mismatch_rate": 0.00128,
+   "type_recovery_ok": true,
+   "detection_control_pass": true,
+   "matchers_agree": true,
+   "ours_detection_fuzzy": 0.8681,
+   "gliner_large_detection_fuzzy": 0.7851,
+   "detection_expected": {
+    "ours": 0.8681,
+    "gliner_large": 0.7856
+   },
+   "ours_conformance_fuzzy": {
+    "precision": 0.7627165246081936,
+    "recall": 0.7966685812751292,
+    "f1": 0.779322938614974,
+    "tp": 2774,
+    "fp": 863,
+    "fn": 708
+   },
+   "gliner_large_conformance_fuzzy": {
+    "precision": 0.7126473399171711,
+    "recall": 0.6424468696151637,
+    "f1": 0.675728741881891,
+    "tp": 2237,
+    "fp": 902,
+    "fn": 1245
+   },
+   "conformance_margin": 0.1036,
+   "baseline_top_confusions": {
+    "political party -> organization": 76,
+    "politician -> person": 76,
+    "miscellaneous -> political party": 51,
+    "country -> location": 34,
+    "miscellaneous -> organization": 16,
+    "event -> organization": 15,
+    "organization -> political party": 14,
+    "person -> politician": 10
+   }
+  },
+  "science": {
+   "n_sentences": 450,
+   "n_gold_mentions": 2536,
+   "threshold": "0.65",
+   "type_recovery_span_mismatch": 8,
+   "type_recovery_span_total": 2317,
+   "type_recovery_mismatch_rate": 0.00345,
+   "type_recovery_ok": true,
+   "detection_control_pass": true,
+   "matchers_agree": true,
+   "ours_detection_fuzzy": 0.842,
+   "gliner_large_detection_fuzzy": 0.7933,
+   "detection_expected": {
+    "ours": 0.842,
+    "gliner_large": 0.7941
+   },
+   "ours_conformance_fuzzy": {
+    "precision": 0.7793671434763763,
+    "recall": 0.7089905362776026,
+    "f1": 0.7425149700598803,
+    "tp": 1798,
+    "fp": 509,
+    "fn": 738
+   },
+   "gliner_large_conformance_fuzzy": {
+    "precision": 0.6412903225806451,
+    "recall": 0.5879337539432177,
+    "f1": 0.6134540218062128,
+    "tp": 1491,
+    "fp": 834,
+    "fn": 1045
+   },
+   "conformance_margin": 0.1291,
+   "baseline_top_confusions": {
+    "scientist -> person": 124,
+    "astronomical object -> location": 31,
+    "miscellaneous -> protein": 30,
+    "university -> organization": 24,
+    "miscellaneous -> chemical compound": 23,
+    "miscellaneous -> organization": 19,
+    "astronomical object -> person": 14,
+    "miscellaneous -> astronomical object": 13
+   }
+  }
+ },
+ "average": {
+  "ours_conformance": 0.735,
+  "gliner_large_conformance": 0.6302,
+  "conformance_margin": 0.1048,
+  "ours_detection": 0.8662,
+  "gliner_large_detection": 0.8023,
+  "detection_margin": 0.0639
+ },
+ "all_controls_pass": true
+}

@@ -1,0 +1,1816 @@
+{
+  "note": "all quantities recomputed from cached predictions and raw gold; no new inference",
+  "per_label_conventionality": {
+    "DNA": {
+      "sim_conll4": 0.24010637402534485,
+      "sim_ontonotes18": 0.3423451781272888,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "language",
+      "string_conventional": false
+    },
+    "RNA": {
+      "sim_conll4": 0.21087877452373505,
+      "sim_ontonotes18": 0.28588607907295227,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "language",
+      "string_conventional": false
+    },
+    "academic journal": {
+      "sim_conll4": 0.363665908575058,
+      "sim_ontonotes18": 0.363665908575058,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "organization",
+      "string_conventional": false
+    },
+    "album": {
+      "sim_conll4": 0.3834640085697174,
+      "sim_ontonotes18": 0.48233312368392944,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "algorithm": {
+      "sim_conll4": 0.25778502225875854,
+      "sim_ontonotes18": 0.26729631423950195,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "quantity",
+      "string_conventional": false
+    },
+    "astronomical object": {
+      "sim_conll4": 0.25953221321105957,
+      "sim_ontonotes18": 0.25953221321105957,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "person",
+      "string_conventional": false
+    },
+    "award": {
+      "sim_conll4": 0.33399033546447754,
+      "sim_ontonotes18": 0.4485246539115906,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "band": {
+      "sim_conll4": 0.44887837767601013,
+      "sim_ontonotes18": 0.44887837767601013,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "organization",
+      "string_conventional": false
+    },
+    "book": {
+      "sim_conll4": 0.39530760049819946,
+      "sim_ontonotes18": 0.4401485323905945,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "language",
+      "string_conventional": false
+    },
+    "cell line": {
+      "sim_conll4": 0.16064763069152832,
+      "sim_ontonotes18": 0.19848616421222687,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "time",
+      "string_conventional": false
+    },
+    "cell type": {
+      "sim_conll4": 0.23586198687553406,
+      "sim_ontonotes18": 0.2109672725200653,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "ordinal",
+      "string_conventional": false
+    },
+    "chemical compound": {
+      "sim_conll4": 0.36398035287857056,
+      "sim_ontonotes18": 0.3789103627204895,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "chemical element": {
+      "sim_conll4": 0.29297393560409546,
+      "sim_ontonotes18": 0.31318509578704834,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "quantity",
+      "string_conventional": false
+    },
+    "conference": {
+      "sim_conll4": 0.44532448053359985,
+      "sim_ontonotes18": 0.5104796886444092,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "event",
+      "string_conventional": false
+    },
+    "country": {
+      "sim_conll4": 0.6393227577209473,
+      "sim_ontonotes18": 0.736430287361145,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "country city or state",
+      "string_conventional": true
+    },
+    "discipline": {
+      "sim_conll4": 0.383290559053421,
+      "sim_ontonotes18": 0.383290559053421,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "organization",
+      "string_conventional": false
+    },
+    "election": {
+      "sim_conll4": 0.39236971735954285,
+      "sim_ontonotes18": 0.43905943632125854,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "event",
+      "string_conventional": false
+    },
+    "enzyme": {
+      "sim_conll4": 0.26457667350769043,
+      "sim_ontonotes18": 0.30576765537261963,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "event": {
+      "sim_conll4": 0.3850668668746948,
+      "sim_ontonotes18": 1.0000003576278687,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "event",
+      "string_conventional": true
+    },
+    "generic term": {
+      "sim_conll4": 0.43774139881134033,
+      "sim_ontonotes18": 0.27376025915145874,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "ordinal",
+      "string_conventional": false
+    },
+    "literary genre": {
+      "sim_conll4": 0.29128360748291016,
+      "sim_ontonotes18": 0.3866761028766632,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "work of art",
+      "string_conventional": false
+    },
+    "location": {
+      "sim_conll4": 1.0000001192092896,
+      "sim_ontonotes18": 1.0000001192092896,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "location",
+      "string_conventional": true
+    },
+    "magazine": {
+      "sim_conll4": 0.3272683620452881,
+      "sim_ontonotes18": 0.41871774196624756,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "cardinal",
+      "string_conventional": false
+    },
+    "material": {
+      "sim_conll4": 0.46968385577201843,
+      "sim_ontonotes18": 0.49399784207344055,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "method": {
+      "sim_conll4": 0.3310147821903229,
+      "sim_ontonotes18": 0.35290756821632385,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "metric": {
+      "sim_conll4": 0.27876362204551697,
+      "sim_ontonotes18": 0.42029163241386414,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "quantity",
+      "string_conventional": false
+    },
+    "miscellaneous": {
+      "sim_conll4": 0.9999997615814209,
+      "sim_ontonotes18": 0.451470285654068,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "quantity",
+      "string_conventional": true
+    },
+    "music genre": {
+      "sim_conll4": 0.31923729181289673,
+      "sim_ontonotes18": 0.33882802724838257,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "language",
+      "string_conventional": false
+    },
+    "musical artist": {
+      "sim_conll4": 0.40151792764663696,
+      "sim_ontonotes18": 0.4608194828033447,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "work of art",
+      "string_conventional": false
+    },
+    "musical instrument": {
+      "sim_conll4": 0.26587507128715515,
+      "sim_ontonotes18": 0.3240618109703064,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "language",
+      "string_conventional": false
+    },
+    "number": {
+      "sim_conll4": 0.4066551923751831,
+      "sim_ontonotes18": 0.5617150664329529,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "quantity",
+      "string_conventional": true
+    },
+    "organization": {
+      "sim_conll4": 0.9999998807907104,
+      "sim_ontonotes18": 0.9999998807907104,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "organization",
+      "string_conventional": true
+    },
+    "other scientific term": {
+      "sim_conll4": 0.3260916769504547,
+      "sim_ontonotes18": 0.2458317130804062,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "quantity",
+      "string_conventional": false
+    },
+    "person": {
+      "sim_conll4": 1.0,
+      "sim_ontonotes18": 1.0,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "person",
+      "string_conventional": true
+    },
+    "poem": {
+      "sim_conll4": 0.2741686701774597,
+      "sim_ontonotes18": 0.42181873321533203,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "work of art",
+      "string_conventional": false
+    },
+    "political party": {
+      "sim_conll4": 0.3322601020336151,
+      "sim_ontonotes18": 0.3871884346008301,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "nationality or religious or political group",
+      "string_conventional": false
+    },
+    "politician": {
+      "sim_conll4": 0.5420365929603577,
+      "sim_ontonotes18": 0.5420365929603577,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "person",
+      "string_conventional": false
+    },
+    "product": {
+      "sim_conll4": 0.4487689435482025,
+      "sim_ontonotes18": 0.9999998211860657,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "product",
+      "string_conventional": true
+    },
+    "programming language": {
+      "sim_conll4": 0.31995946168899536,
+      "sim_ontonotes18": 0.6599017977714539,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "language",
+      "string_conventional": false
+    },
+    "protein": {
+      "sim_conll4": 0.2307809591293335,
+      "sim_ontonotes18": 0.3632957935333252,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "research field": {
+      "sim_conll4": 0.3289753794670105,
+      "sim_ontonotes18": 0.37310099601745605,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "facility",
+      "string_conventional": false
+    },
+    "researcher": {
+      "sim_conll4": 0.44279730319976807,
+      "sim_ontonotes18": 0.44279730319976807,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "person",
+      "string_conventional": false
+    },
+    "scientist": {
+      "sim_conll4": 0.4815324544906616,
+      "sim_ontonotes18": 0.4815324544906616,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "person",
+      "string_conventional": false
+    },
+    "song": {
+      "sim_conll4": 0.3720623254776001,
+      "sim_ontonotes18": 0.4066126346588135,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "money",
+      "string_conventional": false
+    },
+    "task": {
+      "sim_conll4": 0.39857032895088196,
+      "sim_ontonotes18": 0.4601149559020996,
+      "nearest_conll4": "miscellaneous",
+      "nearest_ontonotes": "product",
+      "string_conventional": false
+    },
+    "theory": {
+      "sim_conll4": 0.4103805124759674,
+      "sim_ontonotes18": 0.4103805124759674,
+      "nearest_conll4": "organization",
+      "nearest_ontonotes": "organization",
+      "string_conventional": false
+    },
+    "time": {
+      "sim_conll4": 0.3607740104198456,
+      "sim_ontonotes18": 0.9999995827674866,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "time",
+      "string_conventional": true
+    },
+    "university": {
+      "sim_conll4": 0.39496687054634094,
+      "sim_ontonotes18": 0.4330955445766449,
+      "nearest_conll4": "location",
+      "nearest_ontonotes": "facility",
+      "string_conventional": false
+    },
+    "writer": {
+      "sim_conll4": 0.3763435184955597,
+      "sim_ontonotes18": 0.48307883739471436,
+      "nearest_conll4": "person",
+      "nearest_ontonotes": "work of art",
+      "string_conventional": false
+    }
+  },
+  "per_benchmark": {
+    "scierc": {
+      "C1_conll4_weighted": 0.366099793302553,
+      "C2_ontonotes_weighted": 0.3412185337493964,
+      "C1u_conll4_unweighted": 0.37364427745342255,
+      "C2u_ontonotes_unweighted": 0.37448399513959885,
+      "C3_string_conventional_mention_frac": 0.0,
+      "C4_soft_conventional_mention_frac": 0.0,
+      "n_types": 6,
+      "n_docs": 100,
+      "n_gold_mentions": 1685,
+      "n_tokens": 13401,
+      "S1_proper_name_rate": 0.04870530209617756,
+      "S1_denom_non_sentence_initial": 1622,
+      "S2_lowercase_multiword_rate": 0.5566765578635015,
+      "S3_mentions_per_100_tokens": 12.573688530706663,
+      "S4_type_entropy_normalised": 0.9125057873447443,
+      "S5_token_coverage": 0.29356018207596446,
+      "mean_mention_length_tokens": 2.3637982195845697,
+      "single_token_mention_rate": 0.3002967359050445,
+      "S6_np_admission_rate": 0.31643671265746853,
+      "S6l_np_admission_lenient": 0.5083983203359328,
+      "S6_n_noun_chunks": 3334,
+      "S6_n_docs_used": 100,
+      "ours_fuzzy": 0.6173913043478261,
+      "strongest_baseline_fuzzy": 0.5237979009030999,
+      "margin_fuzzy_vs_strongest": 0.09359340344472622,
+      "ours_exact": 0.558695652173913,
+      "strongest_baseline_exact": 0.4832804491091042,
+      "margin_exact_vs_strongest": 0.07541520306480881,
+      "baseline_name": "NuNER Zero",
+      "margin_fuzzy_vs_gliner_large": 0.18739130434782608,
+      "gliner_large_fuzzy": 0.43
+    },
+    "crossner_ai": {
+      "C1_conll4_weighted": 0.52017954046076,
+      "C2_ontonotes_weighted": 0.5578288769567168,
+      "C1u_conll4_unweighted": 0.5682309951101031,
+      "C2u_ontonotes_unweighted": 0.6253556162118912,
+      "C3_string_conventional_mention_frac": 0.37272727272727274,
+      "C4_soft_conventional_mention_frac": 0.22727272727272727,
+      "n_types": 14,
+      "n_docs": 350,
+      "n_gold_mentions": 1540,
+      "n_tokens": 10919,
+      "S1_proper_name_rate": 0.5238744884038199,
+      "S1_denom_non_sentence_initial": 1466,
+      "S2_lowercase_multiword_rate": 0.3116883116883117,
+      "S3_mentions_per_100_tokens": 14.103855664438136,
+      "S4_type_entropy_normalised": 0.9448478357658523,
+      "S5_token_coverage": 0.30369081417712246,
+      "mean_mention_length_tokens": 2.153246753246753,
+      "single_token_mention_rate": 0.3357142857142857,
+      "S6_np_admission_rate": 0.3694029850746269,
+      "S6l_np_admission_lenient": 0.5649253731343283,
+      "S6_n_noun_chunks": 2680,
+      "S6_n_docs_used": 350,
+      "ours_fuzzy": 0.8464394195072561,
+      "strongest_baseline_fuzzy": 0.7593688362919132,
+      "margin_fuzzy_vs_strongest": 0.08707058321534289,
+      "ours_exact": 0.8072899088761392,
+      "strongest_baseline_exact": 0.7140039447731755,
+      "margin_exact_vs_strongest": 0.09328596410296364,
+      "baseline_name": "GLiNER-large v2.1",
+      "margin_fuzzy_vs_gliner_large": 0.08703941950725613,
+      "gliner_large_fuzzy": 0.7594
+    },
+    "crossner_literature": {
+      "C1_conll4_weighted": 0.5663675126615264,
+      "C2_ontonotes_weighted": 0.5926608584856203,
+      "C1u_conll4_unweighted": 0.5852292900284132,
+      "C2u_ontonotes_unweighted": 0.6489054610331854,
+      "C3_string_conventional_mention_frac": 0.38685446009389673,
+      "C4_soft_conventional_mention_frac": 0.22769953051643194,
+      "n_types": 12,
+      "n_docs": 400,
+      "n_gold_mentions": 2130,
+      "n_tokens": 14503,
+      "S1_proper_name_rate": 0.8571428571428571,
+      "S1_denom_non_sentence_initial": 1995,
+      "S2_lowercase_multiword_rate": 0.03145539906103286,
+      "S3_mentions_per_100_tokens": 14.686616562090602,
+      "S4_type_entropy_normalised": 0.9108827197164806,
+      "S5_token_coverage": 0.33586154588705786,
+      "mean_mention_length_tokens": 2.2868544600938967,
+      "single_token_mention_rate": 0.3323943661971831,
+      "S6_np_admission_rate": 0.32129277566539927,
+      "S6l_np_admission_lenient": 0.6154263986963606,
+      "S6_n_noun_chunks": 3682,
+      "S6_n_docs_used": 400,
+      "ours_fuzzy": 0.8565066798614547,
+      "strongest_baseline_fuzzy": 0.8052318668252081,
+      "margin_fuzzy_vs_strongest": 0.05127481303624659,
+      "ours_exact": 0.8243443839683324,
+      "strongest_baseline_exact": 0.7866825208085613,
+      "margin_exact_vs_strongest": 0.03766186315977116,
+      "baseline_name": "GLiNER-large v2.1",
+      "margin_fuzzy_vs_gliner_large": 0.05130667986145465,
+      "gliner_large_fuzzy": 0.8052
+    },
+    "crossner_music": {
+      "C1_conll4_weighted": 0.5112977139512668,
+      "C2_ontonotes_weighted": 0.5436755203216979,
+      "C1u_conll4_unweighted": 0.5807242095470428,
+      "C2u_ontonotes_unweighted": 0.6229199262765738,
+      "C3_string_conventional_mention_frac": 0.2666168782673637,
+      "C4_soft_conventional_mention_frac": 0.1717699775952203,
+      "n_types": 13,
+      "n_docs": 380,
+      "n_gold_mentions": 2678,
+      "n_tokens": 15591,
+      "S1_proper_name_rate": 0.8174726989079563,
+      "S1_denom_non_sentence_initial": 2564,
+      "S2_lowercase_multiword_rate": 0.036221060492905154,
+      "S3_mentions_per_100_tokens": 17.17657622987621,
+      "S4_type_entropy_normalised": 0.9226019322935601,
+      "S5_token_coverage": 0.3977935988711436,
+      "mean_mention_length_tokens": 2.3159073935772967,
+      "single_token_mention_rate": 0.3054518297236744,
+      "S6_np_admission_rate": 0.39636835278858623,
+      "S6l_np_admission_lenient": 0.6879377431906615,
+      "S6_n_noun_chunks": 3855,
+      "S6_n_docs_used": 380,
+      "ours_fuzzy": 0.9178212184475233,
+      "strongest_baseline_fuzzy": 0.8681298067904708,
+      "margin_fuzzy_vs_strongest": 0.04969141165705249,
+      "ours_exact": 0.8946669197191118,
+      "strongest_baseline_exact": 0.842993809791784,
+      "margin_exact_vs_strongest": 0.051673109927327876,
+      "baseline_name": "GLiNER-large v2.1",
+      "margin_fuzzy_vs_gliner_large": 0.04972121844752331,
+      "gliner_large_fuzzy": 0.8681
+    },
+    "crossner_politics": {
+      "C1_conll4_weighted": 0.6000679401420849,
+      "C2_ontonotes_weighted": 0.6313068327771597,
+      "C1u_conll4_unweighted": 0.699006199836731,
+      "C2u_ontonotes_unweighted": 0.7284650438361697,
+      "C3_string_conventional_mention_frac": 0.4279149913842619,
+      "C4_soft_conventional_mention_frac": 0.3199310740953475,
+      "n_types": 9,
+      "n_docs": 541,
+      "n_gold_mentions": 3482,
+      "n_tokens": 24624,
+      "S1_proper_name_rate": 0.7965150620200827,
+      "S1_denom_non_sentence_initial": 3386,
+      "S2_lowercase_multiword_rate": 0.0060310166570936245,
+      "S3_mentions_per_100_tokens": 14.14067576348278,
+      "S4_type_entropy_normalised": 0.9126739278335679,
+      "S5_token_coverage": 0.39201591942820013,
+      "mean_mention_length_tokens": 2.7722573233773695,
+      "single_token_mention_rate": 0.24124066628374496,
+      "S6_np_admission_rate": 0.36107753410464516,
+      "S6l_np_admission_lenient": 0.639613192885512,
+      "S6_n_noun_chunks": 5791,
+      "S6_n_docs_used": 541,
+      "ours_fuzzy": 0.8680994521702485,
+      "strongest_baseline_fuzzy": 0.785552365120145,
+      "margin_fuzzy_vs_strongest": 0.0825470870501035,
+      "ours_exact": 0.8293299620733249,
+      "strongest_baseline_exact": 0.7278222759558712,
+      "margin_exact_vs_strongest": 0.10150768611745364,
+      "baseline_name": "GLiNER-large v2.1",
+      "margin_fuzzy_vs_gliner_large": 0.08249945217024857,
+      "gliner_large_fuzzy": 0.7856
+    },
+    "crossner_science": {
+      "C1_conll4_weighted": 0.5932746613838883,
+      "C2_ontonotes_weighted": 0.5414162779855616,
+      "C1u_conll4_unweighted": 0.5178858918302199,
+      "C2u_ontonotes_unweighted": 0.5487695108441746,
+      "C3_string_conventional_mention_frac": 0.39235015772870663,
+      "C4_soft_conventional_mention_frac": 0.24014195583596215,
+      "n_types": 17,
+      "n_docs": 450,
+      "n_gold_mentions": 2536,
+      "n_tokens": 16139,
+      "S1_proper_name_rate": 0.7952204367531932,
+      "S1_denom_non_sentence_initial": 2427,
+      "S2_lowercase_multiword_rate": 0.05993690851735016,
+      "S3_mentions_per_100_tokens": 15.713489063758598,
+      "S4_type_entropy_normalised": 0.8880634858948593,
+      "S5_token_coverage": 0.3479149885370841,
+      "mean_mention_length_tokens": 2.2141167192429023,
+      "single_token_mention_rate": 0.3805205047318612,
+      "S6_np_admission_rate": 0.38366277685163136,
+      "S6l_np_admission_lenient": 0.637532745891879,
+      "S6_n_noun_chunks": 4199,
+      "S6_n_docs_used": 450,
+      "ours_fuzzy": 0.8420400578154037,
+      "strongest_baseline_fuzzy": 0.7914459485972142,
+      "margin_fuzzy_vs_strongest": 0.05059410921818952,
+      "ours_exact": 0.8098286186248193,
+      "strongest_baseline_exact": 0.7639788110653326,
+      "margin_exact_vs_strongest": 0.045849807559486644,
+      "baseline_name": "GLiNER-large v2.1",
+      "margin_fuzzy_vs_gliner_large": 0.050640057815403705,
+      "gliner_large_fuzzy": 0.7914
+    },
+    "docred": {
+      "C1_conll4_weighted": 0.8711735539089579,
+      "C2_ontonotes_weighted": 0.895776910672369,
+      "C1u_conll4_unweighted": 0.7945714940627416,
+      "C2u_ontonotes_unweighted": 0.8355308224757513,
+      "C3_string_conventional_mention_frac": 1.0,
+      "C4_soft_conventional_mention_frac": 0.7998546344822309,
+      "n_types": 6,
+      "n_docs": 998,
+      "n_gold_mentions": 26141,
+      "n_tokens": 200077,
+      "S1_proper_name_rate": 0.7992555831265509,
+      "S1_denom_non_sentence_initial": 24180,
+      "S2_lowercase_multiword_rate": 0.029723422975402623,
+      "S3_mentions_per_100_tokens": 13.06546979412926,
+      "S4_type_entropy_normalised": 0.9388252501708296,
+      "S5_token_coverage": 0.2413920640553387,
+      "mean_mention_length_tokens": 1.8616732336176887,
+      "single_token_mention_rate": 0.5116866225469568,
+      "S6_np_admission_rate": 0.286432581915696,
+      "S6l_np_admission_lenient": 0.5029749434341741,
+      "S6_n_noun_chunks": 11933,
+      "S6_n_docs_used": 250,
+      "ours_fuzzy": 0.8281412121978995,
+      "strongest_baseline_fuzzy": 0.7813273837252066,
+      "margin_fuzzy_vs_strongest": 0.04681382847269289,
+      "ours_exact": 0.7751992914083261,
+      "strongest_baseline_exact": 0.6618775590261603,
+      "margin_exact_vs_strongest": 0.11332173238216581,
+      "baseline_name": "spaCy en_core_web_lg",
+      "margin_fuzzy_vs_gliner_large": 0.14014121219789955,
+      "gliner_large_fuzzy": 0.688
+    },
+    "genia": {
+      "C1_conll4_weighted": 0.22872521801045517,
+      "C2_ontonotes_weighted": 0.31639137195607747,
+      "C1u_conll4_unweighted": 0.21565514504909516,
+      "C2u_ontonotes_unweighted": 0.2801960974931717,
+      "C3_string_conventional_mention_frac": 0.0,
+      "C4_soft_conventional_mention_frac": 0.0,
+      "n_types": 5,
+      "n_docs": 3856,
+      "n_gold_mentions": 8662,
+      "n_tokens": 101039,
+      "S1_proper_name_rate": 0.3224905935186309,
+      "S1_denom_non_sentence_initial": 8239,
+      "S2_lowercase_multiword_rate": 0.24266912953128608,
+      "S3_mentions_per_100_tokens": 8.572927285503617,
+      "S4_type_entropy_normalised": 0.7004837525126432,
+      "S5_token_coverage": 0.1919258900028702,
+      "mean_mention_length_tokens": 2.2387439390441006,
+      "single_token_mention_rate": 0.40013853613484185,
+      "S6_np_admission_rate": 0.16815836155458797,
+      "S6l_np_admission_lenient": 0.2791485244315433,
+      "S6_n_noun_chunks": 24804,
+      "S6_n_docs_used": 3856,
+      "ours_fuzzy": 0.6455273698264353,
+      "strongest_baseline_fuzzy": 0.6604568640496784,
+      "margin_fuzzy_vs_strongest": -0.014929494223243078,
+      "ours_exact": 0.6084779706275034,
+      "strongest_baseline_exact": 0.6322909736083389,
+      "margin_exact_vs_strongest": -0.02381300298083544,
+      "baseline_name": "GLiNER-large v2.1",
+      "margin_fuzzy_vs_gliner_large": -0.015272630173564727,
+      "gliner_large_fuzzy": 0.6608
+    }
+  },
+  "gold_type_counts": {
+    "scierc": {
+      "Task": 263,
+      "OtherScientificTerm": 522,
+      "Material": 158,
+      "Generic": 241,
+      "Method": 430,
+      "Metric": 71
+    },
+    "crossner_ai": {
+      "metric": 143,
+      "algorithm": 178,
+      "miscellaneous": 180,
+      "person": 41,
+      "product": 173,
+      "organization": 94,
+      "task": 147,
+      "university": 59,
+      "conference": 89,
+      "researcher": 142,
+      "research field": 178,
+      "programming_language": 30,
+      "country": 44,
+      "location": 42
+    },
+    "crossner_literature": {
+      "literary_genre": 152,
+      "book": 336,
+      "award": 124,
+      "location": 111,
+      "poem": 79,
+      "miscellaneous": 212,
+      "writer": 544,
+      "organization": 115,
+      "person": 194,
+      "event": 65,
+      "country": 127,
+      "magazine": 71
+    },
+    "crossner_music": {
+      "event": 72,
+      "musical_artist": 472,
+      "location": 187,
+      "organization": 136,
+      "album": 282,
+      "song": 177,
+      "miscellaneous": 124,
+      "award": 230,
+      "band": 401,
+      "music_genre": 360,
+      "person": 65,
+      "country": 130,
+      "musical_instrument": 42
+    },
+    "crossner_politics": {
+      "election": 528,
+      "miscellaneous": 193,
+      "political_party": 1053,
+      "organization": 431,
+      "politician": 411,
+      "person": 286,
+      "event": 186,
+      "country": 183,
+      "location": 211
+    },
+    "crossner_science": {
+      "organization": 278,
+      "academic_journal": 149,
+      "scientist": 328,
+      "chemical_compound": 193,
+      "miscellaneous": 358,
+      "university": 138,
+      "discipline": 41,
+      "location": 142,
+      "protein": 101,
+      "astronomical_object": 373,
+      "chemical_element": 23,
+      "event": 36,
+      "person": 153,
+      "award": 140,
+      "enzyme": 48,
+      "country": 28,
+      "theory": 7
+    },
+    "docred": {
+      "ORG": 3900,
+      "LOC": 8168,
+      "TIME": 4044,
+      "MISC": 3913,
+      "PER": 4797,
+      "NUM": 1319
+    },
+    "genia": {
+      "protein": 5067,
+      "cell_type": 1921,
+      "DNA": 1056,
+      "cell_line": 500,
+      "RNA": 118
+    }
+  },
+  "four_benchmark_view": {
+    "C1_conll4_weighted": {
+      "scierc": 0.366099793302553,
+      "crossner_mean": 0.5582374737199053,
+      "docred": 0.8711735539089579,
+      "genia": 0.22872521801045517
+    },
+    "C2_ontonotes_weighted": {
+      "scierc": 0.3412185337493964,
+      "crossner_mean": 0.5733776733053513,
+      "docred": 0.895776910672369,
+      "genia": 0.31639137195607747
+    },
+    "C1u_conll4_unweighted": {
+      "scierc": 0.37364427745342255,
+      "crossner_mean": 0.590215317270502,
+      "docred": 0.7945714940627416,
+      "genia": 0.21565514504909516
+    },
+    "C2u_ontonotes_unweighted": {
+      "scierc": 0.37448399513959885,
+      "crossner_mean": 0.6348831116403989,
+      "docred": 0.8355308224757513,
+      "genia": 0.2801960974931717
+    },
+    "C3_string_conventional_mention_frac": {
+      "scierc": 0.0,
+      "crossner_mean": 0.3692927520403003,
+      "docred": 1.0,
+      "genia": 0.0
+    },
+    "C4_soft_conventional_mention_frac": {
+      "scierc": 0.0,
+      "crossner_mean": 0.23736305306313782,
+      "docred": 0.7998546344822309,
+      "genia": 0.0
+    },
+    "S1_proper_name_rate": {
+      "scierc": 0.04870530209617756,
+      "crossner_mean": 0.7580451086455818,
+      "docred": 0.7992555831265509,
+      "genia": 0.3224905935186309
+    },
+    "S2_lowercase_multiword_rate": {
+      "scierc": 0.5566765578635015,
+      "crossner_mean": 0.08906653928333869,
+      "docred": 0.029723422975402623,
+      "genia": 0.24266912953128608
+    },
+    "S3_mentions_per_100_tokens": {
+      "scierc": 12.573688530706663,
+      "crossner_mean": 15.164242656729266,
+      "docred": 13.06546979412926,
+      "genia": 8.572927285503617
+    },
+    "S4_type_entropy_normalised": {
+      "scierc": 0.9125057873447443,
+      "crossner_mean": 0.9158139803008641,
+      "docred": 0.9388252501708296,
+      "genia": 0.7004837525126432
+    },
+    "S5_token_coverage": {
+      "scierc": 0.29356018207596446,
+      "crossner_mean": 0.3554553733801217,
+      "docred": 0.2413920640553387,
+      "genia": 0.1919258900028702
+    },
+    "mean_mention_length_tokens": {
+      "scierc": 2.3637982195845697,
+      "crossner_mean": 2.3484765299076438,
+      "docred": 1.8616732336176887,
+      "genia": 2.2387439390441006
+    },
+    "single_token_mention_rate": {
+      "scierc": 0.3002967359050445,
+      "crossner_mean": 0.3190643305301498,
+      "docred": 0.5116866225469568,
+      "genia": 0.40013853613484185
+    },
+    "S6_np_admission_rate": {
+      "scierc": 0.31643671265746853,
+      "crossner_mean": 0.36636088489697777,
+      "docred": 0.286432581915696,
+      "genia": 0.16815836155458797
+    },
+    "S6l_np_admission_lenient": {
+      "scierc": 0.5083983203359328,
+      "crossner_mean": 0.6290870907597483,
+      "docred": 0.5029749434341741,
+      "genia": 0.2791485244315433
+    },
+    "margin_fuzzy_vs_strongest": {
+      "scierc": 0.09359340344472622,
+      "crossner_mean": 0.064235600835387,
+      "docred": 0.04681382847269289,
+      "genia": -0.014929494223243078
+    },
+    "margin_fuzzy_vs_gliner_large": {
+      "scierc": 0.18739130434782608,
+      "crossner_mean": 0.06424136556037727,
+      "docred": 0.14014121219789955,
+      "genia": -0.015272630173564727
+    }
+  },
+  "correlations_n8": {
+    "C1_conll4_weighted__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": -0.023809523809523815,
+      "spearman_p": 0.9553740118158806,
+      "pearson_r": 0.2938826415402227,
+      "pearson_p": 0.47987519718441896,
+      "n": 8
+    },
+    "C1_conll4_weighted__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.3333333333333334,
+      "spearman_p": 0.4197530864197532,
+      "pearson_r": 0.362597307799532,
+      "pearson_p": 0.37737100155602454,
+      "n": 8
+    },
+    "C1_conll4_weighted__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.6190476190476191,
+      "spearman_p": 0.10173303745426478,
+      "pearson_r": 0.7245427933360967,
+      "pearson_p": 0.04205176605728413,
+      "n": 8
+    },
+    "C1_conll4_weighted__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.38095238095238104,
+      "spearman_p": 0.35181255311756476,
+      "pearson_r": 0.5684605368660978,
+      "pearson_p": 0.14149676588641732,
+      "n": 8
+    },
+    "C1_conll4_weighted__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.28571428571428575,
+      "spearman_p": 0.49272624501695717,
+      "pearson_r": 0.3575613341887483,
+      "pearson_p": 0.3845236025921181,
+      "n": 8
+    },
+    "C1_conll4_weighted__vs__ours_fuzzy": {
+      "spearman_rho": 0.30952380952380953,
+      "spearman_p": 0.4556448907375822,
+      "pearson_r": 0.6492981958929478,
+      "pearson_p": 0.0814599000942738,
+      "n": 8
+    },
+    "C2_ontonotes_weighted__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": 0.1808879552629598,
+      "pearson_p": 0.6681608796437836,
+      "n": 8
+    },
+    "C2_ontonotes_weighted__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.4047619047619048,
+      "spearman_p": 0.3198886412288163,
+      "pearson_r": 0.2580501598916505,
+      "pearson_p": 0.5372062698044082,
+      "n": 8
+    },
+    "C2_ontonotes_weighted__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.6904761904761906,
+      "spearman_p": 0.057990318164572716,
+      "pearson_r": 0.67619011198802,
+      "pearson_p": 0.06560199772052577,
+      "n": 8
+    },
+    "C2_ontonotes_weighted__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.38095238095238104,
+      "spearman_p": 0.35181255311756476,
+      "pearson_r": 0.6181674482104222,
+      "pearson_p": 0.10236195774142001,
+      "n": 8
+    },
+    "C2_ontonotes_weighted__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.30952380952380953,
+      "spearman_p": 0.4556448907375822,
+      "pearson_r": 0.41589838504571314,
+      "pearson_p": 0.3054474761790234,
+      "n": 8
+    },
+    "C2_ontonotes_weighted__vs__ours_fuzzy": {
+      "spearman_rho": 0.4761904761904762,
+      "spearman_p": 0.23293553465009792,
+      "pearson_r": 0.6623932754970525,
+      "pearson_p": 0.07348607742983451,
+      "n": 8
+    },
+    "C1u_conll4_unweighted__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": -0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": 0.4408500411122257,
+      "pearson_p": 0.2742601679368304,
+      "n": 8
+    },
+    "C1u_conll4_unweighted__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.30952380952380953,
+      "spearman_p": 0.4556448907375822,
+      "pearson_r": 0.3458847153697604,
+      "pearson_p": 0.4013351198189972,
+      "n": 8
+    },
+    "C1u_conll4_unweighted__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.6428571428571429,
+      "spearman_p": 0.08555889101267325,
+      "pearson_r": 0.8000490793481705,
+      "pearson_p": 0.01710807631974362,
+      "n": 8
+    },
+    "C1u_conll4_unweighted__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.5000000000000001,
+      "spearman_p": 0.20703124999999994,
+      "pearson_r": 0.643648674109547,
+      "pearson_p": 0.08504885707814314,
+      "n": 8
+    },
+    "C1u_conll4_unweighted__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.4047619047619048,
+      "spearman_p": 0.3198886412288163,
+      "pearson_r": 0.4618503744820145,
+      "pearson_p": 0.2492945245364436,
+      "n": 8
+    },
+    "C1u_conll4_unweighted__vs__ours_fuzzy": {
+      "spearman_rho": 0.5476190476190477,
+      "spearman_p": 0.16002564253889653,
+      "pearson_r": 0.7692229076522683,
+      "pearson_p": 0.025654031609262815,
+      "n": 8
+    },
+    "C2u_ontonotes_unweighted__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": 0.3699422766390093,
+      "pearson_p": 0.36704648160284103,
+      "n": 8
+    },
+    "C2u_ontonotes_unweighted__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.4047619047619048,
+      "spearman_p": 0.3198886412288163,
+      "pearson_r": 0.2576082577596621,
+      "pearson_p": 0.5379283383444796,
+      "n": 8
+    },
+    "C2u_ontonotes_unweighted__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.6904761904761906,
+      "spearman_p": 0.057990318164572716,
+      "pearson_r": 0.746111796621728,
+      "pearson_p": 0.033518569315763434,
+      "n": 8
+    },
+    "C2u_ontonotes_unweighted__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.38095238095238104,
+      "spearman_p": 0.35181255311756476,
+      "pearson_r": 0.6989282049726544,
+      "pearson_p": 0.05374798964081549,
+      "n": 8
+    },
+    "C2u_ontonotes_unweighted__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.30952380952380953,
+      "spearman_p": 0.4556448907375822,
+      "pearson_r": 0.5278320329066972,
+      "pearson_p": 0.1787726335433796,
+      "n": 8
+    },
+    "C2u_ontonotes_unweighted__vs__ours_fuzzy": {
+      "spearman_rho": 0.4761904761904762,
+      "spearman_p": 0.23293553465009792,
+      "pearson_r": 0.8010307826317449,
+      "pearson_p": 0.016870666073150034,
+      "n": 8
+    },
+    "C3_string_conventional_mention_frac__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": -0.10778636357219329,
+      "spearman_p": 0.7994604266184203,
+      "pearson_r": 0.11424009247144806,
+      "pearson_p": 0.7876561855247994,
+      "n": 8
+    },
+    "C3_string_conventional_mention_frac__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.2515015150017844,
+      "spearman_p": 0.5479426035598268,
+      "pearson_r": 0.26158302458535543,
+      "pearson_p": 0.5314462923047415,
+      "n": 8
+    },
+    "C3_string_conventional_mention_frac__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.5748606057183643,
+      "spearman_p": 0.13605826238809157,
+      "pearson_r": 0.6387144244966894,
+      "pearson_p": 0.08825724120168198,
+      "n": 8
+    },
+    "C3_string_conventional_mention_frac__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.3952166664313755,
+      "spearman_p": 0.33251710793382744,
+      "pearson_r": 0.5464022435097966,
+      "pearson_p": 0.1611460719842896,
+      "n": 8
+    },
+    "C3_string_conventional_mention_frac__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.29940656547831473,
+      "spearman_p": 0.4712605287015584,
+      "pearson_r": 0.3407218175324542,
+      "pearson_p": 0.408868173365209,
+      "n": 8
+    },
+    "C3_string_conventional_mention_frac__vs__ours_fuzzy": {
+      "spearman_rho": 0.3233590907165799,
+      "spearman_p": 0.4346394485508573,
+      "pearson_r": 0.5711171540294517,
+      "pearson_p": 0.13922493485267406,
+      "n": 8
+    },
+    "C4_soft_conventional_mention_frac__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": -0.10778636357219329,
+      "spearman_p": 0.7994604266184203,
+      "pearson_r": 0.08422006392971518,
+      "pearson_p": 0.8428325093456814,
+      "n": 8
+    },
+    "C4_soft_conventional_mention_frac__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.2515015150017844,
+      "spearman_p": 0.5479426035598268,
+      "pearson_r": 0.3067768397540125,
+      "pearson_p": 0.459863734719216,
+      "n": 8
+    },
+    "C4_soft_conventional_mention_frac__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.5748606057183643,
+      "spearman_p": 0.13605826238809157,
+      "pearson_r": 0.643382031019899,
+      "pearson_p": 0.08522047427391244,
+      "n": 8
+    },
+    "C4_soft_conventional_mention_frac__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.3952166664313755,
+      "spearman_p": 0.33251710793382744,
+      "pearson_r": 0.4662587083973211,
+      "pearson_p": 0.244205545647178,
+      "n": 8
+    },
+    "C4_soft_conventional_mention_frac__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.29940656547831473,
+      "spearman_p": 0.4712605287015584,
+      "pearson_r": 0.24918792202019724,
+      "pearson_p": 0.5517538814036391,
+      "n": 8
+    },
+    "C4_soft_conventional_mention_frac__vs__ours_fuzzy": {
+      "spearman_rho": 0.3233590907165799,
+      "spearman_p": 0.4346394485508573,
+      "pearson_r": 0.4831711739351385,
+      "pearson_p": 0.22517710160147913,
+      "n": 8
+    },
+    "S1_proper_name_rate__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": -0.28571428571428575,
+      "spearman_p": 0.49272624501695717,
+      "pearson_r": -0.05098450121832859,
+      "pearson_p": 0.9045695936523377,
+      "n": 8
+    },
+    "S1_proper_name_rate__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.2142857142857143,
+      "spearman_p": 0.6103444156452669,
+      "pearson_r": -0.31456381527911903,
+      "pearson_p": 0.44794563147627825,
+      "n": 8
+    },
+    "S1_proper_name_rate__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": 0.22263690068024278,
+      "pearson_p": 0.5961450437943324,
+      "n": 8
+    },
+    "S1_proper_name_rate__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.880952380952381,
+      "spearman_p": 0.0038503204637324014,
+      "pearson_r": 0.9495162727062277,
+      "pearson_p": 0.00030960201578009183,
+      "n": 8
+    },
+    "S1_proper_name_rate__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.8095238095238096,
+      "spearman_p": 0.014902667686230067,
+      "pearson_r": 0.8802953503207026,
+      "pearson_p": 0.0039124111730289785,
+      "n": 8
+    },
+    "S1_proper_name_rate__vs__ours_fuzzy": {
+      "spearman_rho": 0.7380952380952381,
+      "spearman_p": 0.03655276105286081,
+      "pearson_r": 0.9138841074177327,
+      "pearson_p": 0.0014952352434581615,
+      "n": 8
+    },
+    "S2_lowercase_multiword_rate__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.3333333333333334,
+      "spearman_p": 0.4197530864197532,
+      "pearson_r": 0.27067662517565544,
+      "pearson_p": 0.5167256540007299,
+      "n": 8
+    },
+    "S2_lowercase_multiword_rate__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.09523809523809526,
+      "spearman_p": 0.8225054302036114,
+      "pearson_r": 0.4455913128341343,
+      "pearson_p": 0.26851997137011885,
+      "n": 8
+    },
+    "S2_lowercase_multiword_rate__vs__margin_exact_vs_strongest": {
+      "spearman_rho": -0.3333333333333334,
+      "spearman_p": 0.4197530864197532,
+      "pearson_r": -0.062132439179911014,
+      "pearson_p": 0.8838011524945983,
+      "n": 8
+    },
+    "S2_lowercase_multiword_rate__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": -0.5952380952380953,
+      "spearman_p": 0.11952980613879269,
+      "pearson_r": -0.8919039630925187,
+      "pearson_p": 0.0029072230713866128,
+      "n": 8
+    },
+    "S2_lowercase_multiword_rate__vs__gliner_large_fuzzy": {
+      "spearman_rho": -0.4761904761904762,
+      "spearman_p": 0.23293553465009792,
+      "pearson_r": -0.8389447059208659,
+      "pearson_p": 0.009223050563484051,
+      "n": 8
+    },
+    "S2_lowercase_multiword_rate__vs__ours_fuzzy": {
+      "spearman_rho": -0.5714285714285715,
+      "spearman_p": 0.13895995716070672,
+      "pearson_r": -0.7882686102009638,
+      "pearson_p": 0.020121191659701637,
+      "n": 8
+    },
+    "S3_mentions_per_100_tokens__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.023809523809523815,
+      "spearman_p": 0.9553740118158806,
+      "pearson_r": 0.5117785383098393,
+      "pearson_p": 0.19480416003607856,
+      "n": 8
+    },
+    "S3_mentions_per_100_tokens__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.3333333333333334,
+      "spearman_p": 0.4197530864197532,
+      "pearson_r": 0.12759276782718032,
+      "pearson_p": 0.7633473782618959,
+      "n": 8
+    },
+    "S3_mentions_per_100_tokens__vs__margin_exact_vs_strongest": {
+      "spearman_rho": -0.07142857142857144,
+      "spearman_p": 0.8665262706759088,
+      "pearson_r": 0.418712405524471,
+      "pearson_p": 0.30184884781351523,
+      "n": 8
+    },
+    "S3_mentions_per_100_tokens__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.9285714285714287,
+      "spearman_p": 0.0008629681828999767,
+      "pearson_r": 0.6622072148922358,
+      "pearson_p": 0.07359601246797631,
+      "n": 8
+    },
+    "S3_mentions_per_100_tokens__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.9523809523809524,
+      "spearman_p": 0.000260400024387251,
+      "pearson_r": 0.5942726488044743,
+      "pearson_p": 0.12028585897161215,
+      "n": 8
+    },
+    "S3_mentions_per_100_tokens__vs__ours_fuzzy": {
+      "spearman_rho": 0.8095238095238096,
+      "spearman_p": 0.014902667686230067,
+      "pearson_r": 0.8097374168942378,
+      "pearson_p": 0.014855135080409832,
+      "n": 8
+    },
+    "S4_type_entropy_normalised__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.28571428571428575,
+      "spearman_p": 0.49272624501695717,
+      "pearson_r": 0.831838367732876,
+      "pearson_p": 0.010439384174641438,
+      "n": 8
+    },
+    "S4_type_entropy_normalised__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": 0.5476190476190477,
+      "spearman_p": 0.16002564253889653,
+      "pearson_r": 0.65070087584823,
+      "pearson_p": 0.08058276828354187,
+      "n": 8
+    },
+    "S4_type_entropy_normalised__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.8095238095238096,
+      "spearman_p": 0.014902667686230067,
+      "pearson_r": 0.8525294718047978,
+      "pearson_p": 0.007157171426694732,
+      "n": 8
+    },
+    "S4_type_entropy_normalised__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": 0.33216535231424205,
+      "pearson_p": 0.42148494309649515,
+      "n": 8
+    },
+    "S4_type_entropy_normalised__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.07142857142857144,
+      "spearman_p": 0.8665262706759088,
+      "pearson_r": 0.17591792618676985,
+      "pearson_p": 0.6768958988409928,
+      "n": 8
+    },
+    "S4_type_entropy_normalised__vs__ours_fuzzy": {
+      "spearman_rho": 0.3333333333333334,
+      "spearman_p": 0.4197530864197532,
+      "pearson_r": 0.5873007610663042,
+      "pearson_p": 0.12582542093122714,
+      "n": 8
+    },
+    "S5_token_coverage__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.2380952380952381,
+      "spearman_p": 0.5701563208157683,
+      "pearson_r": 0.5538529842068595,
+      "pearson_p": 0.15435225976547945,
+      "n": 8
+    },
+    "S5_token_coverage__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.2380952380952381,
+      "spearman_p": 0.5701563208157683,
+      "pearson_r": 0.0331956587423729,
+      "pearson_p": 0.9378038497602136,
+      "n": 8
+    },
+    "S5_token_coverage__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.07142857142857144,
+      "spearman_p": 0.8665262706759088,
+      "pearson_r": 0.3311126663568985,
+      "pearson_p": 0.423048433571851,
+      "n": 8
+    },
+    "S5_token_coverage__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.7857142857142858,
+      "spearman_p": 0.020815127253525273,
+      "pearson_r": 0.5337506062666977,
+      "pearson_p": 0.17304755295761998,
+      "n": 8
+    },
+    "S5_token_coverage__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.8333333333333335,
+      "spearman_p": 0.010175540123456752,
+      "pearson_r": 0.5467040264677199,
+      "pearson_p": 0.1608677942361679,
+      "n": 8
+    },
+    "S5_token_coverage__vs__ours_fuzzy": {
+      "spearman_rho": 0.8571428571428572,
+      "spearman_p": 0.0065300172547152905,
+      "pearson_r": 0.6971801495630883,
+      "pearson_p": 0.05460961404632136,
+      "n": 8
+    },
+    "mean_mention_length_tokens__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.4047619047619048,
+      "spearman_p": 0.3198886412288163,
+      "pearson_r": 0.31420801167691353,
+      "pearson_p": 0.4484874038564814,
+      "n": 8
+    },
+    "mean_mention_length_tokens__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": -0.10272091767091521,
+      "pearson_p": 0.8087488265315657,
+      "n": 8
+    },
+    "mean_mention_length_tokens__vs__margin_exact_vs_strongest": {
+      "spearman_rho": -0.09523809523809526,
+      "spearman_p": 0.8225054302036114,
+      "pearson_r": -0.010232065968424318,
+      "pearson_p": 0.980816215327055,
+      "n": 8
+    },
+    "mean_mention_length_tokens__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.09523809523809526,
+      "spearman_p": 0.8225054302036114,
+      "pearson_r": -0.05419393541329843,
+      "pearson_p": 0.8985851541080137,
+      "n": 8
+    },
+    "mean_mention_length_tokens__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.11904761904761905,
+      "spearman_p": 0.7788857260523796,
+      "pearson_r": 0.08392582188746842,
+      "pearson_p": 0.8433764415584718,
+      "n": 8
+    },
+    "mean_mention_length_tokens__vs__ours_fuzzy": {
+      "spearman_rho": 0.28571428571428575,
+      "spearman_p": 0.49272624501695717,
+      "pearson_r": 0.04588149750182007,
+      "pearson_p": 0.9140928480407018,
+      "n": 8
+    },
+    "single_token_mention_rate__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": -0.6904761904761906,
+      "spearman_p": 0.057990318164572716,
+      "pearson_r": -0.5120725641633873,
+      "pearson_p": 0.19450395377398558,
+      "n": 8
+    },
+    "single_token_mention_rate__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.19047619047619052,
+      "spearman_p": 0.6514014957024814,
+      "pearson_r": 0.005696398309912476,
+      "pearson_p": 0.9893194842193709,
+      "n": 8
+    },
+    "single_token_mention_rate__vs__margin_exact_vs_strongest": {
+      "spearman_rho": -0.14285714285714288,
+      "spearman_p": 0.735764859879812,
+      "pearson_r": -0.040435898862528685,
+      "pearson_p": 0.924265293092221,
+      "n": 8
+    },
+    "single_token_mention_rate__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": -0.14285714285714288,
+      "spearman_p": 0.735764859879812,
+      "pearson_r": 0.04708832480877177,
+      "pearson_p": 0.9118398159544835,
+      "n": 8
+    },
+    "single_token_mention_rate__vs__gliner_large_fuzzy": {
+      "spearman_rho": -0.2142857142857143,
+      "spearman_p": 0.6103444156452669,
+      "pearson_r": -0.09541168483038828,
+      "pearson_p": 0.8221858380192596,
+      "n": 8
+    },
+    "single_token_mention_rate__vs__ours_fuzzy": {
+      "spearman_rho": -0.4285714285714286,
+      "spearman_p": 0.2894032248467901,
+      "pearson_r": -0.11515704126758411,
+      "pearson_p": 0.7859818460487511,
+      "n": 8
+    },
+    "S6_np_admission_rate__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.261904761904762,
+      "spearman_p": 0.530922861565801,
+      "pearson_r": 0.7182670262214524,
+      "pearson_p": 0.0447581414733922,
+      "n": 8
+    },
+    "S6_np_admission_rate__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.2142857142857143,
+      "spearman_p": 0.6103444156452669,
+      "pearson_r": 0.26076248565483817,
+      "pearson_p": 0.5327820736771447,
+      "n": 8
+    },
+    "S6_np_admission_rate__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.04761904761904763,
+      "spearman_p": 0.9108491685195836,
+      "pearson_r": 0.5521957332487426,
+      "pearson_p": 0.15584957679565364,
+      "n": 8
+    },
+    "S6_np_admission_rate__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.6666666666666669,
+      "spearman_p": 0.07098765432098755,
+      "pearson_r": 0.4918087658662761,
+      "pearson_p": 0.2157646204884483,
+      "n": 8
+    },
+    "S6_np_admission_rate__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.7619047619047621,
+      "spearman_p": 0.028004939153071794,
+      "pearson_r": 0.45132116367624486,
+      "pearson_p": 0.2616632923004819,
+      "n": 8
+    },
+    "S6_np_admission_rate__vs__ours_fuzzy": {
+      "spearman_rho": 0.7142857142857144,
+      "spearman_p": 0.046528232284167255,
+      "pearson_r": 0.7078843199349895,
+      "pearson_p": 0.04946159274748042,
+      "n": 8
+    },
+    "S6l_np_admission_lenient__vs__margin_fuzzy_vs_strongest": {
+      "spearman_rho": 0.2380952380952381,
+      "spearman_p": 0.5701563208157683,
+      "pearson_r": 0.6206185754264579,
+      "pearson_p": 0.10061603374300442,
+      "n": 8
+    },
+    "S6l_np_admission_lenient__vs__margin_fuzzy_vs_gliner_large": {
+      "spearman_rho": -0.2380952380952381,
+      "spearman_p": 0.5701563208157683,
+      "pearson_r": 0.1831599902808257,
+      "pearson_p": 0.6641784358636614,
+      "n": 8
+    },
+    "S6l_np_admission_lenient__vs__margin_exact_vs_strongest": {
+      "spearman_rho": 0.07142857142857144,
+      "spearman_p": 0.8665262706759088,
+      "pearson_r": 0.4976429381505276,
+      "pearson_p": 0.20952502230836362,
+      "n": 8
+    },
+    "S6l_np_admission_lenient__vs__strongest_baseline_fuzzy": {
+      "spearman_rho": 0.7857142857142858,
+      "spearman_p": 0.020815127253525273,
+      "pearson_r": 0.6125587513953233,
+      "pearson_p": 0.10642177276667594,
+      "n": 8
+    },
+    "S6l_np_admission_lenient__vs__gliner_large_fuzzy": {
+      "spearman_rho": 0.8333333333333335,
+      "spearman_p": 0.010175540123456752,
+      "pearson_r": 0.5573135108936838,
+      "pearson_p": 0.15125119598528552,
+      "n": 8
+    },
+    "S6l_np_admission_lenient__vs__ours_fuzzy": {
+      "spearman_rho": 0.8571428571428572,
+      "spearman_p": 0.0065300172547152905,
+      "pearson_r": 0.7953910948872887,
+      "pearson_p": 0.018263017220929847,
+      "n": 8
+    }
+  },
+  "correlations_n4": {
+    "C1_conll4_weighted": {
+      "spearman_rho": 0.19999999999999998,
+      "spearman_p": 0.8,
+      "pearson_r": 0.30001362523465214,
+      "pearson_p": 0.6999863747653479,
+      "n": 4
+    },
+    "C2_ontonotes_weighted": {
+      "spearman_rho": 0.19999999999999998,
+      "spearman_p": 0.8,
+      "pearson_r": 0.13818049447220082,
+      "pearson_p": 0.8618195055277993,
+      "n": 4
+    },
+    "C1u_conll4_unweighted": {
+      "spearman_rho": 0.19999999999999998,
+      "spearman_p": 0.8,
+      "pearson_r": 0.3808474954658486,
+      "pearson_p": 0.6191525045341515,
+      "n": 4
+    },
+    "C2u_ontonotes_unweighted": {
+      "spearman_rho": 0.19999999999999998,
+      "spearman_p": 0.8,
+      "pearson_r": 0.2874906711996749,
+      "pearson_p": 0.712509328800325,
+      "n": 4
+    },
+    "C3_string_conventional_mention_frac": {
+      "spearman_rho": -0.10540925533894598,
+      "spearman_p": 0.894590744661054,
+      "pearson_r": 0.08621068462801101,
+      "pearson_p": 0.9137893153719889,
+      "n": 4
+    },
+    "C4_soft_conventional_mention_frac": {
+      "spearman_rho": -0.10540925533894598,
+      "spearman_p": 0.894590744661054,
+      "pearson_r": 0.0674151421704477,
+      "pearson_p": 0.9325848578295524,
+      "n": 4
+    },
+    "S1_proper_name_rate": {
+      "spearman_rho": -0.39999999999999997,
+      "spearman_p": 0.6000000000000001,
+      "pearson_r": -0.11318523412739781,
+      "pearson_p": 0.8868147658726022,
+      "n": 4
+    },
+    "S2_lowercase_multiword_rate": {
+      "spearman_rho": 0.39999999999999997,
+      "spearman_p": 0.6000000000000001,
+      "pearson_r": 0.37144850819473085,
+      "pearson_p": 0.6285514918052693,
+      "n": 4
+    },
+    "S3_mentions_per_100_tokens": {
+      "spearman_rho": 0.39999999999999997,
+      "spearman_p": 0.6000000000000001,
+      "pearson_r": 0.7730660640942848,
+      "pearson_p": 0.2269339359057152,
+      "n": 4
+    },
+    "S4_type_entropy_normalised": {
+      "spearman_rho": 0.19999999999999998,
+      "spearman_p": 0.8,
+      "pearson_r": 0.8644077110842662,
+      "pearson_p": 0.13559228891573394,
+      "n": 4
+    },
+    "S5_token_coverage": {
+      "spearman_rho": 0.7999999999999999,
+      "spearman_p": 0.2000000000000001,
+      "pearson_r": 0.7680095202171722,
+      "pearson_p": 0.23199047978282783,
+      "n": 4
+    },
+    "mean_mention_length_tokens": {
+      "spearman_rho": 0.7999999999999999,
+      "spearman_p": 0.2000000000000001,
+      "pearson_r": 0.24354776164686792,
+      "pearson_p": 0.756452238353132,
+      "n": 4
+    },
+    "single_token_mention_rate": {
+      "spearman_rho": -0.7999999999999999,
+      "spearman_p": 0.2000000000000001,
+      "pearson_r": -0.4564871808241107,
+      "pearson_p": 0.5435128191758893,
+      "n": 4
+    },
+    "S6_np_admission_rate": {
+      "spearman_rho": 0.7999999999999999,
+      "spearman_p": 0.2000000000000001,
+      "pearson_r": 0.8728591272736419,
+      "pearson_p": 0.1271408727263581,
+      "n": 4
+    },
+    "S6l_np_admission_lenient": {
+      "spearman_rho": 0.7999999999999999,
+      "spearman_p": 0.2000000000000001,
+      "pearson_r": 0.8135725880006035,
+      "pearson_p": 0.1864274119993965,
+      "n": 4
+    }
+  },
+  "correlations_n7_genia_dropped": {
+    "C1_conll4_weighted": {
+      "spearman_rho": -0.5357142857142858,
+      "spearman_p": 0.21521745567801298,
+      "pearson_r": -0.5973126821814012,
+      "pearson_p": 0.15672188361678407,
+      "n": 7
+    },
+    "C2_ontonotes_weighted": {
+      "spearman_rho": -0.42857142857142866,
+      "spearman_p": 0.3373683110858243,
+      "pearson_r": -0.551312138917345,
+      "pearson_p": 0.19955677467320368,
+      "n": 7
+    },
+    "C1u_conll4_unweighted": {
+      "spearman_rho": -0.5714285714285715,
+      "spearman_p": 0.18020198891152767,
+      "pearson_r": -0.4369051781161153,
+      "pearson_p": 0.3270023105644268,
+      "n": 7
+    },
+    "C2u_ontonotes_unweighted": {
+      "spearman_rho": -0.42857142857142866,
+      "spearman_p": 0.3373683110858243,
+      "pearson_r": -0.4691048305730846,
+      "pearson_p": 0.2882744769881636,
+      "n": 7
+    },
+    "C3_string_conventional_mention_frac": {
+      "spearman_rho": -0.5357142857142858,
+      "spearman_p": 0.21521745567801298,
+      "pearson_r": -0.5421503311019484,
+      "pearson_p": 0.208687016425477,
+      "n": 7
+    },
+    "C4_soft_conventional_mention_frac": {
+      "spearman_rho": -0.5357142857142858,
+      "spearman_p": 0.21521745567801298,
+      "pearson_r": -0.4873523778293659,
+      "pearson_p": 0.26729137610208786,
+      "n": 7
+    },
+    "S1_proper_name_rate": {
+      "spearman_rho": -0.6785714285714287,
+      "spearman_p": 0.09375025395983135,
+      "pearson_r": -0.7639600330449776,
+      "pearson_p": 0.04556903281861694,
+      "n": 7
+    },
+    "S2_lowercase_multiword_rate": {
+      "spearman_rho": 0.5357142857142858,
+      "spearman_p": 0.21521745567801298,
+      "pearson_r": 0.7537675649633745,
+      "pearson_p": 0.05034844967391143,
+      "n": 7
+    },
+    "S3_mentions_per_100_tokens": {
+      "spearman_rho": -0.4642857142857144,
+      "spearman_p": 0.29393410760025196,
+      "pearson_r": -0.5401116450407916,
+      "pearson_p": 0.21074523477962862,
+      "n": 7
+    },
+    "S4_type_entropy_normalised": {
+      "spearman_rho": -0.07142857142857144,
+      "spearman_p": 0.879048193148154,
+      "pearson_r": 0.1765931964685017,
+      "pearson_p": 0.704858690364195,
+      "n": 7
+    },
+    "S5_token_coverage": {
+      "spearman_rho": -0.14285714285714288,
+      "spearman_p": 0.7599453002180927,
+      "pearson_r": -0.04353788393715105,
+      "pearson_p": 0.9261578247575771,
+      "n": 7
+    },
+    "mean_mention_length_tokens": {
+      "spearman_rho": 0.4642857142857144,
+      "spearman_p": 0.29393410760025196,
+      "pearson_r": 0.4769877988993714,
+      "pearson_p": 0.27912241789185294,
+      "n": 7
+    },
+    "single_token_mention_rate": {
+      "spearman_rho": -0.5714285714285715,
+      "spearman_p": 0.18020198891152767,
+      "pearson_r": -0.5728174676503883,
+      "pearson_p": 0.17890114033654061,
+      "n": 7
+    },
+    "S6_np_admission_rate": {
+      "spearman_rho": -0.10714285714285716,
+      "spearman_p": 0.8191508555699912,
+      "pearson_r": 0.006524448237975711,
+      "pearson_p": 0.9889239884088042,
+      "n": 7
+    },
+    "S6l_np_admission_lenient": {
+      "spearman_rho": -0.14285714285714288,
+      "spearman_p": 0.7599453002180927,
+      "pearson_r": -0.34250478149383523,
+      "pearson_p": 0.4520420710206152,
+      "n": 7
+    }
+  },
+  "leave_one_out_rho_vs_margin": {
+    "C1_conll4_weighted": {
+      "scierc": 0.21428571428571433,
+      "crossner_ai": 0.07142857142857144,
+      "crossner_literature": 0.0,
+      "crossner_music": -0.14285714285714288,
+      "crossner_politics": -0.03571428571428572,
+      "crossner_science": 0.0,
+      "docred": 0.21428571428571433,
+      "genia": -0.5357142857142858
+    },
+    "C2_ontonotes_weighted": {
+      "scierc": 0.3214285714285715,
+      "crossner_ai": 0.07142857142857144,
+      "crossner_literature": 0.03571428571428572,
+      "crossner_music": 0.0,
+      "crossner_politics": 0.03571428571428572,
+      "crossner_science": 0.0,
+      "docred": 0.3214285714285715,
+      "genia": -0.42857142857142866
+    },
+    "C1u_conll4_unweighted": {
+      "scierc": 0.1785714285714286,
+      "crossner_ai": 0.07142857142857144,
+      "crossner_literature": -0.07142857142857144,
+      "crossner_music": 0.0,
+      "crossner_politics": -0.07142857142857144,
+      "crossner_science": -0.10714285714285716,
+      "docred": 0.1785714285714286,
+      "genia": -0.5714285714285715
+    },
+    "C2u_ontonotes_unweighted": {
+      "scierc": 0.3214285714285715,
+      "crossner_ai": 0.07142857142857144,
+      "crossner_literature": 0.03571428571428572,
+      "crossner_music": 0.0,
+      "crossner_politics": 0.03571428571428572,
+      "crossner_science": 0.0,
+      "docred": 0.3214285714285715,
+      "genia": -0.42857142857142866
+    },
+    "C3_string_conventional_mention_frac": {
+      "scierc": 0.21428571428571433,
+      "crossner_ai": -0.03603749850782236,
+      "crossner_literature": -0.10811249552346709,
+      "crossner_music": -0.2522624895547565,
+      "crossner_politics": -0.14414999403128945,
+      "crossner_science": -0.10811249552346709,
+      "docred": 0.10811249552346709,
+      "genia": -0.5357142857142858
+    },
+    "C4_soft_conventional_mention_frac": {
+      "scierc": 0.21428571428571433,
+      "crossner_ai": -0.03603749850782236,
+      "crossner_literature": -0.10811249552346709,
+      "crossner_music": -0.2522624895547565,
+      "crossner_politics": -0.14414999403128945,
+      "crossner_science": -0.10811249552346709,
+      "docred": 0.10811249552346709,
+      "genia": -0.5357142857142858
+    },
+    "S1_proper_name_rate": {
+      "scierc": 0.07142857142857144,
+      "crossner_ai": -0.14285714285714288,
+      "crossner_literature": -0.39285714285714296,
+      "crossner_music": -0.28571428571428575,
+      "crossner_politics": -0.21428571428571433,
+      "crossner_science": -0.3214285714285715,
+      "docred": -0.28571428571428575,
+      "genia": -0.6785714285714287
+    },
+    "S2_lowercase_multiword_rate": {
+      "scierc": 0.0,
+      "crossner_ai": 0.0,
+      "crossner_literature": 0.42857142857142866,
+      "crossner_music": 0.39285714285714296,
+      "crossner_politics": 0.5357142857142858,
+      "crossner_science": 0.39285714285714296,
+      "docred": 0.3214285714285715,
+      "genia": 0.5357142857142858
+    },
+    "S3_mentions_per_100_tokens": {
+      "scierc": 0.28571428571428575,
+      "crossner_ai": 0.10714285714285716,
+      "crossner_literature": 0.10714285714285716,
+      "crossner_music": 0.10714285714285716,
+      "crossner_politics": 0.10714285714285716,
+      "crossner_science": 0.10714285714285716,
+      "docred": -0.25,
+      "genia": -0.4642857142857144
+    },
+    "S4_type_entropy_normalised": {
+      "scierc": 0.42857142857142866,
+      "crossner_ai": 0.07142857142857144,
+      "crossner_literature": 0.25,
+      "crossner_music": 0.5,
+      "crossner_politics": 0.3214285714285715,
+      "crossner_science": 0.25,
+      "docred": 0.5,
+      "genia": -0.07142857142857144
+    },
+    "S5_token_coverage": {
+      "scierc": 0.39285714285714296,
+      "crossner_ai": 0.39285714285714296,
+      "crossner_literature": 0.3214285714285715,
+      "crossner_music": 0.39285714285714296,
+      "crossner_politics": 0.28571428571428575,
+      "crossner_science": 0.3214285714285715,
+      "docred": -0.14285714285714288,
+      "genia": -0.14285714285714288
+    },
+    "mean_mention_length_tokens": {
+      "scierc": 0.1785714285714286,
+      "crossner_ai": 0.7142857142857144,
+      "crossner_literature": 0.3571428571428572,
+      "crossner_music": 0.42857142857142866,
+      "crossner_politics": 0.3571428571428572,
+      "crossner_science": 0.4642857142857144,
+      "docred": 0.21428571428571433,
+      "genia": 0.4642857142857144
+    },
+    "single_token_mention_rate": {
+      "scierc": -0.6071428571428572,
+      "crossner_ai": -0.8214285714285715,
+      "crossner_literature": -0.7142857142857144,
+      "crossner_music": -0.7857142857142859,
+      "crossner_politics": -0.7142857142857144,
+      "crossner_science": -0.642857142857143,
+      "docred": -0.5714285714285715,
+      "genia": -0.5714285714285715
+    },
+    "S6_np_admission_rate": {
+      "scierc": 0.42857142857142866,
+      "crossner_ai": 0.3214285714285715,
+      "crossner_literature": 0.3214285714285715,
+      "crossner_music": 0.42857142857142866,
+      "crossner_politics": 0.3214285714285715,
+      "crossner_science": 0.42857142857142866,
+      "docred": -0.10714285714285716,
+      "genia": -0.10714285714285716
+    },
+    "S6l_np_admission_lenient": {
+      "scierc": 0.39285714285714296,
+      "crossner_ai": 0.39285714285714296,
+      "crossner_literature": 0.3214285714285715,
+      "crossner_music": 0.39285714285714296,
+      "crossner_politics": 0.28571428571428575,
+      "crossner_science": 0.3214285714285715,
+      "docred": -0.14285714285714288,
+      "genia": -0.14285714285714288
+    }
+  }
+}

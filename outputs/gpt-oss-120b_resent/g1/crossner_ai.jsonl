@@ -1,0 +1,4 @@
+{"key": "ai:0", "result": {"entities": [["accuracy", "metric"], ["error rate", "metric"]]}}
+{"key": "ai:37", "result": {"entities": [["Harrison Ford", "person"], ["Rutger Hauer", "person"], ["Sean Young", "person"], ["Philip K. Dick", "person"], ["Do Androids Dream of Electric Sheep ?", "miscellaneous"]]}}
+{"key": "ai:48", "result": {"entities": [["speed", "metric"], ["accuracy", "metric"], ["protein docking", "task"], ["free energy calculations", "task"]]}}
+{"key": "ai:337", "result": {"entities": []}}

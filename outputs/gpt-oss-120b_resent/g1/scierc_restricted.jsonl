@@ -1,0 +1,4 @@
+{"key": "restricted_schema:18", "result": {"entities": []}}
+{"key": "restricted_schema:61", "result": {"entities": [["machine translation evaluation", "task"], ["sentence-level semantic equivalence classification", "task"], ["semantic equivalence", "task"], ["entailment", "task"], ["paraphrase classification", "task"], ["BLEU", "metric"], ["NIST", "metric"], ["WER", "metric"], ["PER", "metric"], ["accuracy", "metric"], ["MT evaluation techniques", "method"], ["novel classification method", "method"]]}}
+{"key": "restricted_schema:69", "result": {"entities": []}}
+{"key": "restricted_schema:70", "result": {"entities": []}}

@@ -1,0 +1,151 @@
+{
+ "rows": [
+  {
+   "benchmark": "SciERC",
+   "n_docs": 100,
+   "n_gold_mentions": 1509,
+   "n_predictions": 1251,
+   "grounded": 1210,
+   "ungrounded": 41,
+   "grounded_rate": 0.967226,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  },
+  {
+   "benchmark": "DocRED",
+   "n_docs": 998,
+   "n_gold_mentions": 19528,
+   "n_predictions": 19987,
+   "grounded": 19833,
+   "ungrounded": 154,
+   "grounded_rate": 0.992295,
+   "ungrounded_correct": 8,
+   "ungrounded_correct_rate": 0.0004,
+   "gold_not_in_source": 509,
+   "gold_not_in_source_rate": 0.026065,
+   "examples": [
+    {
+     "doc": "docred_Taft\u2013Katsura agreement",
+     "pred": "Russo-Japanese War"
+    },
+    {
+     "doc": "docred_Blank Page",
+     "pred": "People's Voice Award"
+    },
+    {
+     "doc": "docred_Hohenwald, Tennessee",
+     "pred": "Grinder's Stand"
+    },
+    {
+     "doc": "docred_U.S. European Command State Partnership Program",
+     "pred": "December 26, 1991"
+    },
+    {
+     "doc": "docred_How to Save a Life (Grey's Anatomy)",
+     "pred": "April 23, 2015"
+    },
+    {
+     "doc": "docred_Bernard Cribbins",
+     "pred": "Daleks' Invasion Earth 2150 A.D."
+    },
+    {
+     "doc": "docred_Naomi (wrestler)",
+     "pred": "November 30, 1987"
+    },
+    {
+     "doc": "docred_Justinian Tamusuza",
+     "pred": "Queen's University Belfast"
+    }
+   ]
+  },
+  {
+   "benchmark": "GENIA",
+   "n_docs": 3856,
+   "n_gold_mentions": 8662,
+   "n_predictions": 9314,
+   "grounded": 9151,
+   "ungrounded": 163,
+   "grounded_rate": 0.982499,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  },
+  {
+   "benchmark": "CrossNER-ai",
+   "n_docs": 350,
+   "n_gold_mentions": 1540,
+   "n_predictions": 1423,
+   "grounded": 1395,
+   "ungrounded": 28,
+   "grounded_rate": 0.980323,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  },
+  {
+   "benchmark": "CrossNER-literature",
+   "n_docs": 400,
+   "n_gold_mentions": 2130,
+   "n_predictions": 1912,
+   "grounded": 1855,
+   "ungrounded": 57,
+   "grounded_rate": 0.970188,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  },
+  {
+   "benchmark": "CrossNER-music",
+   "n_docs": 380,
+   "n_gold_mentions": 2678,
+   "n_predictions": 2591,
+   "grounded": 2555,
+   "ungrounded": 36,
+   "grounded_rate": 0.986106,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  },
+  {
+   "benchmark": "CrossNER-politics",
+   "n_docs": 541,
+   "n_gold_mentions": 3482,
+   "n_predictions": 3637,
+   "grounded": 3609,
+   "ungrounded": 28,
+   "grounded_rate": 0.992301,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  },
+  {
+   "benchmark": "CrossNER-science",
+   "n_docs": 450,
+   "n_gold_mentions": 2536,
+   "n_predictions": 2307,
+   "grounded": 2265,
+   "ungrounded": 42,
+   "grounded_rate": 0.981795,
+   "ungrounded_correct": 0,
+   "ungrounded_correct_rate": 0.0,
+   "gold_not_in_source": 0,
+   "gold_not_in_source_rate": 0.0,
+   "examples": []
+  }
+ ],
+ "total_predictions": 42422,
+ "total_ungrounded_correct": 8
+}

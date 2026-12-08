@@ -1,0 +1,61 @@
+{
+ "n_docs": 100,
+ "n_boot": 5000,
+ "seed": 42,
+ "contrasts": {
+  "minimal_schema_minus_generic_ner": {
+   "detection": {
+    "observed_diff": -0.002748030337617613,
+    "ci_low": -0.024833302286804502,
+    "ci_high": 0.018553429144142954,
+    "p_value": 0.7876,
+    "significant": false,
+    "n_boot": 5000
+   },
+   "conformance_tier1": {
+    "observed_diff": 0.3008175881907635,
+    "ci_low": 0.2711655707760997,
+    "ci_high": 0.33037912125871843,
+    "p_value": 0.0,
+    "significant": true,
+    "n_boot": 5000
+   }
+  },
+  "schema_aligned_minus_minimal_schema": {
+   "detection": {
+    "observed_diff": 0.002153290250049622,
+    "ci_low": -0.01684335490993254,
+    "ci_high": 0.02188830860935012,
+    "p_value": 0.848,
+    "significant": false,
+    "n_boot": 5000
+   },
+   "conformance_tier1": {
+    "observed_diff": 0.011765621972631979,
+    "ci_low": -0.015284047110865558,
+    "ci_high": 0.03655043442147229,
+    "p_value": 0.3824,
+    "significant": false,
+    "n_boot": 5000
+   }
+  },
+  "schema_aligned_minus_generic_ner": {
+   "detection": {
+    "observed_diff": -0.0005947400875679909,
+    "ci_low": -0.02388764269355972,
+    "ci_high": 0.02294904373421175,
+    "p_value": 0.9496,
+    "significant": false,
+    "n_boot": 5000
+   },
+   "conformance_tier1": {
+    "observed_diff": 0.31258321016339546,
+    "ci_low": 0.2824582944334695,
+    "ci_high": 0.3420743777943561,
+    "p_value": 0.0,
+    "significant": true,
+    "n_boot": 5000
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+# Scoring and figures (tested with Python 3.13 on 2026-11-21; the original scoring ran on Python 3.13.5)
+numpy==2.3.5
+scipy==1.18.1
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.27.5
+datasets==4.1.1
+pyarrow==21.0.0
+huggingface_hub==1.33.0
+matplotlib==3.11.2
+python-dotenv==1.2.4
+requests==2.34.2
+tqdm==4.70.1
+# imported by the prompt and request code (modules/), needed by tools/export_prompts.py
+openai==3.57.0

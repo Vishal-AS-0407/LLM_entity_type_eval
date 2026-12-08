@@ -1,0 +1,500 @@
+{
+  "scierc": {
+    "dataset": "scierc",
+    "n_docs": 100,
+    "n_gold": 1509,
+    "tiers": {
+      "0": {
+        "name": "paper (SciERC-only table)",
+        "conditions": {
+          "generic_ner": {
+            "name_only": {
+              "precision": 0.6520119225037257,
+              "recall": 0.5798542080848244,
+              "f1": 0.6138197123816205,
+              "tp": 875,
+              "fp": 467,
+              "fn": 634
+            },
+            "type_aware": {
+              "precision": 0.11922503725782414,
+              "recall": 0.10603048376408217,
+              "f1": 0.11224131883549632,
+              "tp": 160,
+              "fp": 1182,
+              "fn": 1349
+            },
+            "n_distinct_canon_labels": 118,
+            "conditional_type_accuracy": 0.18285714285714286
+          },
+          "schema_aligned": {
+            "name_only": {
+              "precision": 0.6928213689482471,
+              "recall": 0.5500331345261763,
+              "f1": 0.6132249722940525,
+              "tp": 830,
+              "fp": 368,
+              "fn": 679
+            },
+            "type_aware": {
+              "precision": 0.47996661101836396,
+              "recall": 0.3810470510271703,
+              "f1": 0.4248245289988918,
+              "tp": 575,
+              "fp": 623,
+              "fn": 934
+            },
+            "n_distinct_canon_labels": 7,
+            "conditional_type_accuracy": 0.6927710843373494
+          }
+        },
+        "deltas": {
+          "detection_name_only": -0.0005947400875679909,
+          "conformance_type_aware": 0.31258321016339546,
+          "conditional_type_accuracy": 0.5099139414802065
+        }
+      },
+      "1": {
+        "name": "tier1 expansion",
+        "conditions": {
+          "generic_ner": {
+            "name_only": {
+              "precision": 0.6520119225037257,
+              "recall": 0.5798542080848244,
+              "f1": 0.6138197123816205,
+              "tp": 875,
+              "fp": 467,
+              "fn": 634
+            },
+            "type_aware": {
+              "precision": 0.11922503725782414,
+              "recall": 0.10603048376408217,
+              "f1": 0.11224131883549632,
+              "tp": 160,
+              "fp": 1182,
+              "fn": 1349
+            },
+            "n_distinct_canon_labels": 118,
+            "conditional_type_accuracy": 0.18285714285714286
+          },
+          "schema_aligned": {
+            "name_only": {
+              "precision": 0.6928213689482471,
+              "recall": 0.5500331345261763,
+              "f1": 0.6132249722940525,
+              "tp": 830,
+              "fp": 368,
+              "fn": 679
+            },
+            "type_aware": {
+              "precision": 0.47996661101836396,
+              "recall": 0.3810470510271703,
+              "f1": 0.4248245289988918,
+              "tp": 575,
+              "fp": 623,
+              "fn": 934
+            },
+            "n_distinct_canon_labels": 7,
+            "conditional_type_accuracy": 0.6927710843373494
+          }
+        },
+        "deltas": {
+          "detection_name_only": -0.0005947400875679909,
+          "conformance_type_aware": 0.31258321016339546,
+          "conditional_type_accuracy": 0.5099139414802065
+        }
+      },
+      "2": {
+        "name": "tier2 schema-gloss",
+        "conditions": {
+          "generic_ner": {
+            "name_only": {
+              "precision": 0.6520119225037257,
+              "recall": 0.5798542080848244,
+              "f1": 0.6138197123816205,
+              "tp": 875,
+              "fp": 467,
+              "fn": 634
+            },
+            "type_aware": {
+              "precision": 0.28539493293591656,
+              "recall": 0.2538104705102717,
+              "f1": 0.2686776569624693,
+              "tp": 383,
+              "fp": 959,
+              "fn": 1126
+            },
+            "n_distinct_canon_labels": 112,
+            "conditional_type_accuracy": 0.4377142857142857
+          },
+          "schema_aligned": {
+            "name_only": {
+              "precision": 0.6928213689482471,
+              "recall": 0.5500331345261763,
+              "f1": 0.6132249722940525,
+              "tp": 830,
+              "fp": 368,
+              "fn": 679
+            },
+            "type_aware": {
+              "precision": 0.47996661101836396,
+              "recall": 0.3810470510271703,
+              "f1": 0.4248245289988918,
+              "tp": 575,
+              "fp": 623,
+              "fn": 934
+            },
+            "n_distinct_canon_labels": 7,
+            "conditional_type_accuracy": 0.6927710843373494
+          }
+        },
+        "deltas": {
+          "detection_name_only": -0.0005947400875679909,
+          "conformance_type_aware": 0.15614687203642247,
+          "conditional_type_accuracy": 0.25505679862306363
+        }
+      }
+    },
+    "inventory": {
+      "generic_ner": {
+        "n_spans": 1342,
+        "n_distinct_raw_surfaces": 128,
+        "top_raw": [
+          [
+            "concept",
+            433
+          ],
+          [
+            "method",
+            195
+          ],
+          [
+            "system",
+            48
+          ],
+          [
+            "task",
+            40
+          ],
+          [
+            "technical_term",
+            40
+          ],
+          [
+            "abbreviation",
+            35
+          ],
+          [
+            "metric",
+            33
+          ],
+          [
+            "technical term",
+            32
+          ],
+          [
+            "model",
+            32
+          ],
+          [
+            "dataset",
+            31
+          ],
+          [
+            "data",
+            29
+          ],
+          [
+            "technicalterm",
+            23
+          ]
+        ]
+      },
+      "schema_aligned": {
+        "n_spans": 1198,
+        "n_distinct_raw_surfaces": 7,
+        "top_raw": [
+          [
+            "other scientific term",
+            539
+          ],
+          [
+            "method",
+            241
+          ],
+          [
+            "task",
+            126
+          ],
+          [
+            "material",
+            122
+          ],
+          [
+            "generic term",
+            115
+          ],
+          [
+            "metric",
+            53
+          ],
+          [
+            "",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "docred": {
+    "dataset": "docred",
+    "n_docs": 250,
+    "n_gold": 4748,
+    "tiers": {
+      "0": {
+        "name": "paper (SciERC-only table)",
+        "conditions": {
+          "generic_ner": {
+            "name_only": {
+              "precision": 0.6609341057204924,
+              "recall": 0.768955349620893,
+              "f1": 0.7108644859813084,
+              "tp": 3651,
+              "fp": 1873,
+              "fn": 1097
+            },
+            "type_aware": {
+              "precision": 0.01900796524257784,
+              "recall": 0.02211457455770851,
+              "f1": 0.02044392523364486,
+              "tp": 105,
+              "fp": 5419,
+              "fn": 4643
+            },
+            "n_distinct_canon_labels": 244,
+            "conditional_type_accuracy": 0.02875924404272802
+          },
+          "schema_aligned": {
+            "name_only": {
+              "precision": 0.8302449414270501,
+              "recall": 0.8209772535804549,
+              "f1": 0.8255850894842741,
+              "tp": 3898,
+              "fp": 797,
+              "fn": 850
+            },
+            "type_aware": {
+              "precision": 0.7644302449414271,
+              "recall": 0.7558972198820556,
+              "f1": 0.7601397860849306,
+              "tp": 3589,
+              "fp": 1106,
+              "fn": 1159
+            },
+            "n_distinct_canon_labels": 8,
+            "conditional_type_accuracy": 0.9207285787583376
+          }
+        },
+        "deltas": {
+          "detection_name_only": 0.11472060350296576,
+          "conformance_type_aware": 0.7396958608512857,
+          "conditional_type_accuracy": 0.8919693347156096
+        }
+      },
+      "1": {
+        "name": "tier1 expansion",
+        "conditions": {
+          "generic_ner": {
+            "name_only": {
+              "precision": 0.6609341057204924,
+              "recall": 0.768955349620893,
+              "f1": 0.7108644859813084,
+              "tp": 3651,
+              "fp": 1873,
+              "fn": 1097
+            },
+            "type_aware": {
+              "precision": 0.3788921071687183,
+              "recall": 0.4408171861836563,
+              "f1": 0.4075155763239875,
+              "tp": 2093,
+              "fp": 3431,
+              "fn": 2655
+            },
+            "n_distinct_canon_labels": 243,
+            "conditional_type_accuracy": 0.5732675979183786
+          },
+          "schema_aligned": {
+            "name_only": {
+              "precision": 0.8302449414270501,
+              "recall": 0.8209772535804549,
+              "f1": 0.8255850894842741,
+              "tp": 3898,
+              "fp": 797,
+              "fn": 850
+            },
+            "type_aware": {
+              "precision": 0.7644302449414271,
+              "recall": 0.7558972198820556,
+              "f1": 0.7601397860849306,
+              "tp": 3589,
+              "fp": 1106,
+              "fn": 1159
+            },
+            "n_distinct_canon_labels": 8,
+            "conditional_type_accuracy": 0.9207285787583376
+          }
+        },
+        "deltas": {
+          "detection_name_only": 0.11472060350296576,
+          "conformance_type_aware": 0.3526242097609431,
+          "conditional_type_accuracy": 0.347460980839959
+        }
+      },
+      "2": {
+        "name": "tier2 schema-gloss",
+        "conditions": {
+          "generic_ner": {
+            "name_only": {
+              "precision": 0.6609341057204924,
+              "recall": 0.768955349620893,
+              "f1": 0.7108644859813084,
+              "tp": 3651,
+              "fp": 1873,
+              "fn": 1097
+            },
+            "type_aware": {
+              "precision": 0.49257784214337436,
+              "recall": 0.573083403538332,
+              "f1": 0.5297897196261683,
+              "tp": 2721,
+              "fp": 2803,
+              "fn": 2027
+            },
+            "n_distinct_canon_labels": 235,
+            "conditional_type_accuracy": 0.7452752670501233
+          },
+          "schema_aligned": {
+            "name_only": {
+              "precision": 0.8302449414270501,
+              "recall": 0.8209772535804549,
+              "f1": 0.8255850894842741,
+              "tp": 3898,
+              "fp": 797,
+              "fn": 850
+            },
+            "type_aware": {
+              "precision": 0.7644302449414271,
+              "recall": 0.7558972198820556,
+              "f1": 0.7601397860849306,
+              "tp": 3589,
+              "fp": 1106,
+              "fn": 1159
+            },
+            "n_distinct_canon_labels": 8,
+            "conditional_type_accuracy": 0.9207285787583376
+          }
+        },
+        "deltas": {
+          "detection_name_only": 0.11472060350296576,
+          "conformance_type_aware": 0.23035006645876233,
+          "conditional_type_accuracy": 0.17545331170821432
+        }
+      }
+    },
+    "inventory": {
+      "generic_ner": {
+        "n_spans": 5524,
+        "n_distinct_raw_surfaces": 258,
+        "top_raw": [
+          [
+            "location",
+            1050
+          ],
+          [
+            "organization",
+            780
+          ],
+          [
+            "person",
+            778
+          ],
+          [
+            "date",
+            540
+          ],
+          [
+            "concept",
+            504
+          ],
+          [
+            "quantity",
+            216
+          ],
+          [
+            "time",
+            166
+          ],
+          [
+            "event",
+            143
+          ],
+          [
+            "work",
+            93
+          ],
+          [
+            "title",
+            88
+          ],
+          [
+            "group",
+            71
+          ],
+          [
+            "region",
+            38
+          ]
+        ]
+      },
+      "schema_aligned": {
+        "n_spans": 4695,
+        "n_distinct_raw_surfaces": 8,
+        "top_raw": [
+          [
+            "loc",
+            1234
+          ],
+          [
+            "time",
+            847
+          ],
+          [
+            "org",
+            783
+          ],
+          [
+            "per",
+            783
+          ],
+          [
+            "misc",
+            686
+          ],
+          [
+            "num",
+            355
+          ],
+          [
+            "",
+            6
+          ],
+          [
+            "msch",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

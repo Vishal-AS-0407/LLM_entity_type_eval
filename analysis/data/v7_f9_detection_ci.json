@@ -1,0 +1,80 @@
+{
+  "n_boot": 5000,
+  "seed": 42,
+  "datasets": {
+    "scierc": {
+      "n_docs": 100,
+      "detection": {
+        "observed_diff": -0.0005947400875679909,
+        "ci_low": -0.02388764269355972,
+        "ci_high": 0.02294904373421175,
+        "p_value": 0.9496,
+        "significant": false,
+        "n_boot": 5000
+      },
+      "conformance_by_tier": {
+        "0": {
+          "observed_diff": 0.31258321016339546,
+          "ci_low": 0.28335885600181665,
+          "ci_high": 0.34207436691152104,
+          "p_value": 0.0,
+          "significant": true,
+          "n_boot": 5000
+        },
+        "1": {
+          "observed_diff": 0.31258321016339546,
+          "ci_low": 0.2834351258368276,
+          "ci_high": 0.3421917235415952,
+          "p_value": 0.0,
+          "significant": true,
+          "n_boot": 5000
+        },
+        "2": {
+          "observed_diff": 0.15614687203642247,
+          "ci_low": 0.12462384597674966,
+          "ci_high": 0.18756955886875018,
+          "p_value": 0.0,
+          "significant": true,
+          "n_boot": 5000
+        }
+      }
+    },
+    "docred": {
+      "n_docs": 250,
+      "detection": {
+        "observed_diff": 0.11472060350296576,
+        "ci_low": 0.09735288252230048,
+        "ci_high": 0.13171566487466052,
+        "p_value": 0.0,
+        "significant": true,
+        "n_boot": 5000
+      },
+      "conformance_by_tier": {
+        "0": {
+          "observed_diff": 0.7396958608512857,
+          "ci_low": 0.7211785584868513,
+          "ci_high": 0.7569306880921562,
+          "p_value": 0.0,
+          "significant": true,
+          "n_boot": 5000
+        },
+        "1": {
+          "observed_diff": 0.3526242097609431,
+          "ci_low": 0.3302856924847439,
+          "ci_high": 0.37563688903803055,
+          "p_value": 0.0,
+          "significant": true,
+          "n_boot": 5000
+        },
+        "2": {
+          "observed_diff": 0.23035006645876233,
+          "ci_low": 0.20937475402895409,
+          "ci_high": 0.25237908416177646,
+          "p_value": 0.0,
+          "significant": true,
+          "n_boot": 5000
+        }
+      }
+    }
+  }
+}

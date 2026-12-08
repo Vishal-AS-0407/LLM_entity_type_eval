@@ -1,0 +1,734 @@
+{
+  "experiment": "R3_scierc_restricted_schema",
+  "n_docs": 100,
+  "model": "openai/gpt-oss-120b",
+  "effort": "medium",
+  "inference_seconds": 0.0,
+  "gold_all_types": 1509,
+  "gold_restricted": 698,
+  "restricted_system_prompt": "You are an expert scientific information extraction system. Extract entities and relations from scientific text using EXACTLY these entity types:\n- task: ML/AI tasks (e.g., named entity recognition, machine translation)\n- method: algorithms, models, systems (e.g., BERT, LSTM, SVM)\n- metric: evaluation metrics (e.g., F1 score, BLEU, accuracy)\n\nReturn ONLY valid JSON: {\"entities\": [{\"name\": \"span\", \"type\": \"entity_type\"}], \"relations\": [{\"subject\": \"e1\", \"predicate\": \"RELATION\", \"object\": \"e2\"}]}\nUse verbatim minimal spans from the text. Use these relation types only: USED-FOR, FEATURE-OF, HYPONYM-OF, EVALUATE-FOR, PART-OF, COMPARE, CONJUNCTION.",
+  "gold_sets": {
+    "restricted_TaskMethodMetric": {
+      "n_gold": 698
+    },
+    "all_six_types": {
+      "n_gold": 1509
+    },
+    "dropped_Material_OtherSci_Generic": {
+      "n_gold": 811
+    }
+  },
+  "conditions": {
+    "restricted_TaskMethodMetric|generic_ner": {
+      "detection_fuzzy": {
+        "precision": 0.342026825633383,
+        "recall": 0.6575931232091691,
+        "f1": 0.44999999999999996,
+        "tp": 459,
+        "fp": 883,
+        "fn": 239
+      },
+      "detection_exact": {
+        "precision": 0.30625931445603577,
+        "recall": 0.5888252148997135,
+        "f1": 0.40294117647058825,
+        "tp": 411,
+        "fp": 931,
+        "fn": 287
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.11997019374068554,
+        "recall": 0.23065902578796563,
+        "f1": 0.15784313725490198,
+        "tp": 161,
+        "fp": 1181,
+        "fn": 537
+      },
+      "n_pred": 1342,
+      "fp_profile_fuzzy": {
+        "n_fp": 883,
+        "proper_like_rate": 0.1245753114382786,
+        "mean_len_tokens": 2.2095130237825593
+      },
+      "recall_by_gold_type": {
+        "Method": {
+          "gold": 386,
+          "recall": 0.7383419689119171
+        },
+        "Metric": {
+          "gold": 67,
+          "recall": 0.47761194029850745
+        },
+        "Task": {
+          "gold": 245,
+          "recall": 0.5795918367346938
+        }
+      }
+    },
+    "restricted_TaskMethodMetric|schema_aligned": {
+      "detection_fuzzy": {
+        "precision": 0.3814691151919866,
+        "recall": 0.6547277936962751,
+        "f1": 0.48206751054852326,
+        "tp": 457,
+        "fp": 741,
+        "fn": 241
+      },
+      "detection_exact": {
+        "precision": 0.33889816360601,
+        "recall": 0.5816618911174785,
+        "f1": 0.4282700421940928,
+        "tp": 406,
+        "fp": 792,
+        "fn": 292
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.2287145242070117,
+        "recall": 0.39255014326647564,
+        "f1": 0.28902953586497887,
+        "tp": 274,
+        "fp": 924,
+        "fn": 424
+      },
+      "n_pred": 1198,
+      "fp_profile_fuzzy": {
+        "n_fp": 741,
+        "proper_like_rate": 0.058029689608636977,
+        "mean_len_tokens": 2.426450742240216
+      },
+      "recall_by_gold_type": {
+        "Method": {
+          "gold": 386,
+          "recall": 0.7176165803108808
+        },
+        "Metric": {
+          "gold": 67,
+          "recall": 0.6119402985074627
+        },
+        "Task": {
+          "gold": 245,
+          "recall": 0.5673469387755102
+        }
+      }
+    },
+    "restricted_TaskMethodMetric|restricted_schema": {
+      "detection_fuzzy": {
+        "precision": 0.6017699115044248,
+        "recall": 0.4871060171919771,
+        "f1": 0.53840063341251,
+        "tp": 340,
+        "fp": 225,
+        "fn": 358
+      },
+      "detection_exact": {
+        "precision": 0.5185840707964602,
+        "recall": 0.4197707736389685,
+        "f1": 0.46397466349960415,
+        "tp": 293,
+        "fp": 272,
+        "fn": 405
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.5398230088495575,
+        "recall": 0.4369627507163324,
+        "f1": 0.4829770387965162,
+        "tp": 305,
+        "fp": 260,
+        "fn": 393
+      },
+      "n_pred": 565,
+      "fp_profile_fuzzy": {
+        "n_fp": 225,
+        "proper_like_rate": 0.07555555555555556,
+        "mean_len_tokens": 2.9466666666666668
+      },
+      "recall_by_gold_type": {
+        "Method": {
+          "gold": 386,
+          "recall": 0.5440414507772021
+        },
+        "Metric": {
+          "gold": 67,
+          "recall": 0.417910447761194
+        },
+        "Task": {
+          "gold": 245,
+          "recall": 0.4163265306122449
+        }
+      }
+    },
+    "all_six_types|generic_ner": {
+      "detection_fuzzy": {
+        "precision": 0.6527570789865872,
+        "recall": 0.5805168986083499,
+        "f1": 0.6145212206243423,
+        "tp": 876,
+        "fp": 466,
+        "fn": 633
+      },
+      "detection_exact": {
+        "precision": 0.5961251862891207,
+        "recall": 0.5301524188204109,
+        "f1": 0.5612065941774816,
+        "tp": 800,
+        "fp": 542,
+        "fn": 709
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.11997019374068554,
+        "recall": 0.10669317428760769,
+        "f1": 0.11294282707821818,
+        "tp": 161,
+        "fp": 1181,
+        "fn": 1348
+      },
+      "n_pred": 1342,
+      "fp_profile_fuzzy": {
+        "n_fp": 466,
+        "proper_like_rate": 0.1888412017167382,
+        "mean_len_tokens": 2.167381974248927
+      },
+      "recall_by_gold_type": {
+        "Generic": {
+          "gold": 194,
+          "recall": 0.06701030927835051
+        },
+        "Material": {
+          "gold": 147,
+          "recall": 0.6938775510204082
+        },
+        "Method": {
+          "gold": 386,
+          "recall": 0.7383419689119171
+        },
+        "Metric": {
+          "gold": 67,
+          "recall": 0.47761194029850745
+        },
+        "OtherScientificTerm": {
+          "gold": 470,
+          "recall": 0.6446808510638298
+        },
+        "Task": {
+          "gold": 245,
+          "recall": 0.5755102040816327
+        }
+      }
+    },
+    "all_six_types|schema_aligned": {
+      "detection_fuzzy": {
+        "precision": 0.6928213689482471,
+        "recall": 0.5500331345261763,
+        "f1": 0.6132249722940525,
+        "tp": 830,
+        "fp": 368,
+        "fn": 679
+      },
+      "detection_exact": {
+        "precision": 0.6227045075125208,
+        "recall": 0.4943671305500331,
+        "f1": 0.551163649796823,
+        "tp": 746,
+        "fp": 452,
+        "fn": 763
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.47996661101836396,
+        "recall": 0.3810470510271703,
+        "f1": 0.4248245289988918,
+        "tp": 575,
+        "fp": 623,
+        "fn": 934
+      },
+      "n_pred": 1198,
+      "fp_profile_fuzzy": {
+        "n_fp": 368,
+        "proper_like_rate": 0.06793478260869565,
+        "mean_len_tokens": 2.567934782608696
+      },
+      "recall_by_gold_type": {
+        "Generic": {
+          "gold": 194,
+          "recall": 0.17525773195876287
+        },
+        "Material": {
+          "gold": 147,
+          "recall": 0.5714285714285714
+        },
+        "Method": {
+          "gold": 386,
+          "recall": 0.7150259067357513
+        },
+        "Metric": {
+          "gold": 67,
+          "recall": 0.6119402985074627
+        },
+        "OtherScientificTerm": {
+          "gold": 470,
+          "recall": 0.5446808510638298
+        },
+        "Task": {
+          "gold": 245,
+          "recall": 0.5673469387755102
+        }
+      }
+    },
+    "all_six_types|restricted_schema": {
+      "detection_fuzzy": {
+        "precision": 0.7221238938053097,
+        "recall": 0.27037773359840955,
+        "f1": 0.3934426229508197,
+        "tp": 408,
+        "fp": 157,
+        "fn": 1101
+      },
+      "detection_exact": {
+        "precision": 0.6283185840707964,
+        "recall": 0.23525513585155733,
+        "f1": 0.34233365477338473,
+        "tp": 355,
+        "fp": 210,
+        "fn": 1154
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.5398230088495575,
+        "recall": 0.20212060967528164,
+        "f1": 0.29411764705882354,
+        "tp": 305,
+        "fp": 260,
+        "fn": 1204
+      },
+      "n_pred": 565,
+      "fp_profile_fuzzy": {
+        "n_fp": 157,
+        "proper_like_rate": 0.07006369426751592,
+        "mean_len_tokens": 3.178343949044586
+      },
+      "recall_by_gold_type": {
+        "Generic": {
+          "gold": 194,
+          "recall": 0.020618556701030927
+        },
+        "Material": {
+          "gold": 147,
+          "recall": 0.034013605442176874
+        },
+        "Method": {
+          "gold": 386,
+          "recall": 0.5414507772020726
+        },
+        "Metric": {
+          "gold": 67,
+          "recall": 0.417910447761194
+        },
+        "OtherScientificTerm": {
+          "gold": 470,
+          "recall": 0.12978723404255318
+        },
+        "Task": {
+          "gold": 245,
+          "recall": 0.4122448979591837
+        }
+      }
+    },
+    "dropped_Material_OtherSci_Generic|generic_ner": {
+      "detection_fuzzy": {
+        "precision": 0.3152011922503726,
+        "recall": 0.5215782983970407,
+        "f1": 0.3929400836042731,
+        "tp": 423,
+        "fp": 919,
+        "fn": 388
+      },
+      "detection_exact": {
+        "precision": 0.28986587183308493,
+        "recall": 0.4796547472256473,
+        "f1": 0.36135624709707387,
+        "tp": 389,
+        "fp": 953,
+        "fn": 422
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1342,
+        "fn": 811
+      },
+      "n_pred": 1342,
+      "fp_profile_fuzzy": {
+        "n_fp": 919,
+        "proper_like_rate": 0.1381936887921654,
+        "mean_len_tokens": 2.364526659412405
+      },
+      "recall_by_gold_type": {
+        "Generic": {
+          "gold": 194,
+          "recall": 0.07731958762886598
+        },
+        "Material": {
+          "gold": 147,
+          "recall": 0.7006802721088435
+        },
+        "OtherScientificTerm": {
+          "gold": 470,
+          "recall": 0.648936170212766
+        }
+      }
+    },
+    "dropped_Material_OtherSci_Generic|schema_aligned": {
+      "detection_fuzzy": {
+        "precision": 0.31552587646076796,
+        "recall": 0.46609124537607893,
+        "f1": 0.3763066202090593,
+        "tp": 378,
+        "fp": 820,
+        "fn": 433
+      },
+      "detection_exact": {
+        "precision": 0.2838063439065108,
+        "recall": 0.4192355117139334,
+        "f1": 0.33847685415629664,
+        "tp": 340,
+        "fp": 858,
+        "fn": 471
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.25125208681135225,
+        "recall": 0.3711467324290999,
+        "f1": 0.2996515679442509,
+        "tp": 301,
+        "fp": 897,
+        "fn": 510
+      },
+      "n_pred": 1198,
+      "fp_profile_fuzzy": {
+        "n_fp": 820,
+        "proper_like_rate": 0.07560975609756097,
+        "mean_len_tokens": 2.5621951219512193
+      },
+      "recall_by_gold_type": {
+        "Generic": {
+          "gold": 194,
+          "recall": 0.18041237113402062
+        },
+        "Material": {
+          "gold": 147,
+          "recall": 0.5782312925170068
+        },
+        "OtherScientificTerm": {
+          "gold": 470,
+          "recall": 0.548936170212766
+        }
+      }
+    },
+    "dropped_Material_OtherSci_Generic|restricted_schema": {
+      "detection_fuzzy": {
+        "precision": 0.13097345132743363,
+        "recall": 0.09124537607891492,
+        "f1": 0.10755813953488372,
+        "tp": 74,
+        "fp": 491,
+        "fn": 737
+      },
+      "detection_exact": {
+        "precision": 0.10973451327433628,
+        "recall": 0.07644882860665844,
+        "f1": 0.09011627906976745,
+        "tp": 62,
+        "fp": 503,
+        "fn": 749
+      },
+      "type_aware_fuzzy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 565,
+        "fn": 811
+      },
+      "n_pred": 565,
+      "fp_profile_fuzzy": {
+        "n_fp": 491,
+        "proper_like_rate": 0.06313645621181263,
+        "mean_len_tokens": 2.8676171079429733
+      },
+      "recall_by_gold_type": {
+        "Generic": {
+          "gold": 194,
+          "recall": 0.02577319587628866
+        },
+        "Material": {
+          "gold": 147,
+          "recall": 0.047619047619047616
+        },
+        "OtherScientificTerm": {
+          "gold": 470,
+          "recall": 0.13191489361702127
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "restricted_TaskMethodMetric|restricted_schema_minus_generic_ner": {
+      "detection_fuzzy": {
+        "delta": 0.08840063341251003,
+        "boot_mean": 0.0886623963124386,
+        "ci95_lo": 0.04520412963112622,
+        "ci95_hi": 0.13111704280883715,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "detection_exact": {
+        "delta": 0.0610334870290159,
+        "boot_mean": 0.06078859281660318,
+        "ci95_lo": 0.016531580277388668,
+        "ci95_hi": 0.1040733871694946,
+        "p_two_sided_sign_flip": 0.0048
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.32513390154161426,
+        "boot_mean": 0.3251359278528591,
+        "ci95_lo": 0.2785903622219231,
+        "ci95_hi": 0.3697656741713594,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.25974308587104183,
+      "delta_recall": -0.17048710601719197
+    },
+    "restricted_TaskMethodMetric|schema_aligned_minus_generic_ner": {
+      "detection_fuzzy": {
+        "delta": 0.032067510548523304,
+        "boot_mean": 0.03195055971478891,
+        "ci95_lo": 0.005512345019686406,
+        "ci95_hi": 0.05785755610202837,
+        "p_two_sided_sign_flip": 0.0168
+      },
+      "detection_exact": {
+        "delta": 0.025328865723504568,
+        "boot_mean": 0.02508383721196914,
+        "ci95_lo": -0.00030920196293660306,
+        "ci95_hi": 0.05047665879249041,
+        "p_two_sided_sign_flip": 0.0536
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.1311863986100769,
+        "boot_mean": 0.1312294108185441,
+        "ci95_lo": 0.10174776068882688,
+        "ci95_hi": 0.161282278163226,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.03944228955860363,
+      "delta_recall": -0.002865329512893977
+    },
+    "restricted_TaskMethodMetric|restricted_schema_minus_schema_aligned": {
+      "detection_fuzzy": {
+        "delta": 0.05633312286398673,
+        "boot_mean": 0.05601562104651459,
+        "ci95_lo": 0.014287352596284808,
+        "ci95_hi": 0.09654784985855432,
+        "p_two_sided_sign_flip": 0.0098
+      },
+      "detection_exact": {
+        "delta": 0.03570462130551133,
+        "boot_mean": 0.03544603579867278,
+        "ci95_lo": -0.0039073819545607765,
+        "ci95_hi": 0.07277423036864016,
+        "p_two_sided_sign_flip": 0.0772
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.19394750293153734,
+        "boot_mean": 0.19383541390448417,
+        "ci95_lo": 0.1531418635254239,
+        "ci95_hi": 0.23203025321514104,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.2203007963124382,
+      "delta_recall": -0.167621776504298
+    },
+    "all_six_types|restricted_schema_minus_generic_ner": {
+      "detection_fuzzy": {
+        "delta": -0.22107859767352261,
+        "boot_mean": -0.22126370012420202,
+        "ci95_lo": -0.2508658329799697,
+        "ci95_hi": -0.19137854801091284,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "detection_exact": {
+        "delta": -0.2188729394040969,
+        "boot_mean": -0.21904556328040248,
+        "ci95_lo": -0.2509616259363591,
+        "ci95_hi": -0.1868666776582354,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.18117481998060536,
+        "boot_mean": 0.18126197552926532,
+        "ci95_lo": 0.15156866391216706,
+        "ci95_hi": 0.21024233470287285,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.06936681481872253,
+      "delta_recall": -0.3101391650099403
+    },
+    "all_six_types|schema_aligned_minus_generic_ner": {
+      "detection_fuzzy": {
+        "delta": -0.0012962483302898509,
+        "boot_mean": -0.0012336459915414778,
+        "ci95_lo": -0.024622647917742713,
+        "ci95_hi": 0.022832247114189592,
+        "p_two_sided_sign_flip": 0.9116
+      },
+      "detection_exact": {
+        "delta": -0.01004294438065867,
+        "boot_mean": -0.010136854828597263,
+        "ci95_lo": -0.03400287424915321,
+        "ci95_hi": 0.013033812353364562,
+        "p_two_sided_sign_flip": 0.3886
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.3118817019206736,
+        "boot_mean": 0.3119290481864502,
+        "ci95_lo": 0.28235369288246015,
+        "ci95_hi": 0.34149307088873926,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.040064289961659894,
+      "delta_recall": -0.03048376408217357
+    },
+    "all_six_types|restricted_schema_minus_schema_aligned": {
+      "detection_fuzzy": {
+        "delta": -0.21978234934323276,
+        "boot_mean": -0.2199365253699243,
+        "ci95_lo": -0.2484293925958808,
+        "ci95_hi": -0.19127786594457477,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "detection_exact": {
+        "delta": -0.20882999502343824,
+        "boot_mean": -0.20899991974279172,
+        "ci95_lo": -0.23784762430536732,
+        "ci95_hi": -0.18025481240884045,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "type_aware_fuzzy": {
+        "delta": -0.13070688194006824,
+        "boot_mean": -0.1304311411849874,
+        "ci95_lo": -0.1578493209932758,
+        "ci95_hi": -0.10191578287110246,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.02930252485706264,
+      "delta_recall": -0.27965540092776675
+    },
+    "dropped_Material_OtherSci_Generic|restricted_schema_minus_generic_ner": {
+      "detection_fuzzy": {
+        "delta": -0.28538194406938944,
+        "boot_mean": -0.2852296315662773,
+        "ci95_lo": -0.32071425591875485,
+        "ci95_hi": -0.24847935116615683,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "detection_exact": {
+        "delta": -0.27123996802730643,
+        "boot_mean": -0.271153036146482,
+        "ci95_lo": -0.3069032962763799,
+        "ci95_hi": -0.23515845707926888,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.0,
+        "boot_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "p_two_sided_sign_flip": 2.0
+      },
+      "delta_precision": -0.18422774092293895,
+      "delta_recall": -0.4303329223181258
+    },
+    "dropped_Material_OtherSci_Generic|schema_aligned_minus_generic_ner": {
+      "detection_fuzzy": {
+        "delta": -0.01663346339521382,
+        "boot_mean": -0.016574503563659086,
+        "ci95_lo": -0.043934431943950254,
+        "ci95_hi": 0.01083853933046888,
+        "p_two_sided_sign_flip": 0.2328
+      },
+      "detection_exact": {
+        "delta": -0.022879392940777232,
+        "boot_mean": -0.0229978536406368,
+        "ci95_lo": -0.049514564561117205,
+        "ci95_hi": 0.003615401938835812,
+        "p_two_sided_sign_flip": 0.0862
+      },
+      "type_aware_fuzzy": {
+        "delta": 0.2996515679442509,
+        "boot_mean": 0.2998185148370769,
+        "ci95_lo": 0.27046140695818216,
+        "ci95_hi": 0.32843244440633396,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": 0.0003246842103953873,
+      "delta_recall": -0.055487053020961796
+    },
+    "dropped_Material_OtherSci_Generic|restricted_schema_minus_schema_aligned": {
+      "detection_fuzzy": {
+        "delta": -0.26874848067417556,
+        "boot_mean": -0.26845970671643005,
+        "ci95_lo": -0.3003335547332554,
+        "ci95_hi": -0.23581737255195093,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "detection_exact": {
+        "delta": -0.2483605750865292,
+        "boot_mean": -0.24832282454031207,
+        "ci95_lo": -0.279375823284439,
+        "ci95_hi": -0.21729181426393673,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "type_aware_fuzzy": {
+        "delta": -0.2996515679442509,
+        "boot_mean": -0.2994919970331239,
+        "ci95_lo": -0.3280126493188457,
+        "ci95_hi": -0.27008351530544333,
+        "p_two_sided_sign_flip": 0.0
+      },
+      "delta_precision": -0.18455242513333434,
+      "delta_recall": -0.374845869297164
+    }
+  },
+  "gold_surface_profile": {
+    "restricted_TaskMethodMetric": {
+      "n": 698,
+      "proper_like_rate": 0.06876790830945559
+    },
+    "dropped_Material_OtherSci_Generic": {
+      "n": 811,
+      "proper_like_rate": 0.04562268803945746
+    },
+    "all_six_types": {
+      "n": 1509,
+      "proper_like_rate": 0.05632869449966865
+    }
+  },
+  "off_schema_suppression": {
+    "generic_ner": {
+      "recall_kept": 0.6575931232091691,
+      "recall_dropped": 0.5215782983970407
+    },
+    "schema_aligned": {
+      "recall_kept": 0.6547277936962751,
+      "recall_dropped": 0.46609124537607893,
+      "suppression_vs_generic_kept": 0.004357298474945481,
+      "suppression_vs_generic_dropped": 0.1063829787234043,
+      "selectivity_ratio": 24.41489361702158
+    },
+    "restricted_schema": {
+      "recall_kept": 0.4871060171919771,
+      "recall_dropped": 0.09124537607891492,
+      "suppression_vs_generic_kept": 0.2592592592592592,
+      "suppression_vs_generic_dropped": 0.8250591016548463,
+      "selectivity_ratio": 3.1823708206686936
+    }
+  }
+}

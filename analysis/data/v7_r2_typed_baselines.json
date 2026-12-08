@@ -1,0 +1,2017 @@
+{
+  "spacy_docred": {
+    "system": "spaCy en_core_web_lg",
+    "dataset": "docred",
+    "n_docs": 998,
+    "n_gold": 19528,
+    "n_pred": 21259,
+    "detection_exact": {
+      "precision": 0.634931088009784,
+      "recall": 0.6912126177795985,
+      "f1": 0.6618775590261603,
+      "tp": 13498,
+      "fp": 7761,
+      "fn": 6030
+    },
+    "detection_fuzzy": {
+      "precision": 0.7495178512629945,
+      "recall": 0.815956575174109,
+      "f1": 0.7813273837252066,
+      "tp": 15934,
+      "fp": 5325,
+      "fn": 3594
+    },
+    "type_aware": {
+      "strict": {
+        "precision": 0.2299261489251611,
+        "recall": 0.25030725112658747,
+        "f1": 0.23968421310711746,
+        "tp": 4888,
+        "fp": 16371,
+        "fn": 14640
+      },
+      "full": {
+        "precision": 0.5860106307916647,
+        "recall": 0.6379557558377714,
+        "f1": 0.6108809179395396,
+        "tp": 12458,
+        "fp": 8801,
+        "fn": 7070
+      }
+    },
+    "confusion": {
+      "n_aligned_pairs": 15934,
+      "gold_x_pred": [
+        {
+          "gold": "LOC",
+          "pred": "GPE",
+          "n": 2888
+        },
+        {
+          "gold": "TIME",
+          "pred": "DATE",
+          "n": 2724
+        },
+        {
+          "gold": "PER",
+          "pred": "PERSON",
+          "n": 2559
+        },
+        {
+          "gold": "ORG",
+          "pred": "ORG",
+          "n": 1728
+        },
+        {
+          "gold": "LOC",
+          "pred": "NORP",
+          "n": 764
+        },
+        {
+          "gold": "NUM",
+          "pred": "CARDINAL",
+          "n": 735
+        },
+        {
+          "gold": "MISC",
+          "pred": "ORG",
+          "n": 683
+        },
+        {
+          "gold": "LOC",
+          "pred": "LOC",
+          "n": 556
+        },
+        {
+          "gold": "LOC",
+          "pred": "ORG",
+          "n": 481
+        },
+        {
+          "gold": "MISC",
+          "pred": "WORK_OF_ART",
+          "n": 362
+        },
+        {
+          "gold": "LOC",
+          "pred": "PERSON",
+          "n": 306
+        },
+        {
+          "gold": "MISC",
+          "pred": "PERSON",
+          "n": 259
+        },
+        {
+          "gold": "LOC",
+          "pred": "FAC",
+          "n": 249
+        },
+        {
+          "gold": "MISC",
+          "pred": "EVENT",
+          "n": 193
+        },
+        {
+          "gold": "ORG",
+          "pred": "NORP",
+          "n": 175
+        },
+        {
+          "gold": "PER",
+          "pred": "ORG",
+          "n": 151
+        },
+        {
+          "gold": "ORG",
+          "pred": "PERSON",
+          "n": 145
+        },
+        {
+          "gold": "ORG",
+          "pred": "GPE",
+          "n": 99
+        },
+        {
+          "gold": "MISC",
+          "pred": "NORP",
+          "n": 84
+        },
+        {
+          "gold": "TIME",
+          "pred": "CARDINAL",
+          "n": 80
+        },
+        {
+          "gold": "NUM",
+          "pred": "QUANTITY",
+          "n": 63
+        },
+        {
+          "gold": "MISC",
+          "pred": "PRODUCT",
+          "n": 59
+        },
+        {
+          "gold": "MISC",
+          "pred": "GPE",
+          "n": 50
+        },
+        {
+          "gold": "MISC",
+          "pred": "FAC",
+          "n": 47
+        },
+        {
+          "gold": "PER",
+          "pred": "GPE",
+          "n": 47
+        }
+      ],
+      "predicted_label_distribution": {
+        "PERSON": 4175,
+        "ORG": 4082,
+        "DATE": 3843,
+        "GPE": 3546,
+        "CARDINAL": 1322,
+        "NORP": 1246,
+        "LOC": 731,
+        "ORDINAL": 624,
+        "WORK_OF_ART": 518,
+        "FAC": 390,
+        "EVENT": 272,
+        "PRODUCT": 145,
+        "QUANTITY": 100,
+        "TIME": 64,
+        "MONEY": 56,
+        "LANGUAGE": 51,
+        "PERCENT": 48,
+        "LAW": 46
+      }
+    },
+    "conformance_by_gold_type": {
+      "LOC": {
+        "aligned": 5293,
+        "type_correct": 3693,
+        "conformance": 0.6977139618363877
+      },
+      "TIME": {
+        "aligned": 2850,
+        "type_correct": 2743,
+        "conformance": 0.9624561403508772
+      },
+      "PER": {
+        "aligned": 2798,
+        "type_correct": 2559,
+        "conformance": 0.9145818441744102
+      },
+      "ORG": {
+        "aligned": 2233,
+        "type_correct": 1728,
+        "conformance": 0.77384684281236
+      },
+      "MISC": {
+        "aligned": 1842,
+        "type_correct": 757,
+        "conformance": 0.41096634093376766
+      },
+      "NUM": {
+        "aligned": 918,
+        "type_correct": 883,
+        "conformance": 0.9618736383442266
+      }
+    },
+    "reproduction_vs_shipped": {
+      "shipped_file": "preds_spacy_en_core_web_lg_docred.json",
+      "docs_identical": 998,
+      "docs_total": 998,
+      "n_pred_shipped": 21259,
+      "n_pred_rerun": 21259,
+      "shipped_detection_exact_f1": 0.6618775590261603
+    },
+    "ours_same_docs": {
+      "n_pred": 19987,
+      "detection_exact": {
+        "precision": 0.7662980937609446,
+        "recall": 0.7843097091356002,
+        "f1": 0.7751992914083261,
+        "tp": 15316,
+        "fp": 4671,
+        "fn": 4212
+      },
+      "detection_fuzzy": {
+        "precision": 0.8186321108720669,
+        "recall": 0.8378738222040147,
+        "f1": 0.8281412121978995,
+        "tp": 16362,
+        "fp": 3625,
+        "fn": 3166
+      },
+      "type_aware": {
+        "strict": {
+          "precision": 0.7329764346825437,
+          "recall": 0.7502048340843916,
+          "f1": 0.7414905732000506,
+          "tp": 14650,
+          "fp": 5337,
+          "fn": 4878
+        },
+        "full": {
+          "precision": 0.7329764346825437,
+          "recall": 0.7502048340843916,
+          "f1": 0.7414905732000506,
+          "tp": 14650,
+          "fp": 5337,
+          "fn": 4878
+        }
+      },
+      "conformance_by_gold_type": {
+        "LOC": {
+          "aligned": 4919,
+          "type_correct": 3963,
+          "conformance": 0.8056515551941451
+        },
+        "TIME": {
+          "aligned": 3083,
+          "type_correct": 3007,
+          "conformance": 0.9753486863444697
+        },
+        "PER": {
+          "aligned": 2741,
+          "type_correct": 2618,
+          "conformance": 0.9551258664720905
+        },
+        "MISC": {
+          "aligned": 2534,
+          "type_correct": 2136,
+          "conformance": 0.8429360694554064
+        },
+        "ORG": {
+          "aligned": 2305,
+          "type_correct": 2107,
+          "conformance": 0.9140997830802603
+        },
+        "NUM": {
+          "aligned": 780,
+          "type_correct": 768,
+          "conformance": 0.9846153846153847
+        }
+      },
+      "confusion": {
+        "n_aligned_pairs": 16362,
+        "gold_x_pred": [
+          {
+            "gold": "LOC",
+            "pred": "LOC",
+            "n": 3963
+          },
+          {
+            "gold": "TIME",
+            "pred": "TIME",
+            "n": 3007
+          },
+          {
+            "gold": "PER",
+            "pred": "PER",
+            "n": 2618
+          },
+          {
+            "gold": "MISC",
+            "pred": "MISC",
+            "n": 2136
+          },
+          {
+            "gold": "ORG",
+            "pred": "ORG",
+            "n": 2107
+          },
+          {
+            "gold": "NUM",
+            "pred": "NUM",
+            "n": 768
+          },
+          {
+            "gold": "LOC",
+            "pred": "MISC",
+            "n": 505
+          },
+          {
+            "gold": "LOC",
+            "pred": "ORG",
+            "n": 446
+          },
+          {
+            "gold": "MISC",
+            "pred": "ORG",
+            "n": 358
+          },
+          {
+            "gold": "ORG",
+            "pred": "MISC",
+            "n": 168
+          },
+          {
+            "gold": "PER",
+            "pred": "MISC",
+            "n": 92
+          },
+          {
+            "gold": "TIME",
+            "pred": "NUM",
+            "n": 58
+          },
+          {
+            "gold": "PER",
+            "pred": "ORG",
+            "n": 24
+          },
+          {
+            "gold": "ORG",
+            "pred": "LOC",
+            "n": 18
+          },
+          {
+            "gold": "TIME",
+            "pred": "MISC",
+            "n": 18
+          },
+          {
+            "gold": "MISC",
+            "pred": "PER",
+            "n": 16
+          },
+          {
+            "gold": "MISC",
+            "pred": "TIME",
+            "n": 14
+          },
+          {
+            "gold": "ORG",
+            "pred": "PER",
+            "n": 12
+          },
+          {
+            "gold": "MISC",
+            "pred": "LOC",
+            "n": 9
+          },
+          {
+            "gold": "PER",
+            "pred": "LOC",
+            "n": 7
+          },
+          {
+            "gold": "NUM",
+            "pred": "TIME",
+            "n": 6
+          },
+          {
+            "gold": "NUM",
+            "pred": "MISC",
+            "n": 6
+          },
+          {
+            "gold": "LOC",
+            "pred": "PER",
+            "n": 4
+          },
+          {
+            "gold": "LOC",
+            "pred": "concept",
+            "n": 1
+          },
+          {
+            "gold": "MISC",
+            "pred": "NUM",
+            "n": 1
+          }
+        ],
+        "predicted_label_distribution": {
+          "LOC": 4497,
+          "MISC": 4093,
+          "ORG": 3591,
+          "TIME": 3486,
+          "PER": 3010,
+          "NUM": 1307,
+          "concept": 3
+        }
+      }
+    }
+  },
+  "gliner_scierc": {
+    "system": "GLiNER-large v2.1 @0.1",
+    "dataset": "scierc",
+    "n_docs": 100,
+    "n_gold": 1509,
+    "n_pred": 996,
+    "detection_exact": {
+      "precision": 0.4718875502008032,
+      "recall": 0.31146454605699136,
+      "f1": 0.37524950099800397,
+      "tp": 470,
+      "fp": 526,
+      "fn": 1039
+    },
+    "detection_fuzzy": {
+      "precision": 0.5421686746987951,
+      "recall": 0.35785288270377735,
+      "f1": 0.4311377245508982,
+      "tp": 540,
+      "fp": 456,
+      "fn": 969
+    },
+    "type_aware": {
+      "tier0": {
+        "precision": 0.2931726907630522,
+        "recall": 0.19350563286944997,
+        "f1": 0.2331337325349301,
+        "tp": 292,
+        "fp": 704,
+        "fn": 1217
+      }
+    },
+    "confusion": {
+      "n_aligned_pairs": 540,
+      "gold_x_pred": [
+        {
+          "gold": "Method",
+          "pred": "method",
+          "n": 142
+        },
+        {
+          "gold": "Task",
+          "pred": "task",
+          "n": 83
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "generic term",
+          "n": 48
+        },
+        {
+          "gold": "Metric",
+          "pred": "metric",
+          "n": 32
+        },
+        {
+          "gold": "Generic",
+          "pred": "method",
+          "n": 28
+        },
+        {
+          "gold": "Method",
+          "pred": "generic term",
+          "n": 27
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "other scientific term",
+          "n": 24
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "metric",
+          "n": 19
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "method",
+          "n": 16
+        },
+        {
+          "gold": "Material",
+          "pred": "generic term",
+          "n": 16
+        },
+        {
+          "gold": "Task",
+          "pred": "method",
+          "n": 16
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "task",
+          "n": 14
+        },
+        {
+          "gold": "Method",
+          "pred": "other scientific term",
+          "n": 12
+        },
+        {
+          "gold": "Generic",
+          "pred": "generic term",
+          "n": 11
+        },
+        {
+          "gold": "Task",
+          "pred": "generic term",
+          "n": 9
+        },
+        {
+          "gold": "Material",
+          "pred": "task",
+          "n": 7
+        },
+        {
+          "gold": "Method",
+          "pred": "task",
+          "n": 6
+        },
+        {
+          "gold": "Method",
+          "pred": "metric",
+          "n": 5
+        },
+        {
+          "gold": "Metric",
+          "pred": "method",
+          "n": 4
+        },
+        {
+          "gold": "Metric",
+          "pred": "other scientific term",
+          "n": 3
+        },
+        {
+          "gold": "Material",
+          "pred": "other scientific term",
+          "n": 3
+        },
+        {
+          "gold": "Generic",
+          "pred": "metric",
+          "n": 2
+        },
+        {
+          "gold": "Task",
+          "pred": "metric",
+          "n": 2
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "material",
+          "n": 2
+        },
+        {
+          "gold": "Generic",
+          "pred": "task",
+          "n": 2
+        }
+      ],
+      "predicted_label_distribution": {
+        "method": 319,
+        "generic term": 237,
+        "task": 220,
+        "metric": 119,
+        "other scientific term": 95,
+        "material": 6
+      }
+    },
+    "conformance_by_gold_type": {
+      "Method": {
+        "aligned": 192,
+        "type_correct": 142,
+        "conformance": 0.7395833333333334
+      },
+      "OtherScientificTerm": {
+        "aligned": 123,
+        "type_correct": 24,
+        "conformance": 0.1951219512195122
+      },
+      "Task": {
+        "aligned": 113,
+        "type_correct": 83,
+        "conformance": 0.7345132743362832
+      },
+      "Generic": {
+        "aligned": 45,
+        "type_correct": 11,
+        "conformance": 0.24444444444444444
+      },
+      "Metric": {
+        "aligned": 41,
+        "type_correct": 32,
+        "conformance": 0.7804878048780488
+      },
+      "Material": {
+        "aligned": 26,
+        "type_correct": 0,
+        "conformance": 0.0
+      }
+    },
+    "reproduction_vs_shipped": {
+      "shipped_file": "preds_gliner_typed_scierc_th0.1.json",
+      "docs_identical": 100,
+      "docs_total": 100,
+      "n_pred_shipped": 996,
+      "n_pred_rerun": 996,
+      "shipped_detection_exact_f1": 0.37524950099800397
+    },
+    "ours_same_docs": {
+      "n_pred": 1251,
+      "detection_exact": {
+        "precision": 0.6163069544364509,
+        "recall": 0.510934393638171,
+        "f1": 0.558695652173913,
+        "tp": 771,
+        "fp": 480,
+        "fn": 738
+      },
+      "detection_fuzzy": {
+        "precision": 0.6810551558752997,
+        "recall": 0.5646123260437376,
+        "f1": 0.6173913043478261,
+        "tp": 852,
+        "fp": 399,
+        "fn": 657
+      },
+      "type_aware": {
+        "tier0": {
+          "precision": 0.5099920063948841,
+          "recall": 0.4227965540092777,
+          "f1": 0.4623188405797102,
+          "tp": 638,
+          "fp": 613,
+          "fn": 871
+        }
+      },
+      "conformance_by_gold_type": {
+        "Method": {
+          "aligned": 278,
+          "type_correct": 198,
+          "conformance": 0.7122302158273381
+        },
+        "OtherScientificTerm": {
+          "aligned": 272,
+          "type_correct": 229,
+          "conformance": 0.8419117647058824
+        },
+        "Task": {
+          "aligned": 140,
+          "type_correct": 89,
+          "conformance": 0.6357142857142857
+        },
+        "Material": {
+          "aligned": 87,
+          "type_correct": 69,
+          "conformance": 0.7931034482758621
+        },
+        "Metric": {
+          "aligned": 43,
+          "type_correct": 29,
+          "conformance": 0.6744186046511628
+        },
+        "Generic": {
+          "aligned": 32,
+          "type_correct": 20,
+          "conformance": 0.625
+        }
+      },
+      "confusion": {
+        "n_aligned_pairs": 852,
+        "gold_x_pred": [
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "OtherScientificTerm",
+            "n": 229
+          },
+          {
+            "gold": "Method",
+            "pred": "Method",
+            "n": 198
+          },
+          {
+            "gold": "Task",
+            "pred": "Task",
+            "n": 89
+          },
+          {
+            "gold": "Material",
+            "pred": "Material",
+            "n": 69
+          },
+          {
+            "gold": "Method",
+            "pred": "OtherScientificTerm",
+            "n": 53
+          },
+          {
+            "gold": "Task",
+            "pred": "OtherScientificTerm",
+            "n": 31
+          },
+          {
+            "gold": "Metric",
+            "pred": "Metric",
+            "n": 29
+          },
+          {
+            "gold": "Generic",
+            "pred": "Generic",
+            "n": 20
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Method",
+            "n": 17
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Material",
+            "n": 17
+          },
+          {
+            "gold": "Method",
+            "pred": "Generic",
+            "n": 17
+          },
+          {
+            "gold": "Task",
+            "pred": "Method",
+            "n": 15
+          },
+          {
+            "gold": "Material",
+            "pred": "OtherScientificTerm",
+            "n": 15
+          },
+          {
+            "gold": "Metric",
+            "pred": "OtherScientificTerm",
+            "n": 12
+          },
+          {
+            "gold": "Generic",
+            "pred": "Method",
+            "n": 10
+          },
+          {
+            "gold": "Method",
+            "pred": "Task",
+            "n": 7
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Task",
+            "n": 4
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Generic",
+            "n": 3
+          },
+          {
+            "gold": "Method",
+            "pred": "Material",
+            "n": 3
+          },
+          {
+            "gold": "Task",
+            "pred": "Generic",
+            "n": 3
+          },
+          {
+            "gold": "Material",
+            "pred": "Task",
+            "n": 2
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Metric",
+            "n": 2
+          },
+          {
+            "gold": "Task",
+            "pred": "Material",
+            "n": 2
+          },
+          {
+            "gold": "Generic",
+            "pred": "OtherScientificTerm",
+            "n": 1
+          },
+          {
+            "gold": "Metric",
+            "pred": "Task",
+            "n": 1
+          }
+        ],
+        "predicted_label_distribution": {
+          "OtherScientificTerm": 518,
+          "Method": 312,
+          "Task": 151,
+          "Material": 143,
+          "Generic": 85,
+          "Metric": 42
+        }
+      }
+    }
+  },
+  "nuner_scierc": {
+    "system": "NuNER Zero @0.01",
+    "dataset": "scierc",
+    "n_docs": 100,
+    "n_gold": 1509,
+    "n_pred": 2588,
+    "detection_exact": {
+      "precision": 0.38253477588871715,
+      "recall": 0.6560636182902585,
+      "f1": 0.4832804491091042,
+      "tp": 990,
+      "fp": 1598,
+      "fn": 519
+    },
+    "detection_fuzzy": {
+      "precision": 0.41460587326120557,
+      "recall": 0.711066931742876,
+      "f1": 0.5237979009030999,
+      "tp": 1073,
+      "fp": 1515,
+      "fn": 436
+    },
+    "type_aware": {
+      "tier0": {
+        "precision": 0.151854714064915,
+        "recall": 0.26043737574552683,
+        "f1": 0.19184769343422015,
+        "tp": 393,
+        "fp": 2195,
+        "fn": 1116
+      }
+    },
+    "confusion": {
+      "n_aligned_pairs": 1073,
+      "gold_x_pred": [
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "task",
+          "n": 209
+        },
+        {
+          "gold": "Method",
+          "pred": "method",
+          "n": 181
+        },
+        {
+          "gold": "Task",
+          "pred": "task",
+          "n": 150
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "generic term",
+          "n": 85
+        },
+        {
+          "gold": "Method",
+          "pred": "task",
+          "n": 82
+        },
+        {
+          "gold": "Material",
+          "pred": "task",
+          "n": 63
+        },
+        {
+          "gold": "Generic",
+          "pred": "method",
+          "n": 51
+        },
+        {
+          "gold": "Generic",
+          "pred": "task",
+          "n": 48
+        },
+        {
+          "gold": "Metric",
+          "pred": "metric",
+          "n": 32
+        },
+        {
+          "gold": "Material",
+          "pred": "generic term",
+          "n": 27
+        },
+        {
+          "gold": "Method",
+          "pred": "generic term",
+          "n": 23
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "metric",
+          "n": 22
+        },
+        {
+          "gold": "Metric",
+          "pred": "task",
+          "n": 14
+        },
+        {
+          "gold": "Generic",
+          "pred": "generic term",
+          "n": 14
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "method",
+          "n": 12
+        },
+        {
+          "gold": "Task",
+          "pred": "method",
+          "n": 12
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "other scientific term",
+          "n": 10
+        },
+        {
+          "gold": "Task",
+          "pred": "generic term",
+          "n": 8
+        },
+        {
+          "gold": "Method",
+          "pred": "metric",
+          "n": 5
+        },
+        {
+          "gold": "Material",
+          "pred": "other scientific term",
+          "n": 4
+        },
+        {
+          "gold": "Method",
+          "pred": "other scientific term",
+          "n": 4
+        },
+        {
+          "gold": "Metric",
+          "pred": "method",
+          "n": 4
+        },
+        {
+          "gold": "Material",
+          "pred": "material",
+          "n": 3
+        },
+        {
+          "gold": "OtherScientificTerm",
+          "pred": "material",
+          "n": 2
+        },
+        {
+          "gold": "Metric",
+          "pred": "generic term",
+          "n": 2
+        }
+      ],
+      "predicted_label_distribution": {
+        "task": 1443,
+        "generic term": 475,
+        "method": 456,
+        "metric": 132,
+        "other scientific term": 72,
+        "material": 10
+      }
+    },
+    "conformance_by_gold_type": {
+      "OtherScientificTerm": {
+        "aligned": 340,
+        "type_correct": 10,
+        "conformance": 0.029411764705882353
+      },
+      "Method": {
+        "aligned": 295,
+        "type_correct": 181,
+        "conformance": 0.6135593220338983
+      },
+      "Task": {
+        "aligned": 172,
+        "type_correct": 150,
+        "conformance": 0.872093023255814
+      },
+      "Generic": {
+        "aligned": 115,
+        "type_correct": 14,
+        "conformance": 0.12173913043478261
+      },
+      "Material": {
+        "aligned": 99,
+        "type_correct": 3,
+        "conformance": 0.030303030303030304
+      },
+      "Metric": {
+        "aligned": 52,
+        "type_correct": 32,
+        "conformance": 0.6153846153846154
+      }
+    },
+    "reproduction_vs_shipped": {
+      "shipped_file": "preds_nuner_scierc_th0.01.json",
+      "docs_identical": 100,
+      "docs_total": 100,
+      "n_pred_shipped": 2588,
+      "n_pred_rerun": 2588,
+      "shipped_detection_exact_f1": 0.4832804491091042
+    },
+    "ours_same_docs": {
+      "n_pred": 1251,
+      "detection_exact": {
+        "precision": 0.6163069544364509,
+        "recall": 0.510934393638171,
+        "f1": 0.558695652173913,
+        "tp": 771,
+        "fp": 480,
+        "fn": 738
+      },
+      "detection_fuzzy": {
+        "precision": 0.6810551558752997,
+        "recall": 0.5646123260437376,
+        "f1": 0.6173913043478261,
+        "tp": 852,
+        "fp": 399,
+        "fn": 657
+      },
+      "type_aware": {
+        "tier0": {
+          "precision": 0.5099920063948841,
+          "recall": 0.4227965540092777,
+          "f1": 0.4623188405797102,
+          "tp": 638,
+          "fp": 613,
+          "fn": 871
+        }
+      },
+      "conformance_by_gold_type": {
+        "Method": {
+          "aligned": 278,
+          "type_correct": 198,
+          "conformance": 0.7122302158273381
+        },
+        "OtherScientificTerm": {
+          "aligned": 272,
+          "type_correct": 229,
+          "conformance": 0.8419117647058824
+        },
+        "Task": {
+          "aligned": 140,
+          "type_correct": 89,
+          "conformance": 0.6357142857142857
+        },
+        "Material": {
+          "aligned": 87,
+          "type_correct": 69,
+          "conformance": 0.7931034482758621
+        },
+        "Metric": {
+          "aligned": 43,
+          "type_correct": 29,
+          "conformance": 0.6744186046511628
+        },
+        "Generic": {
+          "aligned": 32,
+          "type_correct": 20,
+          "conformance": 0.625
+        }
+      },
+      "confusion": {
+        "n_aligned_pairs": 852,
+        "gold_x_pred": [
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "OtherScientificTerm",
+            "n": 229
+          },
+          {
+            "gold": "Method",
+            "pred": "Method",
+            "n": 198
+          },
+          {
+            "gold": "Task",
+            "pred": "Task",
+            "n": 89
+          },
+          {
+            "gold": "Material",
+            "pred": "Material",
+            "n": 69
+          },
+          {
+            "gold": "Method",
+            "pred": "OtherScientificTerm",
+            "n": 53
+          },
+          {
+            "gold": "Task",
+            "pred": "OtherScientificTerm",
+            "n": 31
+          },
+          {
+            "gold": "Metric",
+            "pred": "Metric",
+            "n": 29
+          },
+          {
+            "gold": "Generic",
+            "pred": "Generic",
+            "n": 20
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Method",
+            "n": 17
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Material",
+            "n": 17
+          },
+          {
+            "gold": "Method",
+            "pred": "Generic",
+            "n": 17
+          },
+          {
+            "gold": "Task",
+            "pred": "Method",
+            "n": 15
+          },
+          {
+            "gold": "Material",
+            "pred": "OtherScientificTerm",
+            "n": 15
+          },
+          {
+            "gold": "Metric",
+            "pred": "OtherScientificTerm",
+            "n": 12
+          },
+          {
+            "gold": "Generic",
+            "pred": "Method",
+            "n": 10
+          },
+          {
+            "gold": "Method",
+            "pred": "Task",
+            "n": 7
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Task",
+            "n": 4
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Generic",
+            "n": 3
+          },
+          {
+            "gold": "Method",
+            "pred": "Material",
+            "n": 3
+          },
+          {
+            "gold": "Task",
+            "pred": "Generic",
+            "n": 3
+          },
+          {
+            "gold": "Material",
+            "pred": "Task",
+            "n": 2
+          },
+          {
+            "gold": "OtherScientificTerm",
+            "pred": "Metric",
+            "n": 2
+          },
+          {
+            "gold": "Task",
+            "pred": "Material",
+            "n": 2
+          },
+          {
+            "gold": "Generic",
+            "pred": "OtherScientificTerm",
+            "n": 1
+          },
+          {
+            "gold": "Metric",
+            "pred": "Task",
+            "n": 1
+          }
+        ],
+        "predicted_label_distribution": {
+          "OtherScientificTerm": 518,
+          "Method": 312,
+          "Task": 151,
+          "Material": 143,
+          "Generic": 85,
+          "Metric": 42
+        }
+      }
+    }
+  },
+  "gliner_docred": {
+    "system": "GLiNER-large v2.1 @0.3",
+    "dataset": "docred",
+    "n_docs": 998,
+    "n_gold": 19528,
+    "n_pred": 16596,
+    "detection_exact": {
+      "precision": 0.6974572186068932,
+      "recall": 0.5927386317083163,
+      "f1": 0.6408481895692615,
+      "tp": 11575,
+      "fp": 5021,
+      "fn": 7953
+    },
+    "detection_fuzzy": {
+      "precision": 0.7483731019522777,
+      "recall": 0.6360098320360508,
+      "f1": 0.6876314915291772,
+      "tp": 12420,
+      "fp": 4176,
+      "fn": 7108
+    },
+    "type_aware": {
+      "tier1": {
+        "precision": 0.7013135695348277,
+        "recall": 0.5960159770585826,
+        "f1": 0.6443915402502491,
+        "tp": 11639,
+        "fp": 4957,
+        "fn": 7889
+      }
+    },
+    "confusion": {
+      "n_aligned_pairs": 12420,
+      "gold_x_pred": [
+        {
+          "gold": "LOC",
+          "pred": "location",
+          "n": 3760
+        },
+        {
+          "gold": "TIME",
+          "pred": "time",
+          "n": 2843
+        },
+        {
+          "gold": "PER",
+          "pred": "person",
+          "n": 2575
+        },
+        {
+          "gold": "ORG",
+          "pred": "organization",
+          "n": 1916
+        },
+        {
+          "gold": "MISC",
+          "pred": "miscellaneous",
+          "n": 338
+        },
+        {
+          "gold": "MISC",
+          "pred": "organization",
+          "n": 289
+        },
+        {
+          "gold": "LOC",
+          "pred": "organization",
+          "n": 215
+        },
+        {
+          "gold": "NUM",
+          "pred": "number",
+          "n": 194
+        },
+        {
+          "gold": "MISC",
+          "pred": "location",
+          "n": 52
+        },
+        {
+          "gold": "MISC",
+          "pred": "time",
+          "n": 45
+        },
+        {
+          "gold": "ORG",
+          "pred": "location",
+          "n": 41
+        },
+        {
+          "gold": "MISC",
+          "pred": "person",
+          "n": 31
+        },
+        {
+          "gold": "ORG",
+          "pred": "person",
+          "n": 27
+        },
+        {
+          "gold": "PER",
+          "pred": "organization",
+          "n": 20
+        },
+        {
+          "gold": "LOC",
+          "pred": "person",
+          "n": 14
+        },
+        {
+          "gold": "TIME",
+          "pred": "number",
+          "n": 13
+        },
+        {
+          "gold": "MISC",
+          "pred": "number",
+          "n": 8
+        },
+        {
+          "gold": "NUM",
+          "pred": "time",
+          "n": 6
+        },
+        {
+          "gold": "NUM",
+          "pred": "location",
+          "n": 6
+        },
+        {
+          "gold": "PER",
+          "pred": "location",
+          "n": 6
+        },
+        {
+          "gold": "PER",
+          "pred": "miscellaneous",
+          "n": 4
+        },
+        {
+          "gold": "NUM",
+          "pred": "miscellaneous",
+          "n": 3
+        },
+        {
+          "gold": "LOC",
+          "pred": "miscellaneous",
+          "n": 3
+        },
+        {
+          "gold": "PER",
+          "pred": "number",
+          "n": 3
+        },
+        {
+          "gold": "ORG",
+          "pred": "number",
+          "n": 2
+        }
+      ],
+      "predicted_label_distribution": {
+        "location": 4668,
+        "time": 3378,
+        "organization": 3289,
+        "person": 3274,
+        "miscellaneous": 1148,
+        "number": 839
+      }
+    },
+    "conformance_by_gold_type": {
+      "LOC": {
+        "aligned": 3993,
+        "type_correct": 3760,
+        "conformance": 0.9416478837966441
+      },
+      "TIME": {
+        "aligned": 2858,
+        "type_correct": 2843,
+        "conformance": 0.9947515745276417
+      },
+      "PER": {
+        "aligned": 2608,
+        "type_correct": 2575,
+        "conformance": 0.9873466257668712
+      },
+      "ORG": {
+        "aligned": 1989,
+        "type_correct": 1916,
+        "conformance": 0.963298139768728
+      },
+      "MISC": {
+        "aligned": 763,
+        "type_correct": 338,
+        "conformance": 0.4429882044560944
+      },
+      "NUM": {
+        "aligned": 209,
+        "type_correct": 194,
+        "conformance": 0.9282296650717703
+      }
+    },
+    "reproduction_vs_shipped": {
+      "shipped_file": "preds_gliner_docred_th0.3.json",
+      "docs_identical": 998,
+      "docs_total": 998,
+      "n_pred_shipped": 16596,
+      "n_pred_rerun": 16596,
+      "shipped_detection_exact_f1": 0.6408481895692615
+    },
+    "ours_same_docs": {
+      "n_pred": 19987,
+      "detection_exact": {
+        "precision": 0.7662980937609446,
+        "recall": 0.7843097091356002,
+        "f1": 0.7751992914083261,
+        "tp": 15316,
+        "fp": 4671,
+        "fn": 4212
+      },
+      "detection_fuzzy": {
+        "precision": 0.8186321108720669,
+        "recall": 0.8378738222040147,
+        "f1": 0.8281412121978995,
+        "tp": 16362,
+        "fp": 3625,
+        "fn": 3166
+      },
+      "type_aware": {
+        "tier1": {
+          "precision": 0.7329764346825437,
+          "recall": 0.7502048340843916,
+          "f1": 0.7414905732000506,
+          "tp": 14650,
+          "fp": 5337,
+          "fn": 4878
+        }
+      },
+      "conformance_by_gold_type": {
+        "LOC": {
+          "aligned": 4919,
+          "type_correct": 3963,
+          "conformance": 0.8056515551941451
+        },
+        "TIME": {
+          "aligned": 3083,
+          "type_correct": 3007,
+          "conformance": 0.9753486863444697
+        },
+        "PER": {
+          "aligned": 2741,
+          "type_correct": 2618,
+          "conformance": 0.9551258664720905
+        },
+        "MISC": {
+          "aligned": 2534,
+          "type_correct": 2136,
+          "conformance": 0.8429360694554064
+        },
+        "ORG": {
+          "aligned": 2305,
+          "type_correct": 2107,
+          "conformance": 0.9140997830802603
+        },
+        "NUM": {
+          "aligned": 780,
+          "type_correct": 768,
+          "conformance": 0.9846153846153847
+        }
+      },
+      "confusion": {
+        "n_aligned_pairs": 16362,
+        "gold_x_pred": [
+          {
+            "gold": "LOC",
+            "pred": "LOC",
+            "n": 3963
+          },
+          {
+            "gold": "TIME",
+            "pred": "TIME",
+            "n": 3007
+          },
+          {
+            "gold": "PER",
+            "pred": "PER",
+            "n": 2618
+          },
+          {
+            "gold": "MISC",
+            "pred": "MISC",
+            "n": 2136
+          },
+          {
+            "gold": "ORG",
+            "pred": "ORG",
+            "n": 2107
+          },
+          {
+            "gold": "NUM",
+            "pred": "NUM",
+            "n": 768
+          },
+          {
+            "gold": "LOC",
+            "pred": "MISC",
+            "n": 505
+          },
+          {
+            "gold": "LOC",
+            "pred": "ORG",
+            "n": 446
+          },
+          {
+            "gold": "MISC",
+            "pred": "ORG",
+            "n": 358
+          },
+          {
+            "gold": "ORG",
+            "pred": "MISC",
+            "n": 168
+          },
+          {
+            "gold": "PER",
+            "pred": "MISC",
+            "n": 92
+          },
+          {
+            "gold": "TIME",
+            "pred": "NUM",
+            "n": 58
+          },
+          {
+            "gold": "PER",
+            "pred": "ORG",
+            "n": 24
+          },
+          {
+            "gold": "ORG",
+            "pred": "LOC",
+            "n": 18
+          },
+          {
+            "gold": "TIME",
+            "pred": "MISC",
+            "n": 18
+          },
+          {
+            "gold": "MISC",
+            "pred": "PER",
+            "n": 16
+          },
+          {
+            "gold": "MISC",
+            "pred": "TIME",
+            "n": 14
+          },
+          {
+            "gold": "ORG",
+            "pred": "PER",
+            "n": 12
+          },
+          {
+            "gold": "MISC",
+            "pred": "LOC",
+            "n": 9
+          },
+          {
+            "gold": "PER",
+            "pred": "LOC",
+            "n": 7
+          },
+          {
+            "gold": "NUM",
+            "pred": "TIME",
+            "n": 6
+          },
+          {
+            "gold": "NUM",
+            "pred": "MISC",
+            "n": 6
+          },
+          {
+            "gold": "LOC",
+            "pred": "PER",
+            "n": 4
+          },
+          {
+            "gold": "LOC",
+            "pred": "concept",
+            "n": 1
+          },
+          {
+            "gold": "MISC",
+            "pred": "NUM",
+            "n": 1
+          }
+        ],
+        "predicted_label_distribution": {
+          "LOC": 4497,
+          "MISC": 4093,
+          "ORG": 3591,
+          "TIME": 3486,
+          "PER": 3010,
+          "NUM": 1307,
+          "concept": 3
+        }
+      }
+    }
+  },
+  "gliner_genia": {
+    "system": "GLiNER-large v2.1 @0.4",
+    "dataset": "genia",
+    "n_docs": 3856,
+    "n_gold": 8662,
+    "n_pred": 9374,
+    "detection_exact": {
+      "precision": 0.6082782163430765,
+      "recall": 0.6582775340567998,
+      "f1": 0.6322909736083389,
+      "tp": 5702,
+      "fp": 3672,
+      "fn": 2960
+    },
+    "detection_fuzzy": {
+      "precision": 0.6353744399402603,
+      "recall": 0.6876010159316555,
+      "f1": 0.6604568640496784,
+      "tp": 5956,
+      "fp": 3418,
+      "fn": 2706
+    },
+    "type_aware": {
+      "squash": {
+        "precision": 0.5593129933859612,
+        "recall": 0.6052874624797968,
+        "f1": 0.5813927700155245,
+        "tp": 5243,
+        "fp": 4131,
+        "fn": 3419
+      }
+    },
+    "confusion": {
+      "n_aligned_pairs": 5956,
+      "gold_x_pred": [
+        {
+          "gold": "protein",
+          "pred": "protein",
+          "n": 3231
+        },
+        {
+          "gold": "cell_type",
+          "pred": "cell type",
+          "n": 1238
+        },
+        {
+          "gold": "DNA",
+          "pred": "DNA",
+          "n": 472
+        },
+        {
+          "gold": "cell_line",
+          "pred": "cell line",
+          "n": 233
+        },
+        {
+          "gold": "cell_type",
+          "pred": "cell line",
+          "n": 190
+        },
+        {
+          "gold": "cell_line",
+          "pred": "cell type",
+          "n": 120
+        },
+        {
+          "gold": "protein",
+          "pred": "RNA",
+          "n": 100
+        },
+        {
+          "gold": "protein",
+          "pred": "DNA",
+          "n": 93
+        },
+        {
+          "gold": "DNA",
+          "pred": "protein",
+          "n": 85
+        },
+        {
+          "gold": "RNA",
+          "pred": "RNA",
+          "n": 64
+        },
+        {
+          "gold": "DNA",
+          "pred": "RNA",
+          "n": 59
+        },
+        {
+          "gold": "protein",
+          "pred": "cell line",
+          "n": 23
+        },
+        {
+          "gold": "cell_type",
+          "pred": "protein",
+          "n": 15
+        },
+        {
+          "gold": "RNA",
+          "pred": "protein",
+          "n": 10
+        },
+        {
+          "gold": "protein",
+          "pred": "cell type",
+          "n": 9
+        },
+        {
+          "gold": "RNA",
+          "pred": "DNA",
+          "n": 3
+        },
+        {
+          "gold": "cell_line",
+          "pred": "protein",
+          "n": 3
+        },
+        {
+          "gold": "DNA",
+          "pred": "cell line",
+          "n": 2
+        },
+        {
+          "gold": "cell_type",
+          "pred": "DNA",
+          "n": 2
+        },
+        {
+          "gold": "cell_line",
+          "pred": "DNA",
+          "n": 2
+        },
+        {
+          "gold": "cell_line",
+          "pred": "RNA",
+          "n": 2
+        }
+      ],
+      "predicted_label_distribution": {
+        "protein": 4900,
+        "cell type": 2154,
+        "DNA": 1055,
+        "cell line": 849,
+        "RNA": 416
+      }
+    },
+    "conformance_by_gold_type": {
+      "protein": {
+        "aligned": 3456,
+        "type_correct": 3231,
+        "conformance": 0.9348958333333334
+      },
+      "cell_type": {
+        "aligned": 1445,
+        "type_correct": 1238,
+        "conformance": 0.8567474048442907
+      },
+      "DNA": {
+        "aligned": 618,
+        "type_correct": 472,
+        "conformance": 0.7637540453074434
+      },
+      "cell_line": {
+        "aligned": 360,
+        "type_correct": 233,
+        "conformance": 0.6472222222222223
+      },
+      "RNA": {
+        "aligned": 77,
+        "type_correct": 64,
+        "conformance": 0.8311688311688312
+      }
+    },
+    "reproduction_vs_shipped": {
+      "shipped_file": "preds_gliner_genia_th0.4.json",
+      "docs_identical": 3856,
+      "docs_total": 3856,
+      "n_pred_shipped": 9374,
+      "n_pred_rerun": 9374,
+      "shipped_detection_exact_f1": 0.6322909736083389
+    },
+    "ours_same_docs": {
+      "n_pred": 9314,
+      "detection_exact": {
+        "precision": 0.5871805883616061,
+        "recall": 0.6313784345416763,
+        "f1": 0.6084779706275034,
+        "tp": 5469,
+        "fp": 3845,
+        "fn": 3193
+      },
+      "detection_fuzzy": {
+        "precision": 0.622933218810393,
+        "recall": 0.6698222119602864,
+        "f1": 0.6455273698264353,
+        "tp": 5802,
+        "fp": 3512,
+        "fn": 2860
+      },
+      "type_aware": {
+        "squash": {
+          "precision": 0.5973802877388877,
+          "recall": 0.6423458785499885,
+          "f1": 0.6190476190476192,
+          "tp": 5564,
+          "fp": 3750,
+          "fn": 3098
+        }
+      },
+      "conformance_by_gold_type": {
+        "protein": {
+          "aligned": 3528,
+          "type_correct": 3475,
+          "conformance": 0.9849773242630385
+        },
+        "cell_type": {
+          "aligned": 1326,
+          "type_correct": 1301,
+          "conformance": 0.9811463046757164
+        },
+        "DNA": {
+          "aligned": 686,
+          "type_correct": 586,
+          "conformance": 0.8542274052478134
+        },
+        "cell_line": {
+          "aligned": 169,
+          "type_correct": 116,
+          "conformance": 0.6863905325443787
+        },
+        "RNA": {
+          "aligned": 93,
+          "type_correct": 81,
+          "conformance": 0.8709677419354839
+        }
+      },
+      "confusion": {
+        "n_aligned_pairs": 5802,
+        "gold_x_pred": [
+          {
+            "gold": "protein",
+            "pred": "protein",
+            "n": 3475
+          },
+          {
+            "gold": "cell_type",
+            "pred": "cell_type",
+            "n": 1301
+          },
+          {
+            "gold": "DNA",
+            "pred": "DNA",
+            "n": 586
+          },
+          {
+            "gold": "cell_line",
+            "pred": "cell_line",
+            "n": 116
+          },
+          {
+            "gold": "DNA",
+            "pred": "protein",
+            "n": 100
+          },
+          {
+            "gold": "RNA",
+            "pred": "RNA",
+            "n": 81
+          },
+          {
+            "gold": "cell_line",
+            "pred": "cell_type",
+            "n": 45
+          },
+          {
+            "gold": "protein",
+            "pred": "DNA",
+            "n": 29
+          },
+          {
+            "gold": "protein",
+            "pred": "RNA",
+            "n": 15
+          },
+          {
+            "gold": "RNA",
+            "pred": "protein",
+            "n": 12
+          },
+          {
+            "gold": "cell_type",
+            "pred": "protein",
+            "n": 12
+          },
+          {
+            "gold": "cell_type",
+            "pred": "cell_line",
+            "n": 12
+          },
+          {
+            "gold": "cell_line",
+            "pred": "protein",
+            "n": 7
+          },
+          {
+            "gold": "protein",
+            "pred": "cell_line",
+            "n": 4
+          },
+          {
+            "gold": "protein",
+            "pred": "",
+            "n": 3
+          },
+          {
+            "gold": "protein",
+            "pred": "cell_type",
+            "n": 2
+          },
+          {
+            "gold": "cell_line",
+            "pred": "cell4",
+            "n": 1
+          },
+          {
+            "gold": "cell_type",
+            "pred": "RNA",
+            "n": 1
+          }
+        ],
+        "predicted_label_distribution": {
+          "protein": 5498,
+          "cell_type": 2325,
+          "DNA": 965,
+          "cell_line": 345,
+          "RNA": 177,
+          "": 3,
+          "cell4": 1
+        }
+      }
+    }
+  }
+}

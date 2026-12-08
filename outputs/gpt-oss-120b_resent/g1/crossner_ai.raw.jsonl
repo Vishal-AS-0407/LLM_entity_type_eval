@@ -1,0 +1,4 @@
+{"key": "ai:0", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 2048, "usage": {"prompt_tokens": 220, "completion_tokens": 213, "reasoning_tokens": 182}, "meta": {"doc_id": "ai:0", "source": "llm_cache_ai_gpt-oss-120b.jsonl"}}
+{"key": "ai:37", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 2048, "usage": {"prompt_tokens": 245, "completion_tokens": 509, "reasoning_tokens": 438}, "meta": {"doc_id": "ai:37", "source": "llm_cache_ai_gpt-oss-120b.jsonl"}}
+{"key": "ai:48", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 2048, "usage": {"prompt_tokens": 244, "completion_tokens": 334, "reasoning_tokens": 285}, "meta": {"doc_id": "ai:48", "source": "llm_cache_ai_gpt-oss-120b.jsonl"}}
+{"key": "ai:337", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 2048, "usage": {"prompt_tokens": 265, "completion_tokens": 172, "reasoning_tokens": 158}, "meta": {"doc_id": "ai:337", "source": "llm_cache_ai_gpt-oss-120b.jsonl"}}

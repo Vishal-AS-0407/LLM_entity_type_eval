@@ -1,0 +1,19 @@
+{
+  "dataset": "genia",
+  "model": "openai/gpt-oss-120b",
+  "effort": "medium",
+  "planned_n": 3856,
+  "probe_calls": 12,
+  "probe_ok": 12,
+  "probe_err": 0,
+  "probe_spend_usd": 0.000326817000001256,
+  "cost_per_call_usd": 2.7234750000104668e-05,
+  "projected_total_usd": 0.1050171960004036,
+  "probe_wall_s": 69.62314295768738,
+  "sec_per_call_sequential": 5.8019285798072815,
+  "projected_eta_s": 4660.882625778516,
+  "workers": 6,
+  "remaining_after_probe_usd": 3.440252535999999,
+  "mean_input_chars": 162.2642634854772,
+  "timestamp": "2026-07-25T22:07:40"
+}

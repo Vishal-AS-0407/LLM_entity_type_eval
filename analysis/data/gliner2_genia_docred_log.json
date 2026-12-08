@@ -1,0 +1,60 @@
+{
+ "genia/names": {
+  "units": 3856,
+  "entries": 16370,
+  "seconds": 137.3,
+  "gpu": true,
+  "file": "preds_gliner2_names_genia_conf.json",
+  "labels": [
+   "DNA",
+   "RNA",
+   "protein",
+   "cell line",
+   "cell type"
+  ]
+ },
+ "genia/described": {
+  "units": 3856,
+  "entries": 13972,
+  "seconds": 135.1,
+  "gpu": true,
+  "file": "preds_gliner2_described_genia_conf.json",
+  "labels": {
+   "DNA": "gene sequences, gene regions, promoters, regulatory elements, DNA constructs",
+   "RNA": "mRNA, tRNA, rRNA, snRNA, viral RNA, RNA transcripts",
+   "protein": "proteins, protein complexes, receptors, enzymes, antibodies, cytokines",
+   "cell line": "established laboratory cell lines (e.g., HeLa, Jurkat, NIH 3T3)",
+   "cell type": "naturally occurring cell types (e.g., T cell, macrophage, fibroblast)"
+  }
+ },
+ "docred/names": {
+  "units": 998,
+  "entries": 31026,
+  "seconds": 41.3,
+  "gpu": true,
+  "file": "preds_gliner2_names_docred_conf.json",
+  "labels": [
+   "person",
+   "organization",
+   "location",
+   "time",
+   "number",
+   "miscellaneous"
+  ]
+ },
+ "docred/described": {
+  "units": 998,
+  "entries": 29223,
+  "seconds": 46.5,
+  "gpu": true,
+  "file": "preds_gliner2_described_docred_conf.json",
+  "labels": {
+   "person": "people, individually named persons (e.g., \"Albert Einstein\", \"Merkel\")",
+   "organization": "organizations, companies, institutions, bands, teams, agencies",
+   "location": "locations, countries, cities, regions, geographic and political places",
+   "time": "dates, years, periods, temporal expressions (e.g., \"1994\", \"3 March 2001\")",
+   "number": "numeric quantities, counts, measurements, ordinals",
+   "miscellaneous": "named entities that fit none of the above (e.g., events, works, nationalities, products)"
+  }
+ }
+}

@@ -1,0 +1,350 @@
+{"key": "ai:288", "result": {"entities": [["sensitivity", "metric"], ["specificity", "metric"], ["precision", "metric"]]}}
+{"key": "ai:295", "result": {"entities": [["empirical whitening transform", "algorithm"], ["maximum likelihood", "algorithm"], ["Cholesky decomposition", "algorithm"]]}}
+{"key": "ai:297", "result": {"entities": [["Formal concept analysis", "research field"], ["data mining", "research field"], ["text mining", "research field"], ["machine learning", "research field"], ["knowledge management", "research field"], ["semantic web", "research field"], ["software development", "research field"], ["chemistry", "research field"], ["biology", "research field"]]}}
+{"key": "ai:298", "result": {"entities": [["computer science", "research field"], ["computational learning theory", "research field"], ["learning theory", "research field"], ["artificial intelligence", "research field"], ["machine learning", "research field"]]}}
+{"key": "ai:300", "result": {"entities": [["FALSE positive rate", "metric"]]}}
+{"key": "ai:296", "result": {"entities": [["IAI", "organization"], ["cartesian coordinate robot s", "product"], ["SCARA robot s", "product"]]}}
+{"key": "ai:302", "result": {"entities": [["Sense8", "product"], ["The Wachowskis", "person"], ["J. Michael Straczynski", "person"]]}}
+{"key": "ai:301", "result": {"entities": [["VLDB ' 8", "conference"], ["34th International Conference on Very Large Data Bases", "conference"], ["SimRank", "algorithm"], ["accuracy", "metric"]]}}
+{"key": "ai:289", "result": {"entities": [["perceptron", "algorithm"], ["Perceptrons", "product"], ["Marvin Minsky", "researcher"], ["Seymour Papert", "researcher"]]}}
+{"key": "ai:299", "result": {"entities": [["Collaborative filtering", "algorithm"], ["CF", "algorithm"], ["recommender system", "task"]]}}
+{"key": "ai:291", "result": {"entities": []}}
+{"key": "ai:290", "result": {"entities": [["Document Understanding Conferences", "conference"], ["NIST", "organization"], ["multi-document summarization", "task"]]}}
+{"key": "ai:306", "result": {"entities": [["Data mining", "research field"], ["exploratory data analysis", "task"], ["unsupervised learning", "task"]]}}
+{"key": "ai:294", "result": {"entities": [["support vector machine", "algorithm"], ["SVM", "algorithm"], ["neural networks", "research field"], ["handwriting recognition", "task"]]}}
+{"key": "ai:304", "result": {"entities": [["Autoencoder", "algorithm"], ["machine translation", "task"], ["neural machine translation", "task"], ["NMT", "task"]]}}
+{"key": "ai:308", "result": {"entities": [["WordNet", "product"], ["word similarity", "task"], ["Perl", "programming language"], ["WordNet :: Similarity", "product"]]}}
+{"key": "ai:307", "result": {"entities": [["Collaborative filtering", "algorithm"], ["recommender system", "task"]]}}
+{"key": "ai:303", "result": {"entities": [["Eurotra", "miscellaneous"], ["MT", "task"], ["European member states", "location"], ["Greece", "country"], ["Italy", "country"], ["Spain", "country"], ["Portugal", "country"]]}}
+{"key": "ai:305", "result": {"entities": [["maximum likelihood estimation", "algorithm"], ["hinge loss", "metric"]]}}
+{"key": "ai:321", "result": {"entities": [["kernel methods", "algorithm"], ["geostatistics", "research field"], ["kriging", "algorithm"], ["inverse distance weighting", "algorithm"], ["3D reconstruction", "task"], ["bioinformatics", "research field"], ["chemoinformatics", "research field"], ["information extraction", "task"], ["handwriting recognition", "task"]]}}
+{"key": "ai:315", "result": {"entities": [["Association for Computing Machinery", "organization"], ["ACM", "organization"], ["Institute of Electrical and Electronics Engineers", "organization"], ["IEEE", "organization"], ["International Association for Pattern Recognition", "organization"], ["IAPR", "organization"], ["Association for the Advancement of Artificial Intelligence", "organization"], ["AAAI", "organization"], ["American Association for Advancement of Science", "organization"], ["AAAS", "organization"], ["Society for Optics and Photonics Technology", "organization"], ["SPIE", "organization"]]}}
+{"key": "ai:311", "result": {"entities": [["VEX Robotics World Championship", "miscellaneous"], ["Parade of Nations", "miscellaneous"], ["Freedom Hall", "location"]]}}
+{"key": "ai:309", "result": {"entities": [["CVPR", "conference"], ["Erik Miller", "researcher"], ["Nicholas Matsakis", "researcher"], ["Paul Viola", "researcher"]]}}
+{"key": "ai:320", "result": {"entities": [["spectral estimation", "research field"], ["autocorrelation", "miscellaneous"], ["multi-D Fourier transform", "algorithm"], ["mean square error", "metric"], ["entropy", "metric"]]}}
+{"key": "ai:318", "result": {"entities": [["NMF", "algorithm"], ["nonnegative quadratic programming", "research field"], ["NQP", "research field"], ["support vector machine", "algorithm"], ["SVM", "algorithm"]]}}
+{"key": "ai:316", "result": {"entities": [["Machine learning", "research field"], ["data mining", "research field"], ["prediction", "task"], ["knowledge discovery in databases", "research field"]]}}
+{"key": "ai:324", "result": {"entities": [["Paris", "location"], ["France", "country"], ["Lithuania", "country"]]}}
+{"key": "ai:317", "result": {"entities": [["Indy", "product"], ["Java", "programming language"]]}}
+{"key": "ai:293", "result": {"entities": [["United States", "country"], ["National Academy of Sciences", "organization"], ["American Academy of Arts and Sciences", "organization"], ["Linguistic Society of America", "organization"], ["American Philosophical Association", "organization"], ["American Association for the Advancement of Science", "organization"]]}}
+{"key": "ai:328", "result": {"entities": [["Carnegie Mellon University", "university"], ["Sphinx toolkit", "product"], ["speech recognition", "task"]]}}
+{"key": "ai:327", "result": {"entities": [["artificial intelligence", "research field"], ["machine learning", "research field"]]}}
+{"key": "ai:326", "result": {"entities": [["Victor Scheinman", "researcher"], ["Stanford University", "university"], ["Stanford arm", "product"]]}}
+{"key": "ai:319", "result": {"entities": [["nonparametric maximum likelihood method", "algorithm"]]}}
+{"key": "ai:310", "result": {"entities": [["QC", "algorithm"], ["clustering", "task"], ["Jaccard index", "metric"]]}}
+{"key": "ai:312", "result": {"entities": [["Single Word Error Rate", "metric"], ["SWER", "metric"], ["Command Success Rate", "metric"], ["CSR", "metric"]]}}
+{"key": "ai:325", "result": {"entities": [["Dr. Paulos", "person"], ["Cooper-Siegel Associate Professor Chair", "miscellaneous"], ["School of Computer Science", "organization"], ["Carnegie Mellon University", "university"], ["Human-Computer Interaction Institute", "organization"], ["Robotics Institute", "organization"], ["Entertainment Technology Center", "organization"]]}}
+{"key": "ai:0", "result": {"entities": [["accuracy", "metric"], ["error rate", "metric"]]}}
+{"key": "ai:2", "result": {"entities": [["Brion James", "person"], ["Leon Kowalski", "person"], ["Joanna Cassidy", "person"], ["Zhora", "person"]]}}
+{"key": "ai:1", "result": {"entities": [["SVM", "algorithm"], ["classification", "task"], ["regularized least-squares logistic regression", "algorithm"]]}}
+{"key": "ai:7", "result": {"entities": [["Google", "organization"], ["AlphaGo", "product"], ["Lee Sedol", "person"], ["Go", "miscellaneous"]]}}
+{"key": "ai:6", "result": {"entities": [["precision", "metric"], ["recall", "metric"]]}}
+{"key": "ai:3", "result": {"entities": [["Standards Eastern Automatic Computer ( SEAC )", "product"], ["NIST", "organization"]]}}
+{"key": "ai:4", "result": {"entities": [["information retrieval", "task"], ["speech recognition", "task"], ["indexing", "task"]]}}
+{"key": "ai:8", "result": {"entities": [["word embedding", "algorithm"], ["NLP", "research field"], ["disambiguation", "task"], ["word embedding model", "algorithm"], ["WordNet", "product"]]}}
+{"key": "ai:10", "result": {"entities": [["Scheinman", "researcher"], ["Stanford arm", "product"]]}}
+{"key": "ai:9", "result": {"entities": [["Machine learning", "research field"], ["Supervised learning", "research field"], ["Unsupervised learning", "research field"]]}}
+{"key": "ai:23", "result": {"entities": [["Project Nemmadi", "miscellaneous"], ["MCA21 Mission Mode Project", "miscellaneous"], ["Digital India", "miscellaneous"], ["India", "country"], ["Electronic Government Directorate", "organization"], ["Pakistan", "country"]]}}
+{"key": "ai:14", "result": {"entities": [["IEEE working group P1600.1", "organization"], ["Ian Niles", "researcher"], ["Adam Pease", "researcher"]]}}
+{"key": "ai:13", "result": {"entities": [["Machine translation", "task"], ["MT", "task"], ["TER", "metric"], ["METEOR", "metric"], ["Banerjee", "researcher"], ["Lavie", "researcher"]]}}
+{"key": "ai:11", "result": {"entities": [["Log loss", "metric"], ["gradient-based method", "algorithm"]]}}
+{"key": "ai:12", "result": {"entities": [["machine learning", "research field"], ["support-vector machines", "algorithm"], ["SVMs", "algorithm"], ["support-vector networks", "algorithm"], ["supervised learning", "research field"], ["classification", "task"], ["regression analysis", "task"]]}}
+{"key": "ai:15", "result": {"entities": [["Cryo Electron Tomography", "research field"], ["compressive sensing", "research field"], ["Huber loss", "metric"], ["reconstruction", "task"]]}}
+{"key": "ai:5", "result": {"entities": [["Indiana University", "university"], ["Spiritual Robots", "conference"], ["Stanford University", "university"], ["Ray Kurzweil", "researcher"], ["Hans Moravec", "researcher"], ["Kevin Kelly", "person"], ["Ralph Merkle", "researcher"], ["Bill Joy", "researcher"], ["Frank Drake", "researcher"], ["John Henry Holland", "researcher"], ["John Koza", "researcher"]]}}
+{"key": "ai:20", "result": {"entities": [["Sony", "organization"], ["QRIO", "product"], ["Wow Wee", "organization"], ["RoboSapien", "product"]]}}
+{"key": "ai:29", "result": {"entities": [["EM algorithm", "algorithm"]]}}
+{"key": "ai:27", "result": {"entities": [["iPhone 4S", "product"], ["iPad 3", "product"], ["iPad Mini 1G", "product"], ["iPad Air", "product"], ["iPad Pro 1G", "product"], ["iPod Touch 5G", "product"], ["Siri", "product"]]}}
+{"key": "ai:31", "result": {"entities": [["Arduino", "product"], ["Windows", "product"], ["macOS", "product"], ["Linux", "product"], ["Java", "programming language"]]}}
+{"key": "ai:32", "result": {"entities": [["Neural network", "research field"], ["machine learning", "research field"], ["Marvin Minsky", "researcher"], ["Seymour Papert", "researcher"]]}}
+{"key": "ai:30", "result": {"entities": [["speech synthesis", "task"], ["speech perception", "research field"], ["speech recognition", "task"], ["motor theory of speech perception", "miscellaneous"]]}}
+{"key": "ai:26", "result": {"entities": [["maximum subarray problem", "task"], ["Ulf Grenander", "researcher"], ["maximum likelihood estimation", "task"]]}}
+{"key": "ai:24", "result": {"entities": [["Radio Physics and Electronics", "research field"], ["Rajabazar Science College", "organization"], ["University of Calcutta", "university"], ["Indian Statistical Institute", "organization"], ["Electrical Engineering", "research field"], ["Imperial College", "university"], ["University of London", "university"]]}}
+{"key": "ai:17", "result": {"entities": [["MATLAB", "product"], ["Simulink", "product"], ["NumPy", "product"], ["VHDL", "programming language"], ["PSpice", "product"], ["Verilog", "programming language"], ["Assembly language", "programming language"]]}}
+{"key": "ai:40", "result": {"entities": [["Newcastle", "university"], ["Surrey", "university"], ["Tel Aviv University", "university"], ["Simon Fraser University", "university"], ["University of Tromsø", "university"]]}}
+{"key": "ai:35", "result": {"entities": [["mathematics", "research field"], ["computer science", "research field"], ["databases", "research field"], ["artificial intelligence", "research field"]]}}
+{"key": "ai:39", "result": {"entities": [["truncated normal", "miscellaneous"], ["normal CDF", "miscellaneous"], ["probit function", "miscellaneous"], ["R", "programming language"], ["codertnorm", "miscellaneous"], ["truncated-normal", "miscellaneous"]]}}
+{"key": "ai:37", "result": {"entities": [["Harrison Ford", "person"], ["Rutger Hauer", "person"], ["Sean Young", "person"], ["Philip K. Dick", "person"], ["Do Androids Dream of Electric Sheep", "miscellaneous"]]}}
+{"key": "ai:36", "result": {"entities": [["American Psychological Association", "organization"], ["National Academy of Sciences", "organization"], ["the Royal", "organization"], ["Cognitive Neuroscience Society", "organization"], ["American Humanist Association", "organization"]]}}
+{"key": "ai:21", "result": {"entities": [["Webber", "researcher"], ["Association for the Advancement of Artificial Intelligence", "organization"]]}}
+{"key": "ai:28", "result": {"entities": [["logistic loss", "metric"], ["binary cross entropy loss", "metric"], ["Log loss", "metric"], ["cross entropy loss", "metric"], ["Kullback-Leibler divergence", "metric"]]}}
+{"key": "ai:22", "result": {"entities": [["data-mining", "research field"], ["database technology", "research field"], ["natural language understanding", "task"]]}}
+{"key": "ai:16", "result": {"entities": [["R", "programming language"], ["ZCA-whitening", "algorithm"], ["PCA whitening", "algorithm"], ["CCA whitening", "algorithm"], ["whitening R package", "product"], ["CRAN", "miscellaneous"]]}}
+{"key": "ai:41", "result": {"entities": [["Java", "programming language"]]}}
+{"key": "ai:18", "result": {"entities": [["Kiichiro Toyoda", "person"], ["Sakichi Toyoda", "person"], ["Toyota Industries", "organization"]]}}
+{"key": "ai:19", "result": {"entities": [["Unsupervised learning", "research field"], ["semi-supervised learning", "research field"]]}}
+{"key": "ai:46", "result": {"entities": [["Maximum Likelihood", "algorithm"], ["MLE", "algorithm"]]}}
+{"key": "ai:42", "result": {"entities": [["Cross entropy", "metric"], ["cross-entropy", "metric"], ["multinomial logistic regression", "algorithm"]]}}
+{"key": "ai:45", "result": {"entities": [["Ghahramani", "researcher"], ["University of Toronto", "university"], ["ITRC", "organization"], ["Artificial Intelligence Lab", "organization"], ["Geoffrey Hinton", "researcher"]]}}
+{"key": "ai:38", "result": {"entities": [["Image segmentation", "task"], ["k-means clustering algorithms", "algorithm"], ["pattern recognition", "research field"], ["object detection", "task"], ["medical imaging", "research field"]]}}
+{"key": "ai:33", "result": {"entities": [["Adept Technology", "organization"], ["Stäubli", "organization"], ["Sweden", "country"], ["Switzerland", "country"], ["ABB", "organization"], ["Asea Brown Boveri", "organization"], ["Germany", "country"], ["KUKA Robotics", "organization"], ["Italy", "country"], ["Comau", "organization"]]}}
+{"key": "ai:48", "result": {"entities": [["speed", "metric"], ["accuracy", "metric"], ["protein docking", "task"], ["free energy calculation", "task"]]}}
+{"key": "ai:56", "result": {"entities": [["AdaBoost", "algorithm"], ["LogitBoost", "algorithm"]]}}
+{"key": "ai:49", "result": {"entities": [["U.S.", "country"], ["Canada", "country"], ["Mexico", "country"], ["Brazil", "country"], ["Argentina", "country"]]}}
+{"key": "ai:44", "result": {"entities": [["Hal Abelson", "researcher"], ["Gerald Jay Sussman", "researcher"], ["Switzerland", "country"], ["Project MAC", "organization"]]}}
+{"key": "ai:54", "result": {"entities": [["regression analysis", "task"], ["squared error", "metric"], ["classification", "task"], ["cross entropy", "metric"]]}}
+{"key": "ai:34", "result": {"entities": [["RuleML Symposium", "conference"], ["RuleML", "conference"]]}}
+{"key": "ai:53", "result": {"entities": [["Neural Information Processing Systems Foundation", "organization"], ["Conference on Neural Information Processing Systems Conference", "conference"]]}}
+{"key": "ai:25", "result": {"entities": [["Expo II", "location"], ["The Diamond Wizard", "miscellaneous"], ["Universal", "organization"], ["Hawaiian Nights", "miscellaneous"], ["Mamie Van Doren", "person"], ["Pinky Lee", "person"]]}}
+{"key": "ai:57", "result": {"entities": [["Apertium", "product"], ["machine translation", "task"], ["finite state transducer", "algorithm"], ["hidden Markov model", "algorithm"], ["part-of-speech tagging", "task"], ["word category disambiguation", "task"]]}}
+{"key": "ai:47", "result": {"entities": [["David Fincher", "person"], ["Kevin Spacey", "person"]]}}
+{"key": "ai:63", "result": {"entities": []}}
+{"key": "ai:51", "result": {"entities": [["constraint logic programming", "research field"], ["unit testing", "task"], ["Java", "programming language"], ["ODBC", "miscellaneous"], ["literate programming", "research field"], ["SGML", "miscellaneous"], ["RDF", "miscellaneous"], ["RDFS", "miscellaneous"]]}}
+{"key": "ai:43", "result": {"entities": [["ACL", "organization"], ["European Chapter of the Association for Computational Linguistics", "organization"], ["Association for Computational Linguistics", "organization"]]}}
+{"key": "ai:60", "result": {"entities": [["Planner", "product"], ["Micro-Planner", "product"], ["Gerald Jay Sussman", "researcher"], ["Eugene Charniak", "researcher"], ["Terry Winograd", "researcher"]]}}
+{"key": "ai:62", "result": {"entities": [["Office XP", "product"], ["smart tags", "miscellaneous"], ["MSN Groups", "product"], ["SharePoint", "product"], ["handwriting recognition", "task"], ["speech recognition", "task"]]}}
+{"key": "ai:50", "result": {"entities": [["computer vision", "research field"], ["Facial recognition", "task"], ["k -NN", "algorithm"], ["feature extraction", "task"], ["dimension reduction", "task"], ["OpenCV", "product"]]}}
+{"key": "ai:61", "result": {"entities": [["Germany", "country"], ["Denmark", "country"], ["Christian Gottlieb Kratzenstein", "researcher"], ["Russian Imperial Academy of Sciences and Arts", "organization"], ["International Phonetic Alphabet", "miscellaneous"]]}}
+{"key": "ai:52", "result": {"entities": [["computer vision", "research field"], ["image processing", "research field"], ["scale space representation", "algorithm"], ["Gaussian derivative operators", "algorithm"]]}}
+{"key": "ai:55", "result": {"entities": [["Lafferty", "researcher"], ["Neural Information Processing Systems", "conference"], ["Conference on Neural Information Processing Systems", "conference"], ["CMU", "university"], ["Machine Learning", "research field"], ["Journal of Machine Learning Research", "miscellaneous"]]}}
+{"key": "ai:64", "result": {"entities": [["Mehler", "person"], ["American Academy of Arts and Sciences", "organization"], ["American Association for the Advancement of Science", "organization"]]}}
+{"key": "ai:77", "result": {"entities": [["Hampton Fancher", "person"], ["Android", "miscellaneous"], ["Sammon", "person"], ["Michael Deeley", "person"], ["Fancher", "person"], ["Ridley Scott", "person"]]}}
+{"key": "ai:76", "result": {"entities": [["Sensitivity", "metric"], ["precision", "metric"], ["positive predictive value", "metric"]]}}
+{"key": "ai:67", "result": {"entities": [["machine learning", "research field"], ["perceptron", "algorithm"], ["supervised learning", "research field"], ["binary classification", "task"]]}}
+{"key": "ai:58", "result": {"entities": [["natural gradient", "algorithm"], ["Fisher information metric", "metric"], ["relative entropy", "metric"]]}}
+{"key": "ai:75", "result": {"entities": [["operations research", "research field"], ["linear programming", "algorithm"], ["dynamic programming", "algorithm"], ["software engineering", "research field"], ["computational complexity", "research field"]]}}
+{"key": "ai:66", "result": {"entities": [["measurement noise variance", "metric"], ["maximum likelihood", "algorithm"]]}}
+{"key": "ai:74", "result": {"entities": [["Hitachi", "organization"], ["Indonesia", "country"], ["University of North Sumatra", "university"], ["Medan", "location"], ["Indonesian Christian University", "university"], ["Jakarta", "location"], ["Padjadjaran University", "university"], ["Bandung", "location"], ["Jenderal Soedirman University", "university"], ["Purwokerto", "location"], ["Muhammadiyah University", "university"], ["Malang", "location"]]}}
+{"key": "ai:79", "result": {"entities": [["WordNet", "product"]]}}
+{"key": "ai:80", "result": {"entities": [["computational linguistics", "research field"], ["information retrieval", "research field"], ["knowledge representation", "research field"]]}}
+{"key": "ai:69", "result": {"entities": [["condensation algorithm", "algorithm"], ["facial recognition", "task"]]}}
+{"key": "ai:65", "result": {"entities": [["non-binary classifications", "task"], ["confusion matrix", "metric"]]}}
+{"key": "ai:84", "result": {"entities": [["APL", "programming language"], ["MATLAB", "programming language"], ["R", "programming language"]]}}
+{"key": "ai:82", "result": {"entities": [["optical flow", "algorithm"], ["Kalman filtering", "algorithm"], ["Hidden Markov model", "algorithm"]]}}
+{"key": "ai:72", "result": {"entities": [["game theory", "research field"], ["control theory", "research field"], ["operations research", "research field"], ["information theory", "research field"], ["simulation-based optimization", "research field"], ["multi-agent systems", "research field"], ["swarm intelligence", "research field"], ["statistics", "research field"], ["genetic algorithm", "algorithm"]]}}
+{"key": "ai:71", "result": {"entities": [["linear time-invariant ( LTI ) system theory", "research field"], ["control theory", "research field"], ["digital signal processing", "research field"], ["signal processing", "research field"]]}}
+{"key": "ai:78", "result": {"entities": [["Text analysis", "task"], ["information retrieval", "research field"], ["lexical analysis", "task"], ["pattern recognition", "research field"], ["tagging / annotation", "task"], ["information extraction", "task"], ["data mining", "research field"], ["link and association analysis", "task"], ["visualization", "task"], ["predictive analytics", "research field"]]}}
+{"key": "ai:86", "result": {"entities": []}}
+{"key": "ai:93", "result": {"entities": [["Python", "programming language"]]}}
+{"key": "ai:83", "result": {"entities": [["Association for Computational Linguistics", "organization"], ["Computing Research Association", "organization"]]}}
+{"key": "ai:68", "result": {"entities": [["machine learning", "research field"], ["vision", "research field"], ["Conference on Neural Information Processing Systems", "conference"], ["International Conference on Learning Representations", "conference"], ["Conference on Computer Vision and Pattern Recognition", "conference"], ["International Conference on Computer Vision", "conference"], ["European Conference on Computer Vision", "conference"]]}}
+{"key": "ai:92", "result": {"entities": [["unsupervised learning", "research field"], ["semi-supervised learning", "research field"]]}}
+{"key": "ai:87", "result": {"entities": [["computer vision", "research field"], ["feature detection", "task"], ["feature classification", "task"], ["image segmentation", "task"], ["image matching", "task"], ["motion estimation", "task"], ["computation of shape cues", "task"], ["object recognition", "task"]]}}
+{"key": "ai:91", "result": {"entities": [["facial recognition", "task"]]}}
+{"key": "ai:59", "result": {"entities": [["S", "programming language"], ["S-PLUS", "product"], ["R", "programming language"]]}}
+{"key": "ai:89", "result": {"entities": [["Victor Gershevich Katz", "researcher"], ["Massachusetts Institute of Technology", "university"], ["Mikhail Gershevich Katz", "researcher"], ["Harvard", "university"], ["Columbia", "university"], ["Bar-Ilan University", "university"], ["Systolic Geometry and Topology", "miscellaneous"], ["Mathematical Surveys and Monographs", "miscellaneous"]]}}
+{"key": "ai:88", "result": {"entities": [["parameter estimation", "task"], ["naive Bayes models", "algorithm"], ["maximum likelihood", "algorithm"], ["naive Bayes model", "algorithm"], ["Bayesian probability", "research field"], ["Bayesian methods", "algorithm"]]}}
+{"key": "ai:96", "result": {"entities": [["Evolutionary programming", "algorithm"], ["Lawrence J. Fogel", "researcher"], ["US", "country"], ["John Henry Holland", "researcher"], ["genetic algorithm", "algorithm"]]}}
+{"key": "ai:81", "result": {"entities": [["uncertainty coefficient", "metric"], ["accuracy", "metric"]]}}
+{"key": "ai:100", "result": {"entities": [["computational linguistics", "research field"], ["computer science", "research field"], ["artificial intelligence", "research field"]]}}
+{"key": "ai:95", "result": {"entities": [["BrownBoost", "algorithm"], ["AdaBoost", "algorithm"], ["generalization error", "metric"], ["LogitBoost", "algorithm"]]}}
+{"key": "ai:85", "result": {"entities": [["Turing test", "task"], ["Royal Society", "organization"], ["Kevin Warwick", "researcher"], ["University of Reading", "university"], ["Turing", "researcher"], ["Goostman", "product"]]}}
+{"key": "ai:99", "result": {"entities": [["Zurada", "person"], ["IEEE", "organization"], ["IEEE Computational Intelligence Society", "organization"], ["ADCOM", "organization"]]}}
+{"key": "ai:73", "result": {"entities": [["Stochastic gradient descent", "algorithm"], ["machine learning", "research field"], ["support vector machine", "algorithm"], ["logistic regression", "algorithm"], ["Vowpal Wabbit", "product"], ["graphical model", "algorithm"], ["Jenny Rose Finkel", "researcher"], ["Alex Kleeman", "researcher"], ["Christopher D. Manning", "researcher"]]}}
+{"key": "ai:97", "result": {"entities": [["Doug", "person"], ["Alan", "person"], ["Marvin Minsky", "researcher"], ["Allen Newell", "researcher"], ["Edward Feigenbaum", "researcher"], ["John McCarthy", "researcher"]]}}
+{"key": "ai:107", "result": {"entities": [["C + +", "programming language"], ["Python", "programming language"]]}}
+{"key": "ai:102", "result": {"entities": [["Unimate", "product"]]}}
+{"key": "ai:109", "result": {"entities": [["mean squared error", "metric"]]}}
+{"key": "ai:101", "result": {"entities": [["dynamic Markov Networks", "algorithm"], ["Convolutional neural network", "algorithm"], ["Long short-term memory", "algorithm"]]}}
+{"key": "ai:105", "result": {"entities": [["Miller", "researcher"], ["WordNet", "product"]]}}
+{"key": "ai:106", "result": {"entities": [["recurrent neural network", "algorithm"], ["deep feedforward neural networks", "algorithm"], ["Jürgen Schmidhuber", "researcher"], ["Swiss AI Lab IDSIA", "organization"]]}}
+{"key": "ai:111", "result": {"entities": [["2018 Conference on Neural Information Processing Systems ( NeurIPS )", "conference"], ["Google", "organization"]]}}
+{"key": "ai:70", "result": {"entities": [["ELRA", "organization"], ["LREC", "conference"], ["Language Resources and Evaluation Journal", "product"], ["Springer", "organization"]]}}
+{"key": "ai:94", "result": {"entities": [["speech recognition", "task"], ["deep learning", "research field"], ["Long short-term memory", "algorithm"], ["LSTM", "algorithm"], ["recurrent neural network", "algorithm"], ["Sepp Hochreiter", "researcher"], ["Jürgen Schmidhuber", "researcher"], ["1997", "miscellaneous"]]}}
+{"key": "ai:121", "result": {"entities": [["LinguaStream", "product"], ["Java", "programming language"]]}}
+{"key": "ai:117", "result": {"entities": []}}
+{"key": "ai:103", "result": {"entities": [["Geoffrey Hinton", "researcher"], ["Yann LeCun", "researcher"], ["Bengio", "researcher"], ["2018 Turing Award", "miscellaneous"]]}}
+{"key": "ai:116", "result": {"entities": [["LSTM", "algorithm"], ["Sepp Hochreiter", "researcher"], ["Jürgen Schmidhuber", "researcher"]]}}
+{"key": "ai:114", "result": {"entities": [["Hough transform", "algorithm"], ["feature extraction", "task"], ["image analysis", "research field"], ["computer vision", "research field"], ["digital image processing", "research field"]]}}
+{"key": "ai:98", "result": {"entities": [["Mean Squared Error criterion", "metric"], ["MSECriterion", "product"], ["cross-entropy criterion", "metric"], ["NLLCriterion", "product"]]}}
+{"key": "ai:115", "result": {"entities": [["PUMA", "product"], ["Unimation", "organization"], ["Vicarm", "person"], ["Victor Scheinman", "person"], ["General Motors", "organization"]]}}
+{"key": "ai:104", "result": {"entities": [["UK", "country"], ["Robot Wars Extreme Warriors", "miscellaneous"], ["United States", "country"], ["TNN", "organization"], ["Mick Foley", "person"], ["Rebecca Grant", "person"], ["Dutch Robot Wars", "miscellaneous"], ["Netherlands", "country"], ["Germany", "country"]]}}
+{"key": "ai:113", "result": {"entities": [["OpenCyc", "product"], ["ResearchCyc", "product"], ["English", "miscellaneous"], ["parsing", "task"], ["generation", "task"], ["Java", "programming language"], ["knowledge editing", "task"], ["querying", "task"]]}}
+{"key": "ai:123", "result": {"entities": [["depth-first search", "algorithm"], ["breadth-first search", "algorithm"]]}}
+{"key": "ai:110", "result": {"entities": [["Wydner", "person"], ["American Translators Association", "organization"], ["Weidner Machine Translation System", "product"], ["machine translation", "research field"]]}}
+{"key": "ai:124", "result": {"entities": [["object recognition", "task"], ["object video tracking", "task"]]}}
+{"key": "ai:122", "result": {"entities": [["Android", "product"], ["Java", "programming language"], ["Blocks programming interface", "product"], ["Android", "product"]]}}
+{"key": "ai:108", "result": {"entities": [["Tokugawa Shogunate", "organization"], ["Nagasaki Yotetsusho", "organization"], ["Dejima", "location"], ["Nagasaki", "location"]]}}
+{"key": "ai:112", "result": {"entities": [["Baum-Welch algorithm", "algorithm"], ["EM algorithm", "algorithm"], ["hidden Markov model", "algorithm"]]}}
+{"key": "ai:90", "result": {"entities": [["Manuel Toharia", "person"], ["Campus Parties", "conference"], ["Príncipe Felipe 's Museum of Sciences", "organization"], ["Valencia", "location"], ["City of arts and Sciences", "location"], ["Ragageles", "organization"]]}}
+{"key": "ai:126", "result": {"entities": [["Speech recognition", "task"], ["computer science", "research field"], ["computational linguistics", "research field"], ["translation", "task"]]}}
+{"key": "ai:127", "result": {"entities": [["Artificial intelligence", "research field"], ["applied ontology", "research field"], ["natural language processing", "research field"], ["knowledge representation", "research field"], ["education", "research field"], ["AI", "research field"]]}}
+{"key": "ai:119", "result": {"entities": [["pick-and-place assembly", "task"], ["SCARA robot", "product"]]}}
+{"key": "ai:129", "result": {"entities": [["American Academy of Arts and Sciences", "organization"], ["National Academy of Sciences", "organization"]]}}
+{"key": "ai:118", "result": {"entities": [["ELRA", "organization"], ["LREC conference", "conference"]]}}
+{"key": "ai:128", "result": {"entities": [["stochastic gradient descent", "algorithm"], ["linear regression", "task"]]}}
+{"key": "ai:134", "result": {"entities": [["MATLAB", "programming language"]]}}
+{"key": "ai:138", "result": {"entities": [["cloud computing", "research field"], ["R", "programming language"], ["risk analytics", "research field"], ["branch level monitoring", "task"], ["predictive analytics", "research field"]]}}
+{"key": "ai:135", "result": {"entities": [["Pattern recognition", "research field"], ["supervised learning", "research field"], ["unsupervised learning", "research field"]]}}
+{"key": "ai:120", "result": {"entities": [["Special Interest Group on Web as Corpus ( SIGWAC )", "organization"], ["Association for Computational Linguistics", "organization"], ["SENSEVAL", "task"]]}}
+{"key": "ai:131", "result": {"entities": [["BLEU", "metric"], ["n-gram precision", "metric"], ["NIST", "metric"]]}}
+{"key": "ai:136", "result": {"entities": [["Lawrence J. Fogel", "researcher"], ["US", "country"], ["simulated evolution", "algorithm"], ["artificial intelligence", "research field"]]}}
+{"key": "ai:144", "result": {"entities": [["Stewart platform", "product"], ["Delta robot", "product"]]}}
+{"key": "ai:143", "result": {"entities": [["Classification", "task"], ["binary classification", "task"], ["multiclass classification", "task"]]}}
+{"key": "ai:140", "result": {"entities": [["cross-validation", "algorithm"], ["MSE", "metric"], ["mean squared prediction error", "metric"]]}}
+{"key": "ai:137", "result": {"entities": [["Reinforcement learning", "research field"], ["machine learning", "research field"], ["supervised learning", "research field"], ["unsupervised learning", "research field"]]}}
+{"key": "ai:141", "result": {"entities": [["OMR", "task"], ["optical character recognition", "task"], ["OCR", "task"], ["pattern recognition", "research field"]]}}
+{"key": "ai:139", "result": {"entities": [["George Cybenko", "researcher"], ["Cybenko G.", "researcher"]]}}
+{"key": "ai:145", "result": {"entities": [["ReLU activation function", "algorithm"], ["AlexNet", "algorithm"]]}}
+{"key": "ai:133", "result": {"entities": [["Sycara", "researcher"], ["Institute of Electrical and Electronics Engineers", "organization"], ["IEEE", "organization"], ["American Association for Artificial Intelligence", "organization"], ["AAAI", "organization"]]}}
+{"key": "ai:153", "result": {"entities": [["precision", "metric"], ["recall", "metric"]]}}
+{"key": "ai:154", "result": {"entities": [["mean squared error", "metric"], ["root mean squared error", "metric"], ["Netflix Prize", "miscellaneous"]]}}
+{"key": "ai:146", "result": {"entities": [["F-score", "metric"], ["information retrieval", "research field"], ["search", "task"], ["document classification", "task"], ["query classification", "task"], ["F_beta", "metric"]]}}
+{"key": "ai:150", "result": {"entities": [["bootstrapping", "algorithm"], ["maximum parsimony", "algorithm"], ["maximum likelihood", "algorithm"]]}}
+{"key": "ai:148", "result": {"entities": [["Sowa", "researcher"], ["mathematics", "research field"], ["Massachusetts Institute of Technology", "university"], ["Harvard University", "university"], ["computer science", "research field"], ["Vrije Universiteit Brussel", "university"], ["Knowledge Representation", "research field"]]}}
+{"key": "ai:130", "result": {"entities": [["Honda", "organization"], ["Gary Hamel", "researcher"], ["C. K. Prahalad", "researcher"]]}}
+{"key": "ai:157", "result": {"entities": [["artificial intelligence", "research field"], ["image moderation", "task"], ["natural language understanding", "research field"], ["NLU", "research field"], ["natural language generation", "research field"], ["NLG", "research field"], ["machine learning", "research field"], ["deep learning", "research field"]]}}
+{"key": "ai:152", "result": {"entities": [["non-linear normalization", "task"], ["sigmoid function", "algorithm"]]}}
+{"key": "ai:147", "result": {"entities": [["statistical estimation", "research field"], ["maximum likelihood", "algorithm"], ["ML", "algorithm"], ["majority voting", "algorithm"], ["MV", "algorithm"], ["maximum a posteriori", "algorithm"], ["MAP", "algorithm"]]}}
+{"key": "ai:132", "result": {"entities": [["2019 Lifetime Achievement Award", "miscellaneous"], ["Association for Computational Linguistics", "organization"], ["ACL", "organization"]]}}
+{"key": "ai:162", "result": {"entities": [["SSIM", "metric"], ["peak signal-to-noise ratio ( PSNR )", "metric"], ["mean squared error ( MSE )", "metric"]]}}
+{"key": "ai:149", "result": {"entities": [["paraphrase recognition", "task"], ["classification", "task"], ["accuracy", "metric"], ["f1 score", "metric"], ["ROC curve", "metric"]]}}
+{"key": "ai:166", "result": {"entities": [["2018 Conference on Neural Information Processing Systems", "conference"], ["NeurIPS", "conference"], ["Google", "organization"]]}}
+{"key": "ai:125", "result": {"entities": [["WordNet", "product"], ["English", "miscellaneous"]]}}
+{"key": "ai:151", "result": {"entities": [["DAML + OIL", "programming language"], ["World Wide Web Consortium", "organization"], ["W3C", "organization"], ["DAML", "programming language"], ["European Union", "organization"], ["United States", "country"], ["Joint Committee on Markup Languages", "organization"]]}}
+{"key": "ai:159", "result": {"entities": [["RSS", "product"], ["Information Model ( IM )", "product"], ["Biomedical Resource Ontology ( BRO )", "product"]]}}
+{"key": "ai:142", "result": {"entities": [["Championship", "miscellaneous"], ["Houston", "location"], ["Detroit", "location"], ["Michigan", "location"], ["TCF Center", "location"], ["Ford Field", "location"]]}}
+{"key": "ai:161", "result": {"entities": [["hinge loss", "metric"], ["linear SVMs", "algorithm"], ["log loss", "metric"], ["logistic regression", "algorithm"]]}}
+{"key": "ai:168", "result": {"entities": [["Rochester Hills", "location"], ["Michigan", "location"], ["U.S.", "country"], ["Canada", "country"], ["Mexico", "country"], ["Brazil", "country"]]}}
+{"key": "ai:173", "result": {"entities": [["MUC-7", "conference"], ["F-measure", "metric"]]}}
+{"key": "ai:163", "result": {"entities": [["robotics", "research field"], ["Rodney Brooks", "researcher"], ["Hans Moravec", "researcher"], ["Mark Tilden", "researcher"]]}}
+{"key": "ai:155", "result": {"entities": [["University College Hospital", "organization"]]}}
+{"key": "ai:170", "result": {"entities": [["David", "person"], ["NIST", "organization"], ["Judah Levine", "person"], ["I. I. Rabi Award", "miscellaneous"]]}}
+{"key": "ai:164", "result": {"entities": [["pulse training", "algorithm"], ["backpropagation", "algorithm"], ["gradient descent", "algorithm"]]}}
+{"key": "ai:167", "result": {"entities": [["Duke", "university"], ["PROVERB", "product"], ["Outstanding Paper Award", "miscellaneous"], ["AAAI", "organization"], ["American Crossword Puzzle Tournament", "miscellaneous"]]}}
+{"key": "ai:160", "result": {"entities": [["text recognition", "task"], ["Recurrent neural network", "algorithm"], ["Long short-term memory", "algorithm"], ["language model", "algorithm"]]}}
+{"key": "ai:172", "result": {"entities": [["Apple", "organization"], ["iOS", "product"], ["iPhone", "product"], ["iPad", "product"], ["iPod Touch", "product"], ["VoiceOver", "product"], ["speech synthesis", "task"], ["accessibility", "research field"]]}}
+{"key": "ai:174", "result": {"entities": [["neural net", "research field"], ["stochastic gradient descent", "algorithm"], ["backpropagation", "algorithm"]]}}
+{"key": "ai:183", "result": {"entities": [["Čapek", "person"], ["Hronov", "location"], ["Bohemia", "location"], ["Austria-Hungary", "country"], ["Czechoslovakia", "country"], ["Czech Republic", "country"]]}}
+{"key": "ai:181", "result": {"entities": [["information theory", "research field"], ["computer science", "research field"]]}}
+{"key": "ai:177", "result": {"entities": [["SSD", "metric"], ["mean squared error", "metric"]]}}
+{"key": "ai:156", "result": {"entities": [["Posner", "researcher"], ["American Psychological Association", "organization"], ["Association for Psychological Science", "organization"], ["Society of Experimental Psychologists", "organization"], ["American Academy of Arts and Sciences", "organization"], ["American Association for the Advancement of Science", "organization"], ["National Academy of Sciences", "organization"]]}}
+{"key": "ai:175", "result": {"entities": [["Rotten Tomatoes", "product"], ["US", "country"], ["Alexa", "product"]]}}
+{"key": "ai:184", "result": {"entities": [["RSS", "miscellaneous"]]}}
+{"key": "ai:165", "result": {"entities": [["confusion matrix", "metric"], ["accuracy", "metric"], ["classification", "task"]]}}
+{"key": "ai:158", "result": {"entities": [["Positive Predictive Value", "metric"], ["PPV", "metric"], ["precision", "metric"], ["FALSE Discovery Rate", "metric"], ["FDR", "metric"], ["Negative Predictive Value", "metric"], ["NPV", "metric"], ["FALSE Omission Rate", "metric"], ["FOR", "metric"]]}}
+{"key": "ai:187", "result": {"entities": [["Samantha Ponder", "person"], ["Molly McGrath", "person"]]}}
+{"key": "ai:171", "result": {"entities": []}}
+{"key": "ai:178", "result": {"entities": [["Decision tree learning", "algorithm"], ["neural networks", "algorithm"], ["naive Bayes classifier", "algorithm"], ["balanced accuracy", "metric"]]}}
+{"key": "ai:189", "result": {"entities": [["computer vision", "research field"], ["machine vision", "research field"], ["medical imaging", "research field"], ["pattern recognition", "research field"], ["digital geometry", "research field"], ["signal processing", "research field"]]}}
+{"key": "ai:169", "result": {"entities": [["Unimate", "product"], ["Odetics Odex 1", "product"]]}}
+{"key": "ai:191", "result": {"entities": [["Apple Inc", "organization"], ["Face ID", "product"], ["iPhone X", "product"], ["Touch ID", "product"]]}}
+{"key": "ai:180", "result": {"entities": [["Geoffrey Hinton", "researcher"], ["Yann LeCun", "researcher"], ["Bengio", "researcher"], ["Cade Metz", "person"], ["deep learning", "research field"]]}}
+{"key": "ai:192", "result": {"entities": [["F-measure", "metric"], ["R-square", "metric"], ["cost / gain matrix", "metric"], ["correlation coefficient", "metric"]]}}
+{"key": "ai:193", "result": {"entities": [["Campus Party", "conference"], ["Colegio Miguel Hernández", "organization"], ["Ceulaj", "location"], ["Municipal Sport Arena of Benalmádena", "location"], ["Benalmádena", "location"], ["Málaga", "location"], ["Spain", "country"], ["Valencia County Fair", "location"], ["City of Arts and Sciences", "location"], ["Valencia", "location"]]}}
+{"key": "ai:197", "result": {"entities": [["Siri", "product"], ["iOS", "product"], ["speech recognition", "task"]]}}
+{"key": "ai:195", "result": {"entities": [["spoken dialog systems", "research field"], ["SIGdial", "conference"], ["Interspeech", "conference"], ["SpeechTek", "conference"], ["AVIOS", "conference"]]}}
+{"key": "ai:198", "result": {"entities": [["area under the ROC curve", "metric"], ["rank measure", "metric"]]}}
+{"key": "ai:200", "result": {"entities": [["Machine translation", "research field"], ["computer-aided translation", "research field"], ["machine-aided human translation", "research field"], ["interactive translation", "research field"], ["computational linguistics", "research field"]]}}
+{"key": "ai:186", "result": {"entities": [["FBI", "organization"], ["Next Generation Identification program", "product"], ["face recognition", "task"], ["biometrics", "research field"]]}}
+{"key": "ai:188", "result": {"entities": [["adversarial search algorithm", "algorithm"], ["Tic-tac-toe", "miscellaneous"], ["Chess", "miscellaneous"], ["Go", "miscellaneous"]]}}
+{"key": "ai:199", "result": {"entities": [["Semantic Web", "research field"], ["Tim Berners-Lee", "researcher"], ["World Wide Web", "product"], ["World Wide Web Consortium", "organization"], ["W3C", "organization"]]}}
+{"key": "ai:209", "result": {"entities": [["George Miller", "researcher"], ["Wordnet", "product"]]}}
+{"key": "ai:176", "result": {"entities": [["Sigmoid function", "miscellaneous"]]}}
+{"key": "ai:203", "result": {"entities": [["ACL", "organization"], ["Association for Computational Linguistics", "organization"], ["Lifetime Achievement Award", "miscellaneous"]]}}
+{"key": "ai:194", "result": {"entities": [["gnuplot", "product"], ["Perl", "programming language"], ["PDL", "product"], ["CPAN", "product"], ["Python", "programming language"]]}}
+{"key": "ai:190", "result": {"entities": [["facial recognition", "task"]]}}
+{"key": "ai:206", "result": {"entities": [["Association for the Advancement of Artificial Intelligence", "organization"]]}}
+{"key": "ai:179", "result": {"entities": [["ACL", "organization"], ["Association for Computing Machinery Software Systems Award", "miscellaneous"], ["Interlisp", "programming language"], ["Association for Computing Machinery", "organization"]]}}
+{"key": "ai:182", "result": {"entities": [["sigmoid function", "algorithm"], ["logistic function", "algorithm"]]}}
+{"key": "ai:196", "result": {"entities": [["natural language processing", "research field"], ["speech recognition", "task"], ["natural language understanding", "task"], ["natural language generation", "task"]]}}
+{"key": "ai:214", "result": {"entities": [["AdaBoost", "algorithm"], ["LogitBoost", "algorithm"], ["BrownBoost", "algorithm"]]}}
+{"key": "ai:202", "result": {"entities": [["Sycara", "researcher"], ["Second International Semantic Web Conference", "conference"], ["ISWC 2003", "conference"], ["Second International Conference on Autonomous Agents", "conference"], ["Agents 98", "conference"], ["Agents Conference", "conference"], ["AAAI", "organization"]]}}
+{"key": "ai:207", "result": {"entities": [["Learning classifier systems", "algorithm"], ["LCS", "algorithm"], ["machine learning", "research field"], ["genetic algorithm", "algorithm"], ["supervised learning", "research field"], ["reinforcement learning", "research field"], ["unsupervised learning", "research field"]]}}
+{"key": "ai:210", "result": {"entities": [["ImageNet Large Scale Visual Recognition Challenge", "miscellaneous"], ["object classification", "task"], ["detection", "task"]]}}
+{"key": "ai:205", "result": {"entities": [["A.L.I.C.E.", "product"], ["AIML", "programming language"], ["dialogue system", "task"], ["Alicebot s", "product"]]}}
+{"key": "ai:208", "result": {"entities": [["maximum a posteriori ( MAP ) estimation", "algorithm"], ["maximum likelihood", "algorithm"], ["Gaussian", "miscellaneous"]]}}
+{"key": "ai:212", "result": {"entities": [["question answering", "task"], ["speech recognition", "task"], ["machine translation", "task"]]}}
+{"key": "ai:204", "result": {"entities": [["Sepp Hochreiter", "researcher"], ["Y. Bengio", "researcher"], ["P. Frasconi", "researcher"], ["Jürgen Schmidhuber", "researcher"]]}}
+{"key": "ai:219", "result": {"entities": [["Paramount", "organization"], ["Sangaree", "product"], ["Fernando Lamas", "person"], ["Arlene Dahl", "person"]]}}
+{"key": "ai:222", "result": {"entities": [["Hayes", "researcher"], ["AAAI", "organization"], ["Cognitive Science Society", "organization"]]}}
+{"key": "ai:201", "result": {"entities": [["interlingual MT", "task"], ["Stanford", "university"], ["Roger Schank", "researcher"], ["Yorick Wilks", "researcher"], ["The Computer Museum", "organization"], ["Boston", "location"], ["interlingual machine translation", "task"]]}}
+{"key": "ai:218", "result": {"entities": [["Medtronic", "organization"], ["Johns Hopkins Hospital", "organization"], ["Washington University School of Medicine", "university"]]}}
+{"key": "ai:213", "result": {"entities": [["Harry Blum", "researcher"], ["Air Force Cambridge Research Laboratories", "organization"], ["Hanscom Air Force Base", "location"], ["Bedford", "location"], ["Massachusetts", "location"], ["medial axis", "algorithm"]]}}
+{"key": "ai:215", "result": {"entities": [["Getoor", "researcher"], ["NSF", "organization"], ["NSF Career Award", "miscellaneous"], ["Association for the Advancement of Artificial Intelligence", "organization"], ["AAAI", "organization"]]}}
+{"key": "ai:211", "result": {"entities": [["science fiction", "research field"], ["Westworld", "miscellaneous"], ["Paul J. McAuley", "person"], ["Fairyland", "miscellaneous"], ["Lester del Rey", "person"], ["Helen O 'Loy", "miscellaneous"]]}}
+{"key": "ai:220", "result": {"entities": [["KRL", "product"], ["knowledge representation", "research field"], ["Daniel G. Bobrow", "researcher"], ["Terry Winograd", "researcher"], ["Xerox PARC", "organization"], ["Stanford University", "university"]]}}
+{"key": "ai:221", "result": {"entities": [["IEEE Conference on Computer Vision and Pattern Recognition", "conference"], ["Qiang Zhu", "researcher"], ["Shai Avidan", "researcher"], ["Mei-Chen Yeh", "researcher"], ["Kwang-Ting Cheng", "researcher"], ["human detection", "task"], ["HOG", "algorithm"]]}}
+{"key": "ai:225", "result": {"entities": [["pedestrian detection", "task"], ["BMVC", "conference"]]}}
+{"key": "ai:217", "result": {"entities": [["Stanford", "university"], ["Bilingual evaluation understudy", "metric"], ["named recognition translation", "task"], ["translation", "task"], ["named entity translation", "task"]]}}
+{"key": "ai:229", "result": {"entities": [["Rancho Arm", "product"], ["Rancho Los Amigos National Rehabilitation Center", "organization"], ["Downey", "location"], ["California", "location"], ["Stanford University", "university"]]}}
+{"key": "ai:223", "result": {"entities": [["Time series", "research field"], ["statistics", "research field"], ["signal processing", "research field"], ["pattern recognition", "research field"], ["econometrics", "research field"], ["mathematical finance", "research field"], ["weather forecasting", "task"], ["earthquake prediction", "task"], ["electroencephalography", "research field"], ["control engineering", "research field"], ["astronomy", "research field"], ["communications engineering", "research field"], ["applied science", "research field"], ["engineering", "research field"]]}}
+{"key": "ai:227", "result": {"entities": [["Cluster analysis", "task"], ["cluster analysis", "task"]]}}
+{"key": "ai:234", "result": {"entities": [["The Butler 's in Love", "product"], ["David Arquette", "person"], ["Elizabeth Berkley", "person"], ["Thomas Jane", "person"]]}}
+{"key": "ai:231", "result": {"entities": [["articulated robots", "product"], ["SCARA robots", "product"], ["delta robots", "product"], ["cartesian coordinate robots", "product"], ["gantry robots", "product"], ["x-y-z robots", "product"]]}}
+{"key": "ai:228", "result": {"entities": [["text mining", "research field"], ["information extraction", "task"], ["text data mining", "research field"], ["Data mining", "research field"], ["Knowledge Discovery in Databases", "research field"], ["Hotho , A.", "researcher"], ["Nürnberger , A.", "researcher"], ["Paaß , G.", "researcher"]]}}
+{"key": "ai:224", "result": {"entities": [["exact recovery", "task"], ["maximum likelihood", "algorithm"], ["cut problem", "task"], ["minimum bisection", "task"], ["NP-complete", "miscellaneous"]]}}
+{"key": "ai:226", "result": {"entities": [["International Conference on Computer Vision", "conference"], ["Terzopoulos", "researcher"], ["IEEE PAMI Computer Vision Distinguished Researcher Award", "miscellaneous"], ["deformable models", "research field"]]}}
+{"key": "ai:240", "result": {"entities": [["Python", "programming language"], ["Ruby", "programming language"], ["Scheme", "programming language"]]}}
+{"key": "ai:239", "result": {"entities": [["MATLAB", "programming language"], ["Octave", "programming language"]]}}
+{"key": "ai:235", "result": {"entities": [["WordNet", "product"]]}}
+{"key": "ai:232", "result": {"entities": [["Perl", "programming language"], ["TM", "product"], ["LTM", "product"]]}}
+{"key": "ai:230", "result": {"entities": [["UCSD", "university"], ["Norman", "researcher"], ["Institute for Cognitive Science", "organization"], ["Cognitive Science Society", "organization"], ["Roger Schank", "researcher"], ["Allan M. Collins", "researcher"], ["UCSD campus", "location"]]}}
+{"key": "ai:236", "result": {"entities": [["ASIMO", "product"], ["QRIO", "product"], ["locomotion", "task"]]}}
+{"key": "ai:241", "result": {"entities": [["Hayes", "person"], ["AISB", "organization"], ["IJCAI", "conference"], ["Artificial Intelligence", "product"], ["Cognitive Science Society", "organization"], ["American Association for Artificial Intelligence", "organization"]]}}
+{"key": "ai:243", "result": {"entities": [["recommender system", "task"]]}}
+{"key": "ai:244", "result": {"entities": [["Convolution", "miscellaneous"], ["probability", "research field"], ["statistics", "research field"], ["computer vision", "research field"], ["natural language processing", "research field"], ["image processing", "research field"], ["signal processing", "research field"], ["engineering", "research field"], ["differential equations", "research field"]]}}
+{"key": "ai:245", "result": {"entities": [["DSP", "research field"], ["audio signal processing", "research field"], ["audio compression", "task"], ["digital image processing", "research field"], ["video compression", "task"], ["speech processing", "research field"], ["speech recognition", "task"], ["digital communication", "research field"], ["digital synthesizer", "product"], ["radar", "miscellaneous"], ["sonar", "miscellaneous"], ["financial signal processing", "research field"], ["seismology", "research field"], ["biomedicine", "research field"]]}}
+{"key": "ai:233", "result": {"entities": [["United States", "country"], ["Newton Labs", "organization"], ["CNN", "organization"]]}}
+{"key": "ai:238", "result": {"entities": [["Bilingual evaluation understudy metric", "metric"]]}}
+{"key": "ai:250", "result": {"entities": [["Bilingual evaluation understudy", "metric"]]}}
+{"key": "ai:254", "result": {"entities": [["SURF", "algorithm"], ["Herbert Bay", "researcher"], ["Tinne Tuytelaars", "researcher"], ["Luc Van Gool", "researcher"], ["2006 European Conference on Computer Vision", "conference"]]}}
+{"key": "ai:246", "result": {"entities": [["Unimate", "product"]]}}
+{"key": "ai:252", "result": {"entities": [["Improved maximum likelihood method", "algorithm"], ["IMLM", "algorithm"], ["MLM", "algorithm"], ["maximum likelihood", "algorithm"]]}}
+{"key": "ai:247", "result": {"entities": [["David E. Rumelhart", "researcher"], ["Ronald J. Williams", "researcher"], ["Hinton", "researcher"], ["backpropagation algorithm", "algorithm"], ["multi-layer neural networks", "research field"], ["image-recognition", "task"], ["AlexNet", "product"], ["Alex Krizhevsky", "researcher"]]}}
+{"key": "ai:237", "result": {"entities": [["LEPOR", "metric"], ["enhanced length penalty", "metric"], ["precision", "metric"], ["n-gram word order penalty", "metric"], ["recall", "metric"]]}}
+{"key": "ai:253", "result": {"entities": [["confusion matrix", "metric"]]}}
+{"key": "ai:262", "result": {"entities": [["Devol", "person"], ["Unimate robot", "product"], ["General Motors", "organization"]]}}
+{"key": "ai:263", "result": {"entities": [["Campus Party Europe", "conference"], ["Caja Mágica", "location"], ["Madrid", "location"], ["Spain", "country"], ["European Union", "organization"]]}}
+{"key": "ai:249", "result": {"entities": [["Conceptual clustering", "algorithm"], ["1980s", "miscellaneous"], ["machine learning", "research field"], ["unsupervised learning", "task"]]}}
+{"key": "ai:259", "result": {"entities": [["linear classification", "task"], ["Stochastic gradient descent", "algorithm"], ["gradient descent", "algorithm"], ["L-BFGS", "algorithm"], ["coordinate descent", "algorithm"], ["Newton method", "algorithm"]]}}
+{"key": "ai:216", "result": {"entities": [["ACM", "organization"], ["ACM Fellow", "miscellaneous"], ["Association for Computational Linguistics", "organization"], ["Association for Computational Linguistics Fellow", "miscellaneous"], ["AAAI", "organization"], ["AAAI Fellow", "miscellaneous"], ["International Speech Communication Association", "organization"], ["International Speech Communication Association Fellow", "miscellaneous"], ["Honorary Doctorate", "miscellaneous"], ["KTH Royal Institute of Technology", "university"], ["Columbia Engineering School Alumni Association", "organization"], ["Columbia Engineering School Alumni Association Distinguished Faculty Teaching award", "miscellaneous"], ["IEEE", "organization"], ["James L. Flanagan", "person"], ["IEEE James L. Flanagan Speech and Audio Processing Award", "miscellaneous"], ["ISCA", "organization"], ["ISCA Medal for Scientific Achievement", "miscellaneous"]]}}
+{"key": "ai:256", "result": {"entities": [["maximum likelihood estimator", "algorithm"], ["probability density function", "miscellaneous"], ["pdf", "miscellaneous"]]}}
+{"key": "ai:260", "result": {"entities": [["Long short-term memory ( LSTM ) networks", "algorithm"], ["Sepp Hochreiter", "researcher"], ["Jürgen Schmidhuber", "researcher"], ["accuracy", "metric"]]}}
+{"key": "ai:257", "result": {"entities": [["computer vision", "research field"], ["scene reconstruction", "task"], ["event detection", "task"], ["video tracking", "task"], ["object recognition", "task"], ["3D pose estimation", "task"], ["learning", "research field"], ["indexing", "task"], ["motion estimation", "task"], ["visual servoing", "task"], ["3D scene modeling", "task"], ["image restoration", "task"]]}}
+{"key": "ai:242", "result": {"entities": [["Now is the Time ( to Put On Your Glasses )", "miscellaneous"], ["Around is Around", "miscellaneous"], ["Norman McLaren", "person"], ["National Film Board of Canada", "organization"]]}}
+{"key": "ai:270", "result": {"entities": [["Machine learning", "research field"], ["pattern recognition", "research field"], ["artificial intelligence", "research field"]]}}
+{"key": "ai:255", "result": {"entities": [["OCR", "task"], ["pattern recognition", "research field"], ["artificial intelligence", "research field"], ["computer vision", "research field"]]}}
+{"key": "ai:267", "result": {"entities": [["information gain", "metric"], ["cross entropy", "metric"], ["mutual information", "metric"], ["odds ratio", "metric"]]}}
+{"key": "ai:268", "result": {"entities": [["robot control", "task"], ["elevator scheduling", "task"], ["telecommunications", "research field"], ["checkers", "task"], ["Go", "task"], ["AlphaGo", "product"]]}}
+{"key": "ai:258", "result": {"entities": [["International Conference on Computer Vision", "conference"], ["Terzopoulos", "researcher"], ["Helmholtz Prize", "miscellaneous"], ["ICCV", "conference"], ["Kass", "researcher"], ["Witkin", "researcher"], ["active contour model", "algorithm"]]}}
+{"key": "ai:266", "result": {"entities": [["confusion matrix", "metric"]]}}
+{"key": "ai:264", "result": {"entities": [["DeepMind", "organization"], ["Moorfields Eye Hospital", "organization"], ["AI", "research field"], ["healthcare", "research field"]]}}
+{"key": "ai:269", "result": {"entities": [["mission 8", "miscellaneous"], ["American Venue", "miscellaneous"], ["Georgia Institute of Technology", "university"], ["Atlanta", "location"], ["Georgia", "location"], ["Asia / Pacific Venue", "miscellaneous"], ["Beihang University Gymnasium", "location"], ["Beijing", "location"], ["China", "country"]]}}
+{"key": "ai:275", "result": {"entities": [["Python", "programming language"]]}}
+{"key": "ai:248", "result": {"entities": [["mean squared error", "metric"], ["root mean squared error", "metric"], ["median absolute deviation", "metric"]]}}
+{"key": "ai:280", "result": {"entities": [["mean squared error", "metric"], ["confusion matrix", "metric"], ["logistic regression", "algorithm"]]}}
+{"key": "ai:271", "result": {"entities": [["Java", "programming language"]]}}
+{"key": "ai:277", "result": {"entities": [["AdaBoost", "algorithm"], ["LogitBoost", "algorithm"], ["AnyBoost", "algorithm"]]}}
+{"key": "ai:274", "result": {"entities": [["PUMA", "product"], ["Victor Scheinman", "researcher"], ["Unimation", "organization"]]}}
+{"key": "ai:265", "result": {"entities": [["PR2s", "product"], ["University of Freiburg", "university"], ["Bosch", "organization"], ["Georgia Tech", "university"], ["KU Leuven", "university"], ["MIT", "university"], ["Stanford", "university"], ["Technical University of Munich", "university"], ["UC Berkeley", "university"], ["U Penn", "university"], ["USC", "university"], ["University of Tokyo", "university"]]}}
+{"key": "ai:272", "result": {"entities": [["computer vision", "research field"], ["articulated body pose estimation", "task"], ["optical motion capture", "miscellaneous"]]}}
+{"key": "ai:313", "result": {"entities": [["SIGGRAPH 2000", "conference"]]}}
+{"key": "ai:284", "result": {"entities": [["speech recognition", "task"], ["speech synthesis", "task"], ["diarization", "task"], ["Xavier Anguera", "researcher"]]}}
+{"key": "ai:276", "result": {"entities": [["Bandwidth", "metric"], ["hertz", "miscellaneous"], ["electronics", "research field"], ["information theory", "research field"], ["digital communication s", "research field"], ["radio communication s", "research field"], ["signal processing", "research field"], ["spectroscopy", "research field"], ["capacity", "metric"]]}}
+{"key": "ai:278", "result": {"entities": [["Sepp Hochreiter", "researcher"]]}}
+{"key": "ai:283", "result": {"entities": [["Westworld", "miscellaneous"], ["digital image processing", "research field"]]}}
+{"key": "ai:292", "result": {"entities": [["SCARA", "product"], ["cartesian coordinate robot", "product"]]}}
+{"key": "ai:285", "result": {"entities": [["sigmoid function", "algorithm"], ["rectified linear unit", "algorithm"]]}}
+{"key": "ai:282", "result": {"entities": [["machine learning", "research field"], ["0-1 loss function", "metric"], ["hinge loss", "metric"], ["Support vector machine", "algorithm"]]}}
+{"key": "ai:273", "result": {"entities": [["SMC", "metric"], ["Jaccard index", "metric"]]}}
+{"key": "ai:281", "result": {"entities": [["VoiceOver", "product"], ["Mac OS X Tiger", "product"]]}}
+{"key": "ai:330", "result": {"entities": [["hinge loss", "metric"]]}}
+{"key": "ai:332", "result": {"entities": [["maximum likelihood estimation", "algorithm"]]}}
+{"key": "ai:279", "result": {"entities": [["logistic regression", "algorithm"], ["LR", "algorithm"], ["support vector machine s", "algorithm"], ["SVM", "algorithm"], ["conditional random fields", "algorithm"], ["CRFs", "algorithm"], ["decision trees", "algorithm"], ["neural networks", "algorithm"]]}}
+{"key": "ai:287", "result": {"entities": [["Roberts cross operator", "algorithm"], ["image processing", "research field"], ["computer vision", "research field"], ["edge detection", "task"]]}}
+{"key": "ai:323", "result": {"entities": [["Freddy", "product"], ["Freddy II", "product"], ["University of Edinburgh", "university"], ["School of Informatics", "organization"], ["Pat Ambler", "researcher"], ["Robin Popplestone", "researcher"], ["Austin Tate", "researcher"], ["Donald Mitchie", "researcher"]]}}
+{"key": "ai:322", "result": {"entities": [["Honda", "organization"], ["Advanced Step in Innovative Mobility ( ASIMO )", "product"], ["TOSY", "organization"], ["TOSY Ping Pong Playing Robot ( TOPIO )", "product"], ["General Atomics", "organization"], ["MQ-1 Predator", "product"]]}}
+{"key": "ai:251", "result": {"entities": [["Roger Schank", "researcher"], ["conceptual dependency parser", "algorithm"], ["Proceedings of the 1969 on Computational linguistics", "conference"], ["Computational linguistics", "research field"], ["Sång-Säby", "location"], ["Sweden", "country"], ["Sydney Lamb", "researcher"], ["Schank", "researcher"], ["Yale University", "university"], ["Robert Wilensky", "researcher"], ["Wendy Lehnert", "researcher"], ["Janet Kolodner", "researcher"]]}}
+{"key": "ai:333", "result": {"entities": [["true-positive rate", "metric"], ["sensitivity", "metric"], ["recall", "metric"], ["probability of detection", "metric"], ["discrimination threshold", "metric"], ["detection probability", "metric"], ["cumulative distribution function", "miscellaneous"], ["false-alarm probability", "metric"]]}}
+{"key": "ai:314", "result": {"entities": [["KDD Conference", "conference"], ["KDD", "conference"], ["Knowledge Discovery and Data Mining", "research field"], ["AAAI", "conference"], ["Gregory I. Piatetsky-Shapiro", "researcher"], ["Usama Fayyad", "researcher"], ["ACM", "organization"]]}}
+{"key": "ai:341", "result": {"entities": [["MATLAB", "programming language"]]}}
+{"key": "ai:286", "result": {"entities": [["phonetic", "research field"], ["Hidden Markov model", "algorithm"], ["pronunciation", "task"], ["acoustic", "research field"], ["language model", "algorithm"]]}}
+{"key": "ai:340", "result": {"entities": [["Python", "programming language"], ["Java", "programming language"], ["MATLAB", "programming language"], ["OCTAVE", "programming language"]]}}
+{"key": "ai:339", "result": {"entities": [["mean squared error", "metric"], ["root mean squared error", "metric"], ["mean absolute error", "metric"], ["relative squared error", "metric"], ["root relative squared error", "metric"], ["relative absolute error", "metric"]]}}
+{"key": "ai:343", "result": {"entities": []}}
+{"key": "ai:331", "result": {"entities": [["RLS", "algorithm"], ["mean squared error", "metric"]]}}
+{"key": "ai:334", "result": {"entities": [["English", "miscellaneous"], ["WordNet", "product"]]}}
+{"key": "ai:342", "result": {"entities": [["John McCarthy", "researcher"], ["artificial intelligence", "research field"], ["Alan Turing", "researcher"], ["Marvin Minsky", "researcher"], ["Allen Newell", "researcher"], ["Herbert A. Simon", "researcher"]]}}
+{"key": "ai:345", "result": {"entities": [["Moscow State University", "university"], ["United States", "country"], ["Edward M. Kennedy", "person"]]}}
+{"key": "ai:349", "result": {"entities": [["Extinction Rebellion", "organization"], ["Sunrise Movement", "organization"], ["SustainUS", "organization"]]}}
+{"key": "ai:338", "result": {"entities": [["Cordell Green", "researcher"], ["Edward Feigenbaum", "researcher"], ["Joshua Lederberg", "researcher"], ["Paul Cohen", "researcher"], ["Allen Newell", "researcher"], ["Herbert Simon", "researcher"]]}}
+{"key": "ai:348", "result": {"entities": [["Natural language processing", "research field"], ["NLP", "research field"], ["linguistics", "research field"], ["computer science", "research field"], ["information engineering", "research field"], ["artificial intelligence", "research field"]]}}
+{"key": "ai:346", "result": {"entities": [["DeepMind", "organization"], ["AlphaGo", "product"], ["IJCAI", "conference"], ["Marvin Minsky", "researcher"], ["AI", "research field"]]}}
+{"key": "ai:336", "result": {"entities": [["Ron Sun", "person"], ["Vasant Honavar", "person"], ["Gregg Oden", "person"]]}}
+{"key": "ai:335", "result": {"entities": [["speech recognition", "task"], ["AVM", "miscellaneous"]]}}
+{"key": "ai:337", "result": {"entities": []}}
+{"key": "ai:329", "result": {"entities": [["RoboCup", "conference"], ["International Micro Robot World Cup Soccer Tournament", "conference"], ["MIROSOT", "conference"], ["KAIST", "university"], ["Taejon", "location"], ["Korea", "country"], ["November 1996", "miscellaneous"]]}}
+{"key": "ai:344", "result": {"entities": [["GATE", "product"], ["information extraction", "task"], ["ANNIE", "product"], ["A Nearly-New Information Extraction System", "product"], ["tokenizer", "miscellaneous"], ["gazetteer", "miscellaneous"], ["sentence splitter", "miscellaneous"], ["Part-of-speech tagging", "task"], ["Named entity recognition", "task"], ["coreference tagger", "miscellaneous"]]}}
+{"key": "ai:185", "result": {"entities": [["visual navigation", "task"], ["extraction", "task"], ["knowledge representation", "research field"], ["ontology matching", "task"], ["OWL-S", "programming language"], ["Dublin Core", "miscellaneous"]]}}
+{"key": "ai:261", "result": {"entities": [["TN", "product"], ["Massachusetts General Hospital", "organization"], ["extraction of smoking status", "task"], ["family history of coronary artery disease", "task"], ["identifying patients with sleep disorders", "task"]]}}
+{"key": "ai:347", "result": {"entities": [["anomalous propagation", "miscellaneous"], ["troposcatter", "miscellaneous"], ["troposphere", "location"], ["meteor", "miscellaneous"], ["ionosphere", "location"]]}}

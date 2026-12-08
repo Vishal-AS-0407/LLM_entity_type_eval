@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.hf_cache/
+data/raw/
+data/processed/
+analysis/figures/output/
+analysis/figures/preview/

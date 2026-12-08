@@ -1,0 +1,1 @@
+{"key": "docred_Rhodesian Bush War", "attempt": 1, "outcome": "ok", "finish": "length", "max_tokens": 4096, "usage": {"prompt_tokens": 969, "completion_tokens": 4096, "reasoning_tokens": 3702}, "meta": {"doc_id": "docred_Rhodesian Bush War", "source": "extractions_gpt-oss-120b-medium_cleanex.jsonl"}}

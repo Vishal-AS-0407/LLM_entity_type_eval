@@ -1,0 +1,130 @@
+{
+ "nuner_scierc@0.01": {
+  "units": 100,
+  "units_identical": 98,
+  "rate": 0.98,
+  "gpu": false,
+  "usable": false,
+  "file": "r2b_preds_typed_nuner_scierc_th0.01.jsonl"
+ },
+ "nuner_scierc@0.02": {
+  "units": 100,
+  "units_identical": 98,
+  "rate": 0.98,
+  "gpu": false,
+  "usable": false,
+  "file": "r2b_preds_typed_nuner_scierc_th0.02.jsonl"
+ },
+ "nuner_scierc@0.05": {
+  "units": 100,
+  "units_identical": 98,
+  "rate": 0.98,
+  "gpu": false,
+  "usable": false,
+  "file": "r2b_preds_typed_nuner_scierc_th0.05.jsonl"
+ },
+ "nuner_scierc@0.1": {
+  "units": 100,
+  "units_identical": 99,
+  "rate": 0.99,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_nuner_scierc_th0.1.jsonl"
+ },
+ "nuner_scierc@0.2": {
+  "units": 100,
+  "units_identical": 99,
+  "rate": 0.99,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_nuner_scierc_th0.2.jsonl"
+ },
+ "nuner_scierc@0.3": {
+  "units": 100,
+  "units_identical": 100,
+  "rate": 1.0,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_nuner_scierc_th0.3.jsonl"
+ },
+ "nuner_scierc@0.4": {
+  "units": 100,
+  "units_identical": 100,
+  "rate": 1.0,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_nuner_scierc_th0.4.jsonl"
+ },
+ "gliner_genia@0.5": {
+  "units": 3856,
+  "units_identical": 3856,
+  "rate": 1.0,
+  "gpu": true,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_genia_th0.5.jsonl"
+ },
+ "nuner_scierc@0.005": {
+  "units": 100,
+  "units_identical": 98,
+  "rate": 0.98,
+  "gpu": false,
+  "usable": false,
+  "file": "r2b_preds_typed_nuner_scierc_th0.005.jsonl"
+ },
+ "gliner_docred@0.1": {
+  "units": 998,
+  "units_identical": 990,
+  "rate": 0.9919839679358717,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_docred_th0.1.jsonl"
+ },
+ "nuner_scierc@0.002": {
+  "units": 100,
+  "units_identical": 98,
+  "rate": 0.98,
+  "gpu": false,
+  "usable": false,
+  "file": "r2b_preds_typed_nuner_scierc_th0.002.jsonl"
+ },
+ "gliner_genia@0.3": {
+  "units": 3856,
+  "units_identical": 3856,
+  "rate": 1.0,
+  "gpu": true,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_genia_th0.3.jsonl"
+ },
+ "gliner_genia@0.2": {
+  "units": 3856,
+  "units_identical": 3856,
+  "rate": 1.0,
+  "gpu": true,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_genia_th0.2.jsonl"
+ },
+ "gliner_genia@0.1": {
+  "units": 3856,
+  "units_identical": 3856,
+  "rate": 1.0,
+  "gpu": true,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_genia_th0.1.jsonl"
+ },
+ "gliner_docred@0.2": {
+  "units": 998,
+  "units_identical": 992,
+  "rate": 0.9939879759519038,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_docred_th0.2.jsonl"
+ },
+ "gliner_docred@0.4": {
+  "units": 998,
+  "units_identical": 998,
+  "rate": 1.0,
+  "gpu": false,
+  "usable": true,
+  "file": "r2b_preds_typed_gliner_docred_th0.4.jsonl"
+ }
+}

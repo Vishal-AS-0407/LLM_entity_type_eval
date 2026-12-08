@@ -1,0 +1,39 @@
+{
+ "model": "fastino/gliner2-base-v1",
+ "descriptions": {
+  "task": "Research problems/goals (e.g., \"named entity recognition\", \"machine translation\", \"morphological analysis\")",
+  "method": "Techniques, algorithms, models, systems (e.g., \"BiLSTM-CRF\", \"attention mechanism\", \"random forest\")",
+  "metric": "Evaluation measures (e.g., \"F1\", \"BLEU\", \"accuracy\", \"precision\", \"recall\")",
+  "material": "Datasets, corpora, benchmarks (e.g., \"CoNLL-2003\", \"Penn Treebank\", \"ImageNet\")",
+  "other scientific term": "Scientific concepts not fitting above (e.g., \"embedding\", \"regularization\")",
+  "generic term": "General reference terms (e.g., \"model\", \"system\", \"approach\", \"framework\")"
+ },
+ "device": "cpu",
+ "thresholds": {
+  "0.1": {
+   "docs": 100,
+   "n_entries": 1977,
+   "seconds": 60.4
+  },
+  "0.2": {
+   "docs": 100,
+   "n_entries": 1378,
+   "seconds": 59.5
+  },
+  "0.3": {
+   "docs": 100,
+   "n_entries": 1118,
+   "seconds": 59.7
+  },
+  "0.4": {
+   "docs": 100,
+   "n_entries": 903,
+   "seconds": 59.6
+  },
+  "0.5": {
+   "docs": 100,
+   "n_entries": 760,
+   "seconds": 59.9
+  }
+ }
+}

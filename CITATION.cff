@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite the article."
+title: "Type names in the prompt drive how well large language models label the entities they extract"
+type: software
+license: MIT
+authors:
+  - given-names: Vishal
+    family-names: A S
+    orcid: "https://orcid.org/0009-0001-6777-7194"
+  - given-names: Nandini
+    family-names: Kuppala
+    orcid: "https://orcid.org/0009-0008-8746-1227"
+  - given-names: Sarvesh
+    family-names: Kannan
+    orcid: "https://orcid.org/0009-0000-5691-1418"
+  - given-names: Keerthika
+    family-names: T
+    orcid: "https://orcid.org/0000-0002-1911-1785"

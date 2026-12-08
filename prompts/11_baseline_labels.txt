@@ -1,0 +1,133 @@
+# Labels and descriptions given to the trained extractors
+# Used for: GLiNER-large, GLiNER2, and NuNER Zero
+
+===== SciERC and DocRED label strings =====
+{
+  "scierc": [
+    "task",
+    "method",
+    "metric",
+    "material",
+    "other scientific term",
+    "generic term"
+  ],
+  "docred": [
+    "person",
+    "organization",
+    "location",
+    "time",
+    "number",
+    "miscellaneous"
+  ]
+}
+
+===== GENIA label strings =====
+["DNA", "RNA", "protein", "cell line", "cell type"]
+
+===== GLiNER2 descriptions, SciERC =====
+{
+  "task": "Research problems/goals (e.g., \"named entity recognition\", \"machine translation\", \"morphological analysis\")",
+  "method": "Techniques, algorithms, models, systems (e.g., \"BiLSTM-CRF\", \"attention mechanism\", \"random forest\")",
+  "metric": "Evaluation measures (e.g., \"F1\", \"BLEU\", \"accuracy\", \"precision\", \"recall\")",
+  "material": "Datasets, corpora, benchmarks (e.g., \"CoNLL-2003\", \"Penn Treebank\", \"ImageNet\")",
+  "other scientific term": "Scientific concepts not fitting above (e.g., \"embedding\", \"regularization\")",
+  "generic term": "General reference terms (e.g., \"model\", \"system\", \"approach\", \"framework\")"
+}
+
+===== GLiNER2 descriptions, GENIA =====
+{
+  "DNA": "gene sequences, gene regions, promoters, regulatory elements, DNA constructs",
+  "RNA": "mRNA, tRNA, rRNA, snRNA, viral RNA, RNA transcripts",
+  "protein": "proteins, protein complexes, receptors, enzymes, antibodies, cytokines",
+  "cell line": "established laboratory cell lines (e.g., HeLa, Jurkat, NIH 3T3)",
+  "cell type": "naturally occurring cell types (e.g., T cell, macrophage, fibroblast)"
+}
+
+===== GLiNER2 descriptions, DocRED =====
+{
+  "person": "people, individually named persons (e.g., \"Albert Einstein\", \"Merkel\")",
+  "organization": "organizations, companies, institutions, bands, teams, agencies",
+  "location": "locations, countries, cities, regions, geographic and political places",
+  "time": "dates, years, periods, temporal expressions (e.g., \"1994\", \"3 March 2001\")",
+  "number": "numeric quantities, counts, measurements, ordinals",
+  "miscellaneous": "named entities that fit none of the above (e.g., events, works, nationalities, products)"
+}
+
+===== CrossNER labels (the same as the type list in the prompt) =====
+{
+  "ai": [
+    "algorithm",
+    "research field",
+    "metric",
+    "task",
+    "product",
+    "programming language",
+    "researcher",
+    "university",
+    "country",
+    "location",
+    "organization",
+    "conference",
+    "miscellaneous",
+    "person"
+  ],
+  "literature": [
+    "book",
+    "writer",
+    "award",
+    "poem",
+    "event",
+    "magazine",
+    "literary genre",
+    "country",
+    "location",
+    "organization",
+    "person",
+    "miscellaneous"
+  ],
+  "music": [
+    "music artist",
+    "song",
+    "band",
+    "album",
+    "musical instrument",
+    "award",
+    "event",
+    "country",
+    "location",
+    "organization",
+    "person",
+    "music genre",
+    "miscellaneous"
+  ],
+  "politics": [
+    "politician",
+    "election",
+    "political party",
+    "event",
+    "country",
+    "location",
+    "organization",
+    "person",
+    "miscellaneous"
+  ],
+  "science": [
+    "scientist",
+    "university",
+    "discipline",
+    "enzyme",
+    "protein",
+    "chemical element",
+    "chemical compound",
+    "astronomical object",
+    "academic journal",
+    "event",
+    "theory",
+    "award",
+    "country",
+    "location",
+    "organization",
+    "person",
+    "miscellaneous"
+  ]
+}

@@ -1,0 +1,44 @@
+# How every language model request was sent
+# Used for: all language model runs
+
+===== chat_json (modules/llm_client.py) =====
+def chat_json(client: OpenAI, model: str, system: str, user: str,
+              max_tokens: int = 4096, temperature: float = 0.1,
+              effort: Optional[str] = "low", retries: int = 4,
+              timeout: float = 90.0) -> dict:
+    """One chat completion returning parsed JSON. Retries with backoff; repairs JSON.
+
+    A per-request timeout prevents a hung connection from blocking a worker forever.
+    Returns {"__error__": ...} only if every attempt fails (caller treats as empty).
+    """
+    # Only gpt-oss (and other reasoning models) accept the `reasoning` control;
+    # sending it to plain instruct models (Llama/Qwen/Mistral) triggers a 400/422.
+    extra_body = {}
+    if effort and "gpt-oss" in model.lower():
+        extra_body["reasoning"] = {"effort": effort}
+    last_err = None
+    for attempt in range(retries):
+        try:
+            resp = client.chat.completions.create(
+                model=model,
+                temperature=temperature,
+                response_format={"type": "json_object"},
+                messages=[{"role": "system", "content": system},
+                          {"role": "user", "content": user}],
+                max_tokens=max_tokens,
+                extra_body=extra_body or None,
+                timeout=timeout,
+            )
+            content = resp.choices[0].message.content
+            parsed = repair_json(content)
+            if parsed is not None:
+                return parsed
+            last_err = f"unparseable JSON (len={len(content or '')})"
+        except Exception as e:  # noqa: BLE001
+            last_err = str(e)
+            msg = last_err.lower()
+            if any(t in msg for t in ("rate", "429", "timeout", "overloaded", "503", "502")):
+                time.sleep(min(2 ** attempt, 20))
+            else:
+                time.sleep(1.0 + attempt)
+    return {"__error__": last_err or "unknown"}

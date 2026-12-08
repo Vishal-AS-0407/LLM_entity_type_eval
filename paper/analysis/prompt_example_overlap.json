@@ -1,0 +1,326 @@
+{
+ "scierc": {
+  "n_docs": 100,
+  "examples": {
+   "BERT": {
+    "gold_string": false,
+    "docs_containing": 1
+   },
+   "BLEU": {
+    "gold_string": true,
+    "docs_containing": 1
+   },
+   "BiLSTM-CRF": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "CNN": {
+    "gold_string": false,
+    "docs_containing": 2
+   },
+   "CoNLL-2003": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "EVALUATE-FOR": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "F1": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "GPT": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "ImageNet": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "Material": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "Method": {
+    "gold_string": true,
+    "docs_containing": 32
+   },
+   "Metric": {
+    "gold_string": false,
+    "docs_containing": 12
+   },
+   "NER dataset": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "NLP task": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "Penn Treebank": {
+    "gold_string": false,
+    "docs_containing": 1
+   },
+   "Task": {
+    "gold_string": true,
+    "docs_containing": 21
+   },
+   "USED-FOR": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "We apply BiLSTM-CRF to named entity recognition and evaluate on CoNLL-2003 using F1.": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "accuracy": {
+    "gold_string": true,
+    "docs_containing": 11
+   },
+   "approach": {
+    "gold_string": true,
+    "docs_containing": 36
+   },
+   "attention mechanism": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "description": {
+    "gold_string": true,
+    "docs_containing": 4
+   },
+   "embedding": {
+    "gold_string": false,
+    "docs_containing": 3
+   },
+   "framework": {
+    "gold_string": true,
+    "docs_containing": 10
+   },
+   "harmonic mean metric": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "machine translation": {
+    "gold_string": true,
+    "docs_containing": 6
+   },
+   "model": {
+    "gold_string": true,
+    "docs_containing": 37
+   },
+   "morphological analysis": {
+    "gold_string": true,
+    "docs_containing": 2
+   },
+   "morphological analysis in Japanese text": {
+    "gold_string": false,
+    "docs_containing": 1
+   },
+   "named entity recognition": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "named entity recognition in Japanese": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "precision": {
+    "gold_string": true,
+    "docs_containing": 4
+   },
+   "random forest": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "recall": {
+    "gold_string": true,
+    "docs_containing": 2
+   },
+   "regularization": {
+    "gold_string": true,
+    "docs_containing": 1
+   },
+   "relationships": {
+    "gold_string": false,
+    "docs_containing": 2
+   },
+   "sequence labeling": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "sequence labeling model": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "system": {
+    "gold_string": true,
+    "docs_containing": 23
+   },
+   "topics": {
+    "gold_string": false,
+    "docs_containing": 1
+   }
+  },
+  "n_examples": 40,
+  "n_gold": 14,
+  "n_in_text": 22
+ },
+ "docred": {
+  "n_docs": 998,
+  "examples": {
+   "12 March 1990": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "1918": {
+    "gold_string": true,
+    "docs_containing": 14
+   },
+   "1957": {
+    "gold_string": true,
+    "docs_containing": 10
+   },
+   "1994": {
+    "gold_string": true,
+    "docs_containing": 30
+   },
+   "3 March 2001": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "42": {
+    "gold_string": true,
+    "docs_containing": 31
+   },
+   "Albert Einstein": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "Army": {
+    "gold_string": true,
+    "docs_containing": 57
+   },
+   "Bremen": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "Danish": {
+    "gold_string": true,
+    "docs_containing": 6
+   },
+   "Elsa Hartig": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "Hermione Granger": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "LOC": {
+    "gold_string": false,
+    "docs_containing": 231
+   },
+   "MISC": {
+    "gold_string": false,
+    "docs_containing": 2
+   },
+   "Merkel": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "NUM": {
+    "gold_string": false,
+    "docs_containing": 150
+   },
+   "ORG": {
+    "gold_string": false,
+    "docs_containing": 128
+   },
+   "PER": {
+    "gold_string": false,
+    "docs_containing": 486
+   },
+   "TIME": {
+    "gold_string": true,
+    "docs_containing": 216
+   },
+   "The Varnholt Institute, founded in Bremen in 1957, was led for twelve years by Elsa Hartig, a Danish geologist.": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "United States Army": {
+    "gold_string": true,
+    "docs_containing": 6
+   },
+   "Varnholt Institute": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "country": {
+    "gold_string": false,
+    "docs_containing": 67
+   },
+   "country of citizenship": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "date of birth": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "employer": {
+    "gold_string": false,
+    "docs_containing": 3
+   },
+   "geology": {
+    "gold_string": false,
+    "docs_containing": 1
+   },
+   "headquarters location": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "inception": {
+    "gold_string": false,
+    "docs_containing": 4
+   },
+   "member of": {
+    "gold_string": false,
+    "docs_containing": 80
+   },
+   "relationships": {
+    "gold_string": false,
+    "docs_containing": 6
+   },
+   "research institute": {
+    "gold_string": false,
+    "docs_containing": 0
+   },
+   "second": {
+    "gold_string": false,
+    "docs_containing": 134
+   },
+   "the 1960s": {
+    "gold_string": true,
+    "docs_containing": 6
+   },
+   "three": {
+    "gold_string": true,
+    "docs_containing": 123
+   },
+   "topics": {
+    "gold_string": false,
+    "docs_containing": 3
+   },
+   "twelve": {
+    "gold_string": true,
+    "docs_containing": 12
+   }
+  },
+  "n_examples": 37,
+  "n_gold": 11,
+  "n_in_text": 24
+ }
+}

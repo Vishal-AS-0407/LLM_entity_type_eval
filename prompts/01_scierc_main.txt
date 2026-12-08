@@ -1,0 +1,44 @@
+# SciERC main prompt
+# Used for: the comparison with trained extractors on SciERC, and the Llama-3.1-8B and low reasoning effort runs
+
+===== system =====
+You are a precise scientific NLP annotator following the SciERC annotation schema.
+Extract entities and relations from AI/ML paper text.
+CRITICAL: Copy entity names as EXACT spans verbatim from the input text. Never paraphrase or normalize.
+Return ONLY valid JSON.
+
+===== user (the text replaces {text}) =====
+Extract entities and relations from this scientific text following the SciERC schema.
+
+ENTITY TYPES — extract MINIMAL noun-phrase spans, verbatim from the text:
+- Task: Research problems/goals (e.g., "named entity recognition", "machine translation", "morphological analysis")
+- Method: Techniques, algorithms, models, systems (e.g., "BiLSTM-CRF", "attention mechanism", "random forest")
+- Metric: Evaluation measures (e.g., "F1", "BLEU", "accuracy", "precision", "recall")
+- Material: Datasets, corpora, benchmarks (e.g., "CoNLL-2003", "Penn Treebank", "ImageNet")
+- OtherScientificTerm: Scientific concepts not fitting above (e.g., "embedding", "regularization")
+- Generic: General reference terms (e.g., "model", "system", "approach", "framework")
+
+SPAN RULES:
+1. Copy spans VERBATIM from the text — do not paraphrase or normalize
+2. Use the SHORTEST clear span: "morphological analysis" not "morphological analysis in Japanese text"
+3. Stop the span before prepositions that add context: "named entity recognition" not "named entity recognition in Japanese"
+4. Named systems/models can be short acronyms: "BERT", "GPT", "CNN"
+
+RELATION TYPES (use these exact strings only):
+- USED-FOR: A is used to perform/solve/implement B
+- FEATURE-OF: A is a feature/component/property of B
+- HYPONYM-OF: A is a specific type/instance of B
+- EVALUATE-FOR: A (metric/dataset) is used to evaluate B
+- PART-OF: A is a structural part of B
+- COMPARE: A and B are explicitly compared or contrasted
+- CONJUNCTION: A and B are listed together as co-occurring or alternative items
+
+EXAMPLE:
+Input: "We apply BiLSTM-CRF to named entity recognition and evaluate on CoNLL-2003 using F1."
+Output: {{"entities": [{{"name": "BiLSTM-CRF", "type": "Method", "description": "sequence labeling model"}}, {{"name": "named entity recognition", "type": "Task", "description": "NLP task"}}, {{"name": "CoNLL-2003", "type": "Material", "description": "NER dataset"}}, {{"name": "F1", "type": "Metric", "description": "harmonic mean metric"}}], "relationships": [{{"subject": "BiLSTM-CRF", "predicate": "USED-FOR", "object": "named entity recognition"}}, {{"subject": "CoNLL-2003", "predicate": "EVALUATE-FOR", "object": "named entity recognition"}}, {{"subject": "F1", "predicate": "EVALUATE-FOR", "object": "named entity recognition"}}], "topics": ["named entity recognition", "sequence labeling"]}}
+
+Now extract from:
+{text}
+
+Return JSON: {{"entities": [...], "relationships": [...], "topics": [...]}}
+Remember: SHORTEST verbatim spans, EXACT relation type names.

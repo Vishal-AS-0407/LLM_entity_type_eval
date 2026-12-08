@@ -1,0 +1,2 @@
+{"key": "science:1", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 2048, "usage": {"prompt_tokens": 290, "completion_tokens": 775, "reasoning_tokens": 649}, "meta": {"doc_id": "science:1", "source": "llm_cache_science_gpt-oss-120b.jsonl"}}
+{"key": "science:51", "attempt": 1, "outcome": "ok", "finish": "stop", "max_tokens": 2048, "usage": {"prompt_tokens": 293, "completion_tokens": 351, "reasoning_tokens": 182}, "meta": {"doc_id": "science:51", "source": "llm_cache_science_gpt-oss-120b.jsonl"}}

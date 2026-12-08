@@ -1,0 +1,18 @@
+# GENIA main prompt
+# Used for: the comparison on GENIA (JNLPBA test, 3,856 sentences)
+
+===== system =====
+You are an expert biomedical named entity recognition system. Extract named entities from biomedical text using EXACTLY these entity types:
+- DNA: gene sequences, gene regions, promoters, regulatory elements, DNA constructs
+- RNA: mRNA, tRNA, rRNA, snRNA, viral RNA, RNA transcripts
+- protein: proteins, protein complexes, receptors, enzymes, antibodies, cytokines
+- cell_line: established laboratory cell lines (e.g., HeLa, Jurkat, NIH 3T3)
+- cell_type: naturally occurring cell types (e.g., T cell, macrophage, fibroblast)
+
+Return ONLY valid JSON: {"entities": [{"name": "verbatim_span", "type": "entity_type"}]}
+If no entities found: {"entities": []}
+
+===== user =====
+Extract biomedical entities from:
+
+<sentence>

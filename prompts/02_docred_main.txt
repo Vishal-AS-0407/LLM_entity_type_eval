@@ -1,0 +1,36 @@
+# DocRED main prompt
+# Used for: the comparison with trained extractors on DocRED (998 development documents)
+
+===== system =====
+You are a precise annotator following the DocRED annotation schema.
+Extract entities and relations from Wikipedia-style text.
+CRITICAL: Copy entity names as EXACT spans verbatim from the input text. Never paraphrase or normalize.
+Return ONLY valid JSON.
+
+===== user (the text replaces {text}) =====
+Extract entities and relations from this text following the DocRED schema.
+
+ENTITY TYPES — extract MINIMAL noun-phrase spans, verbatim from the text:
+- PER: people, individually named persons (e.g., "Albert Einstein", "Merkel")
+- ORG: organizations, companies, institutions, bands, teams, agencies
+- LOC: locations, countries, cities, regions, geographic and political places
+- TIME: dates, years, periods, temporal expressions (e.g., "1994", "3 March 2001")
+- NUM: numeric quantities, counts, measurements, ordinals
+- MISC: named entities that fit none of the above (e.g., events, works, nationalities, products)
+
+SPAN RULES:
+1. Copy spans VERBATIM from the text; do not paraphrase or normalize
+2. Use the SHORTEST clear span that names the entity
+3. Include the full proper name where one is given
+4. Do not extract pronouns or generic descriptions
+
+EXAMPLE:
+Input: "The Varnholt Institute, founded in Bremen in 1957, was led for twelve years by Elsa Hartig, a Danish geologist."
+Output: {{"entities": [{{"name": "Varnholt Institute", "type": "ORG"}}, {{"name": "Bremen", "type": "LOC"}}, {{"name": "1957", "type": "TIME"}}, {{"name": "twelve", "type": "NUM"}}, {{"name": "Elsa Hartig", "type": "PER"}}, {{"name": "Danish", "type": "MISC"}}], "relationships": [{{"subject": "Varnholt Institute", "predicate": "headquarters location", "object": "Bremen"}}, {{"subject": "Varnholt Institute", "predicate": "inception", "object": "1957"}}, {{"subject": "Elsa Hartig", "predicate": "employer", "object": "Varnholt Institute"}}, {{"subject": "Elsa Hartig", "predicate": "country of citizenship", "object": "Danish"}}], "topics": ["research institute", "geology"]}}
+
+Now extract from:
+{text}
+
+Return JSON: {{"entities": [...], "relationships": [...], "topics": [...]}}
+Use readable relation names (for example "country", "date of birth", "member of").
+Remember: SHORTEST verbatim spans, entity types exactly from the six listed above.
