@@ -1,7 +1,7 @@
-# How every language model request was sent
-# Used for: all language model runs
+# How the second model's requests were sent (the request function and its defaults)
+# Used for: the gpt-oss-120b runs. Each calling script overrides the defaults; see the note at the end of this file
 
-===== chat_json (modules/llm_client.py) =====
+===== chat_json (scripts/common/modules/llm_client.py) =====
 def chat_json(client: OpenAI, model: str, system: str, user: str,
               max_tokens: int = 4096, temperature: float = 0.1,
               effort: Optional[str] = "low", retries: int = 4,
@@ -42,3 +42,18 @@ def chat_json(client: OpenAI, model: str, system: str, user: str,
             else:
                 time.sleep(1.0 + attempt)
     return {"__error__": last_err or "unknown"}
+
+===== settings actually used (the callers override the defaults above) =====
+Second model (gpt-oss-120b), every run: temperature 0.1, JSON object mode, reasoning effort medium
+(low only in the model scale check on SciERC, file extractions_gpt-oss-120b-low.json).
+max_tokens: 4096 on SciERC and DocRED (run_extract.py, run_prompt_ablation_gptoss.py,
+run_r3_scierc_restricted.py, run_docred_prompt_ablation.py, run_constrained_decoding_test.py);
+2048 on GENIA and CrossNER (run_genia_gptoss.py, run_crossner_gptoss.py, run_r4_genia_cellline.py).
+A request that still failed after the retries above came back empty. On SciERC, DocRED and CrossNER, a reply with
+no entities was later sent once more with the same settings (outputs/gpt-oss-120b_resent/), as the article's
+Methods describe; on GENIA such replies were kept.
+
+Main model (Qwen3.8-27B): the same prompts, sent by a separate runner, not by this function. Temperature 0.1,
+JSON object mode, the model's default thinking mode (no reasoning setting sent), 16384 tokens per reply, a reply
+cut off at that limit requested again with the limit doubled up to 32768, and an empty or unreadable reply
+requested again until every unit had a usable reply. outputs/qwen3.8-27b/*.raw.jsonl logs every request.

@@ -1,5 +1,5 @@
 # GoLLIE-7B guidelines (matched and rich)
-# Used for: the GoLLIE-7B baseline on SciERC. Copied from run_gollie_baseline.py
+# Used for: the GoLLIE-7B baseline on SciERC. Copied from scripts/trained_extractors/run_gollie_baseline.py
 
 ===== source =====
 SCIERC_TYPES = [

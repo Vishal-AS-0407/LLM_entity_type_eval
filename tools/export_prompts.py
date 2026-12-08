@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(d) for d in sorted((ROOT / "scripts").iterdir()) if d.is_dir()]  # scripts/ subfolders
 os.chdir(ROOT)
 os.environ.setdefault("HF_HOME", str(ROOT / ".hf_cache"))
 OUT = ROOT / "prompts"
@@ -72,11 +73,11 @@ write("09_genia_convention.txt", "GENIA prompt with the cell line convention par
       [("added paragraph", r4.CELL_LINE_GUIDANCE), ("full system prompt", r4.SYSTEM_PROMPT)])
 
 # Baselines: GoLLIE guidelines, GLiNER2 descriptions, label strings.
-src = (ROOT / "run_gollie_baseline.py").read_text(encoding="utf-8")
+src = (ROOT / "scripts/trained_extractors/run_gollie_baseline.py").read_text(encoding="utf-8")
 start = src.index("SCIERC_TYPES = [")
 end = src.index("def build_prompt")
 write("10_gollie_guidelines.txt", "GoLLIE-7B guidelines (matched and rich)",
-      "the GoLLIE-7B baseline on SciERC. Copied from run_gollie_baseline.py",
+      "the GoLLIE-7B baseline on SciERC. Copied from scripts/trained_extractors/run_gollie_baseline.py",
       [("source", src[start:end])])
 
 g2 = importlib.import_module("run_gliner2_described")
@@ -94,8 +95,9 @@ write("11_baseline_labels.txt", "Labels and descriptions given to the trained ex
         json.dumps({d: cnd.DOMAINS[d]["entity_types_for_prompt"] for d in cnd.DOMAINS}, indent=2))])
 
 llm = importlib.import_module("modules.llm_client")
-write("12_request_settings.txt", "How every language model request was sent", "all language model runs",
-      [("chat_json (modules/llm_client.py)", inspect.getsource(llm.chat_json))])
+write("12_request_settings.txt", "How the second model's requests were sent (the request function and its defaults)", "the gpt-oss-120b runs. Each calling script overrides the defaults; see the note at the end of this file",
+      [("chat_json (scripts/common/modules/llm_client.py)", inspect.getsource(llm.chat_json)),
+       ('settings actually used (the callers override the defaults above)', "Second model (gpt-oss-120b), every run: temperature 0.1, JSON object mode, reasoning effort medium\n(low only in the model scale check on SciERC, file extractions_gpt-oss-120b-low.json).\nmax_tokens: 4096 on SciERC and DocRED (run_extract.py, run_prompt_ablation_gptoss.py,\nrun_r3_scierc_restricted.py, run_docred_prompt_ablation.py, run_constrained_decoding_test.py);\n2048 on GENIA and CrossNER (run_genia_gptoss.py, run_crossner_gptoss.py, run_r4_genia_cellline.py).\nA request that still failed after the retries above came back empty. On SciERC, DocRED and CrossNER, a reply with\nno entities was later sent once more with the same settings (outputs/gpt-oss-120b_resent/), as the article's\nMethods describe; on GENIA such replies were kept.\n\nMain model (Qwen3.8-27B): the same prompts, sent by a separate runner, not by this function. Temperature 0.1,\nJSON object mode, the model's default thinking mode (no reasoning setting sent), 16384 tokens per reply, a reply\ncut off at that limit requested again with the limit doubled up to 32768, and an empty or unreadable reply\nrequested again until every unit had a usable reply. outputs/qwen3.8-27b/*.raw.jsonl logs every request.\n")])
 
 idx = ["# Prompts", "", "Every prompt used in the study, exported word for word from the code by `tools/export_prompts.py`.", "",
        "| File | Content |", "|---|---|"] + [f"| `{n}` | {t} |" for n, t in written]

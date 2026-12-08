@@ -15,4 +15,4 @@ Every prompt used in the study, exported word for word from the code by `tools/e
 | `09_genia_convention.txt` | GENIA prompt with the cell line convention paragraph |
 | `10_gollie_guidelines.txt` | GoLLIE-7B guidelines (matched and rich) |
 | `11_baseline_labels.txt` | Labels and descriptions given to the trained extractors |
-| `12_request_settings.txt` | How every language model request was sent |
+| `12_request_settings.txt` | How the second model's requests were sent (the request function and its defaults) |

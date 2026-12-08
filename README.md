@@ -8,20 +8,47 @@ The study asks what the target schema in a prompt adds when a large language mod
 
 Every number in the article can be recomputed on an ordinary computer **without calling any model**.
 
-## Contents
+## Layout
+
+```
+prompts/        every prompt, word for word, one file per experiment
+outputs/        the main model's replies (qwen3.8-27b/) and the second model's replies that were sent again
+data/results/   the second model's other replies and the outputs of every trained extractor
+analysis/       the scorer (analysis/tools/consolidate.py) and earlier analysis steps
+paper/          the scripts that compute every number, table and figure of the article
+scripts/        the code that ran the models and the trained extractors, grouped by what it does
+tools/          download the benchmarks; export the prompts
+docs/           PAPER_MAP.md: which files are behind each table and figure
+```
+
+Every folder has its own `README.md` that lists its files and what each one does.
+
+## Where to start
+
+| If you want to | Go to |
+|---|---|
+| Check a number in the article | `paper/analysis/NUMBERS.md`, then `paper/analysis/paper_numbers.py` |
+| See which files are behind a table or figure | `docs/PAPER_MAP.md` |
+| Read the exact prompts | `prompts/README.md` |
+| See how a prediction is matched and scored | `analysis/tools/consolidate.py` (the protocol is in its docstring) |
+| Look at what a model returned | `outputs/README.md` and `data/README.md` |
+| Rerun a model or a trained extractor | `scripts/README.md` |
+
+## Contents in more detail
 
 | Path | What it holds |
 |---|---|
 | `prompts/` | Every prompt, word for word, one file per experiment. Start with `prompts/README.md`. |
 | `outputs/qwen3.8-27b/` | The main model's replies: one folder per benchmark, one file per prompt condition (`main`, `main_rep1`, `main_rep2`, `no_schema`, `names_only`, `full_schema`, `restricted`, `enum_no_schema`, `enum_full_schema`, `cellline`, and the five CrossNER domains). `*.jsonl` holds the parsed reply of each unit; `*.raw.jsonl` is the request log (attempt, outcome, finish reason, token limit and token counts for every request). |
-| `data/results/` | The second model's replies and the outputs of every trained extractor (GLiNER-large v2.1, GLiNER2 base, NuNER Zero, GoLLIE-7B, spaCy `en_core_web_lg`), plus summary files of earlier analysis steps. |
 | `outputs/gpt-oss-120b_resent/` | Second model replies that were sent once more because the first reply was empty (`g1`, `g2`), and the DocRED schema ablation replies for the documents after the first 250 (`g3`). `paper_numbers.py` reads them together with `data/results/`. |
+| `data/results/` | The second model's replies and the outputs of every trained extractor (GLiNER-large v2.1, GLiNER2 base, NuNER Zero, GoLLIE-7B, spaCy `en_core_web_lg`), plus summary files of earlier analysis steps. |
 | `analysis/tools/consolidate.py` | The scorer: alignment, matching and the label map used for every system. |
 | `paper/analysis/paper_numbers.py` | Computes every number printed in the article and the supplement from the files above, and writes `numbers.json`. `make_numbers_md.py` turns it into the readable `NUMBERS.md`. Both files are included as computed. |
 | `paper/analysis/check_round3.py`, `check_round3_resent.py`, `check_round3_clean.py` | Further checks cited in the Methods: missed GENIA cell\_line mentions with a shorter prediction inside, gold strings with more than one type, the GENIA block bootstrap, the second model's margins with its re-sent replies scored as empty, and the main model's margins on the units that needed no second request. Their output is `ROUND3_CHECKS.md`. |
 | `paper/tables/`, `paper/figures/` | The scripts that build every table and figure of the article from `numbers.json`. No number is typed by hand. |
+| `scripts/` | `common/` (shared loaders and settings, including `modules/`, `baselines/`, `evaluation/`), `language_models/`, `trained_extractors/`, `benchmarks/` and `scoring/`. See `scripts/README.md`. |
 | `tools/get_data.py` | Downloads the four benchmarks at the exact versions we scored and checks their hashes. |
-| `modules/`, `baselines/`, `evaluation/`, `run_*.py`, `recompute_*.py`, `analysis_*.py` | The code that ran the second model and the trained extractors, and earlier analysis steps. |
+| `SHA256SUMS` | Checksums of every file in the repository. |
 
 ## Reproducing the numbers
 
@@ -85,10 +112,18 @@ An earlier revision of the CrossNER copy (`d11bf08`) spells some tags differentl
 
 ## Notes on the code
 
-- **The code is the code that produced the results.** For this release we changed only file paths, so that the scripts find the outputs in this layout, and we removed from the request logs the serving details that do not affect any score (time stamps, server names, error texts, reasoning text).
+- **The code is the code that produced the results.** For this release we moved the scripts into `scripts/` and changed only the lines that locate files, so that every script finds the shared code and the outputs in this layout (run them from the repository root), and we removed from the request logs the serving details that do not affect any score (time stamps, server names, error texts, reasoning text).
 - `paper_numbers.py` in our working copy also compared its results with intermediate score files from our own runs; those files are not part of this release, so that comparison is left out here. The comparison with `analysis/data/consolidated.json` is kept.
 - A few GoLLIE scripts set `HF_HOME` to a Windows path (`D:\hf_cache`) only when it is not already set. Some comments mention an earlier draft of the article.
 - Some runner scripts report extra metrics that the article does not use; the reported numbers come only from `paper/analysis/paper_numbers.py`.
+
+## How to cite
+
+If you use the prompts, outputs or code, please cite the article:
+
+> Vishal A S, Nandini Kuppala, Sarvesh Kannan and Keerthika T. *Type names in the prompt drive how well large language models label the entities they extract.* Submitted to Scientific Reports.
+
+`CITATION.cff` holds the same reference in a form GitHub shows as "Cite this repository". The benchmarks, models and trained extractors used here should be cited from their own papers; the article's reference list gives them.
 
 ## License
 

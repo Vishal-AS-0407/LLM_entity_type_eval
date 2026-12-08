@@ -24,15 +24,15 @@ def assigned(path, names, env=None):
     return env
 
 
-P = assigned(SRC / "run_prompt_ablation.py", {"PROMPTS"})["PROMPTS"]
-R3 = assigned(SRC / "run_r3_scierc_restricted.py", {"_DROP_BULLETS"})["_DROP_BULLETS"]
+P = assigned(SRC / "scripts/language_models/run_prompt_ablation.py", {"PROMPTS"})["PROMPTS"]
+R3 = assigned(SRC / "scripts/language_models/run_r3_scierc_restricted.py", {"_DROP_BULLETS"})["_DROP_BULLETS"]
 restricted = P["schema_aligned"]["system"]
 for b in R3:
     assert b in restricted
     restricted = restricted.replace(b, "", 1)
-E = assigned(SRC / "run_constrained_decoding_test.py", {"SCIERC_TYPES", "ENTITY_SCHEMA"})
-G = assigned(SRC / "run_r4_genia_cellline.py", {"CELL_LINE_GUIDANCE"})["CELL_LINE_GUIDANCE"]
-D = assigned(SRC / "run_docred_prompt_ablation.py", {"ALIGNED_SYSTEM", "ALIGNED_USER", "GENERIC_SYSTEM", "GENERIC_USER"})
+E = assigned(SRC / "scripts/language_models/run_constrained_decoding_test.py", {"SCIERC_TYPES", "ENTITY_SCHEMA"})
+G = assigned(SRC / "scripts/language_models/run_r4_genia_cellline.py", {"CELL_LINE_GUIDANCE"})["CELL_LINE_GUIDANCE"]
+D = assigned(SRC / "scripts/language_models/run_docred_prompt_ablation.py", {"ALIGNED_SYSTEM", "ALIGNED_USER", "GENERIC_SYSTEM", "GENERIC_USER"})
 docred_blocks = [("DocRED, no schema", D["GENERIC_SYSTEM"], D["GENERIC_USER"]),
                  ("DocRED, full schema", D["ALIGNED_SYSTEM"], D["ALIGNED_USER"])]
 

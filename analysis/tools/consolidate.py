@@ -47,6 +47,7 @@ HERE = Path(__file__).resolve().parent
 PAPER = HERE.parent
 ROOT = PAPER.parent
 sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(d) for d in sorted((ROOT / "scripts").iterdir()) if d.is_dir()]  # scripts/ subfolders
 os.chdir(ROOT)
 
 import analysis_common as ac  # noqa: E402  (sets CPU-only, HF offline)

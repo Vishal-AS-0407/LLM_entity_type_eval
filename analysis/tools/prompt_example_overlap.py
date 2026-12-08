@@ -14,6 +14,7 @@ from pathlib import Path
 PAPER = Path(__file__).resolve().parents[1]
 ROOT = PAPER.parent
 sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(d) for d in sorted((ROOT / "scripts").iterdir()) if d.is_dir()]  # scripts/ subfolders
 import os  # noqa: E402
 os.chdir(ROOT)
 import analysis_common as ac  # noqa: E402

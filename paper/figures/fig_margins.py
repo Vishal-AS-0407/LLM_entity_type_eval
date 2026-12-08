@@ -11,8 +11,8 @@ from matplotlib.lines import Line2D
 from figstyle import EXTRACTOR_GREY, FULL_W, INK2, MODEL, N, clean_axes, panel, save
 
 SETS = {"scierc": "SciERC", "docred": "DocRED", "genia": "GENIA", "crossner_ai": "CrossNER AI",
-        "crossner_literature": "CrossNER literature", "crossner_music": "CrossNER music",
-        "crossner_politics": "CrossNER politics", "crossner_science": "CrossNER science"}
+        "crossner_literature": "CrossNER Literature", "crossner_music": "CrossNER Music",
+        "crossner_politics": "CrossNER Politics", "crossner_science": "CrossNER Science"}
 SCORES = [("det_fuzzy", "Detection margin"), ("conf_fuzzy", "Conformance margin")]
 EXTRACTORS = {"GLiNER-large": ("GLiNER-large", "s", EXTRACTOR_GREY),
               "NuNER Zero": ("NuNER Zero", "^", "none"),

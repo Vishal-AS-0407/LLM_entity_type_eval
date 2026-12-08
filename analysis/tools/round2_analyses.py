@@ -26,6 +26,7 @@ import numpy as np
 PAPER = Path(__file__).resolve().parents[1]
 ROOT = PAPER.parent
 sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(d) for d in sorted((ROOT / "scripts").iterdir()) if d.is_dir()]  # scripts/ subfolders
 sys.path.insert(0, str(PAPER / "tools"))
 import os  # noqa: E402
 os.chdir(ROOT)

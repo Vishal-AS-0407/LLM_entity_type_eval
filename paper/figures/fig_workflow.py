@@ -81,7 +81,7 @@ def main():
     s1_y, s1_h = l1_y + 0.07, 0.85
     steps(ax, x_ln + 0.07, x_ln_end - 0.07, s1_y, s1_h,
           [("Schema", "full schema\nnames only\nreduced\nschema\nno schema"),
-           ("Prompt", "type list\nJSON format\nspan rules and\none example\n(main prompt)"),
+           ("Prompt", "type list\nJSON format\nspan rules and\none example (main\nprompt, SciERC\nand DocRED)"),
            ("Model", "Qwen3.8-27B\ngpt-oss-120b\noptional list\nof allowed\nlabels"),
            ("Parser", "(span, type)\npairs")], OURS_EDGE)
 
@@ -90,7 +90,7 @@ def main():
     txt(ax, x_ln + 0.08, l2_y + l2_h - 0.11, "Trained zero shot extractors", size=TITLE, weight="bold", ha="left")
     s2_y, s2_h = l2_y + 0.07, 0.50
     steps(ax, x_ln + 0.07, x_ln_end - 0.07, s2_y, s2_h,
-          [("Same type labels", "GLiNER2 also with\ndefinitions; GoLLIE-7B\nwith definitions only"),
+          [("Same type labels", "GLiNER2 also with\ndefinitions; GoLLIE-7B\ndefinitions or guidelines"),
            ("Extractor", "GLiNER-large, GLiNER2\nNuNER Zero, GoLLIE-7B\nspaCy (its own labels)"),
            ("Threshold sweep", "best threshold\nfor each score")], BASE_EDGE)
 
